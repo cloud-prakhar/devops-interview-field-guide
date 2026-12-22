@@ -1,0 +1,21 @@
+# Private build prompts and local working memory (never publish)
+/MASTER_PROMPT.md
+/UPDATE_PROMPT.md
+/master_prompt.md
+/update_prompt.md
+/memory.md
+
+# Unverified local drafts and planning notes
+/.interview-drafts/
+
+# Python tooling
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local reports produced by tools/fieldguide.py
+/.reports/
+
+# Mermaid parser dependencies (install with: npm --prefix tools/mermaid ci or install)
+/tools/mermaid/node_modules/
+/tools/mermaid/package-lock.json

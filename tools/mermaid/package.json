@@ -1,0 +1,13 @@
+{
+  "name": "field-guide-mermaid-check",
+  "private": true,
+  "description": "Parses every Mermaid block extracted by tools/fieldguide.py mermaid, without a browser.",
+  "type": "module",
+  "scripts": {
+    "check": "node parse.mjs ../../.reports/mermaid/*.mmd"
+  },
+  "dependencies": {
+    "jsdom": "24.1.3",
+    "mermaid": "11.17.2"
+  }
+}

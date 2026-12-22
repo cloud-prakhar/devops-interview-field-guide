@@ -1,0 +1,32 @@
+DevOps Interview Field Guide — licensing
+
+Copyright (c) 2026 cloud-prakhar
+
+This repository uses two licences.
+
+1. Written content — Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+   Applies to: questions/, mock-interviews/, indexes/, templates/, README.md,
+   CONTRIBUTING.md, CLAUDE.md and every other file that is not listed in part 2.
+
+   You may share and adapt this material for any purpose, including
+   commercially, as long as you give appropriate credit, provide a link to the
+   licence and indicate if changes were made.
+
+   Full legal code: LICENSES/CC-BY-4.0.txt
+   Online: https://creativecommons.org/licenses/by/4.0/
+
+   Suggested attribution:
+   "DevOps Interview Field Guide" by cloud-prakhar,
+   https://github.com/cloud-prakhar/devops-interview-field-guide, CC BY 4.0.
+
+2. Source code — MIT License
+
+   Applies to: tools/ (the validator, its tests and the Mermaid check) and
+   code blocks inside the articles, which you may copy into your own projects
+   under the MIT terms.
+
+   Full text: LICENSES/MIT.txt
+
+Third-party names and trademarks mentioned in the guide belong to their owners.
+Linked external documentation remains under its publishers' own terms.
