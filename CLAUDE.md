@@ -68,6 +68,6 @@ git ls-files -- MASTER_PROMPT.md UPDATE_PROMPT.md memory.md          # must prin
 
 ## Current handoff
 
-- Published: 144 articles (F-001–F-039, P-001–P-039, S-001–S-033, L-001–L-033). Terraform and Python minimums met in every band; Kubernetes met in Foundations and Practitioner. The five required starting points are done. One mock round per band exists.
-- Next: S-034–S-039 and L-034–L-039 with Kubernetes, then Ansible, Azure and Google Cloud in every band, following the coverage plan. Balance styles as you go (`stats` shows the gaps). Add mock rounds once each band has enough questions.
+- Published: 150 articles (F-001–F-039, P-001–P-039, S-001–S-039, L-001–L-033). Terraform and Python minimums met in every band; Kubernetes met in Foundations, Practitioner and Senior. The five required starting points are done. One mock round per band exists.
+- Next: L-034–L-039 with Kubernetes, then Ansible, Azure and Google Cloud in every band, following the coverage plan. Balance styles as you go (`stats` shows the gaps). Add mock rounds once each band has enough questions.
 - Licence chosen by the owner: CC BY 4.0 for content, MIT for `tools/` and code blocks (`LICENSE`, `LICENSES/`). `main` is protected by the ruleset in `.github/rulesets/main.json`; only repository admins can bypass it.

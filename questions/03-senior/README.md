@@ -6,9 +6,9 @@ You design for failure, size capacity, quantify trade-offs and lead incident res
 
 ← [Practitioner (3–5 years)](../02-practitioner/README.md) · [Home](../../README.md) · [Lead (8–12 years)](../04-lead/README.md) →
 
-**Published questions:** 33 of the 50 planned for the first release.
+**Published questions:** 39 of the 50 planned for the first release.
 
-**By style:** Concept 5, Hands-on 7, Incident 9, Architecture 6, Decision 6
+**By style:** Concept 5, Hands-on 7, Incident 12, Architecture 8, Decision 7
 
 Practise under time pressure: [Senior mock interview](../../mock-interviews/senior-round-1.md)
 
@@ -47,3 +47,9 @@ Practise under time pressure: [Senior mock interview](../../mock-interviews/seni
 | [S-031](../../questions/03-senior/S-031-python-safe-cleanup-automation-design.md) | Design cleanup automation that can't wipe out production | Python | Architecture | Cloud Platform, SRE | Reliability, Cost, Security |
 | [S-032](../../questions/03-senior/S-032-python-exporter-memory-leak.md) | A Python metrics exporter keeps getting OOMKilled | Python | Incident | SRE, DevOps | Reliability, Performance |
 | [S-033](../../questions/03-senior/S-033-python-metric-types-counter-gauge-histogram.md) | Counter, gauge or histogram: choosing metric types that tell the truth | Python | Concept | SRE, DevOps, Cloud Platform | Reliability, Performance |
+| [S-034](../../questions/03-senior/S-034-kubernetes-pdb-blocks-node-drain.md) | A PodDisruptionBudget blocks a node drain during an upgrade | Kubernetes | Incident | SRE, Cloud Platform | Reliability |
+| [S-035](../../questions/03-senior/S-035-kubernetes-in-place-versus-blue-green-cluster-upgrade.md) | In-place or blue/green: how should we upgrade Kubernetes clusters? | Kubernetes | Decision | Cloud Platform, SRE | Reliability, Architecture, Cost |
+| [S-036](../../questions/03-senior/S-036-kubernetes-dns-ndots-latency.md) | Slow external calls and a busy CoreDNS: the ndots problem | Kubernetes | Incident | SRE, Cloud Platform | Networking, Performance |
+| [S-037](../../questions/03-senior/S-037-kubernetes-topology-spread-for-zone-resilience.md) | Spreading Pods across zones with topology spread constraints | Kubernetes | Architecture | Cloud Platform, SRE | Reliability, Architecture |
+| [S-038](../../questions/03-senior/S-038-kubernetes-evicted-pods-disk-pressure.md) | Hundreds of evicted Pods and a node under DiskPressure | Kubernetes | Incident | SRE, Cloud Platform | Reliability, Performance |
+| [S-039](../../questions/03-senior/S-039-kubernetes-multi-tenant-namespace-security.md) | Designing a secure multi-tenant Kubernetes cluster | Kubernetes | Architecture | Cloud Platform, DevOps | Security, Architecture |

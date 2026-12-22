@@ -12,9 +12,9 @@ Actual counts from the published articles, compared with the first-release targe
 | --- | ---: | ---: | --- |
 | Foundations (Fresher to 2 years) | 39 | 50 | ❌ gap 11 |
 | Practitioner (3–5 years) | 39 | 50 | ❌ gap 11 |
-| Senior (5–8 years) | 33 | 50 | ❌ gap 17 |
+| Senior (5–8 years) | 39 | 50 | ❌ gap 11 |
 | Lead (8–12 years) | 33 | 50 | ❌ gap 17 |
-| **Total** | **144** | **200** | ❌ gap 56 |
+| **Total** | **150** | **200** | ❌ gap 50 |
 
 ## Primary technology per band
 
@@ -27,7 +27,7 @@ Actual counts from the published articles, compared with the first-release targe
 | Jenkins | 3 | 3 ✅ | 3 ✅ | 3 ✅ | 3 ✅ |
 | Terraform | 5 | 5 ✅ | 5 ✅ | 5 ✅ | 5 ✅ |
 | Python | 4 | 4 ✅ | 4 ✅ | 4 ✅ | 4 ✅ |
-| Kubernetes | 6 | 6 ✅ | 6 ✅ | 0 ❌ | 0 ❌ |
+| Kubernetes | 6 | 6 ✅ | 6 ✅ | 6 ✅ | 0 ❌ |
 | Ansible | 3 | 0 ❌ | 0 ❌ | 0 ❌ | 0 ❌ |
 | Azure | 4 | 0 ❌ | 0 ❌ | 0 ❌ | 0 ❌ |
 | Google Cloud | 4 | 0 ❌ | 0 ❌ | 0 ❌ | 0 ❌ |
@@ -38,30 +38,30 @@ Actual counts from the published articles, compared with the first-release targe
 | --- | --- | --- | --- | --- |
 | Concept | 15 / 18 | 7 / 9 | 5 / 5 | 2 / 3 |
 | Hands-on | 10 / 14 | 10 / 13 | 7 / 8 | 4 / 5 |
-| Incident | 9 / 10 | 13 / 14 | 9 / 15 | 8 / 12 |
-| Architecture | 2 / 5 | 5 / 9 | 6 / 13 | 8 / 15 |
-| Decision | 3 / 3 | 4 / 5 | 6 / 9 | 11 / 15 |
+| Incident | 9 / 10 | 13 / 14 | 12 / 15 | 8 / 12 |
+| Architecture | 2 / 5 | 5 / 9 | 8 / 13 | 8 / 15 |
+| Decision | 3 / 3 | 4 / 5 | 7 / 9 | 11 / 15 |
 
 ## Roles per band (minimum 10)
 
 | Role | Foundations | Practitioner | Senior | Lead |
 | --- | --- | --- | --- | --- |
-| DevOps | 35 ✅ | 37 ✅ | 27 ✅ | 26 ✅ |
-| SRE | 22 ✅ | 24 ✅ | 24 ✅ | 27 ✅ |
-| Cloud Platform | 27 ✅ | 28 ✅ | 27 ✅ | 32 ✅ |
+| DevOps | 35 ✅ | 37 ✅ | 28 ✅ | 26 ✅ |
+| SRE | 22 ✅ | 24 ✅ | 29 ✅ | 27 ✅ |
+| Cloud Platform | 27 ✅ | 28 ✅ | 33 ✅ | 32 ✅ |
 
 ## Domains per band (minimum 2)
 
 | Domain | Foundations | Practitioner | Senior | Lead |
 | --- | --- | --- | --- | --- |
-| Architecture and infrastructure | 14 ✅ | 13 ✅ | 12 ✅ | 17 ✅ |
-| Monitoring and reliability | 26 ✅ | 24 ✅ | 21 ✅ | 20 ✅ |
-| Networking | 7 ✅ | 7 ✅ | 3 ✅ | 2 ✅ |
+| Architecture and infrastructure | 14 ✅ | 13 ✅ | 15 ✅ | 17 ✅ |
+| Monitoring and reliability | 26 ✅ | 24 ✅ | 25 ✅ | 20 ✅ |
+| Networking | 7 ✅ | 7 ✅ | 4 ✅ | 2 ✅ |
 | Databases | 3 ✅ | 4 ✅ | 3 ✅ | 3 ✅ |
 | Analytics | 1 ❌ | 2 ✅ | 1 ❌ | 3 ✅ |
-| Security | 14 ✅ | 16 ✅ | 13 ✅ | 20 ✅ |
-| Performance optimization | 7 ✅ | 13 ✅ | 14 ✅ | 4 ✅ |
-| Cost and FinOps | 4 ✅ | 5 ✅ | 7 ✅ | 11 ✅ |
+| Security | 14 ✅ | 16 ✅ | 14 ✅ | 20 ✅ |
+| Performance optimization | 7 ✅ | 13 ✅ | 16 ✅ | 4 ✅ |
+| Cost and FinOps | 4 ✅ | 5 ✅ | 8 ✅ | 11 ✅ |
 | Well-Architected reviews | 1 ❌ | 1 ❌ | 2 ✅ | 2 ✅ |
 
 ## Required per-band items
@@ -90,8 +90,7 @@ Actual counts from the published articles, compared with the first-release targe
 - Practitioner: domain Well-Architected 1/2
 - Practitioner: no Azure Well-Architected review
 - Practitioner: no Google Cloud Well-Architected review
-- Senior: 33/50 questions
-- Senior: Kubernetes 0/6
+- Senior: 39/50 questions
 - Senior: Ansible 0/3
 - Senior: Azure 0/4
 - Senior: Google Cloud 0/4

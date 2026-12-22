@@ -8,9 +8,9 @@ Job titles overlap. Use this map to find the questions that match the work you d
 
 | Role | Foundations | Practitioner | Senior | Lead |
 | --- | ---: | ---: | ---: | ---: |
-| [DevOps](#devops) | 35 | 37 | 27 | 26 |
-| [SRE](#sre) | 22 | 24 | 24 | 27 |
-| [Cloud Platform](#cloud-platform) | 27 | 28 | 27 | 32 |
+| [DevOps](#devops) | 35 | 37 | 28 | 26 |
+| [SRE](#sre) | 22 | 24 | 29 | 27 |
+| [Cloud Platform](#cloud-platform) | 27 | 28 | 33 | 32 |
 
 ## DevOps
 
@@ -129,6 +129,7 @@ Delivery pipelines, source control, build systems, infrastructure as code and th
 | [S-029](../questions/03-senior/S-029-terraform-cross-stack-dependencies.md) | How Terraform stacks depend on each other, and how those links break | Terraform | Concept |
 | [S-032](../questions/03-senior/S-032-python-exporter-memory-leak.md) | A Python metrics exporter keeps getting OOMKilled | Python | Incident |
 | [S-033](../questions/03-senior/S-033-python-metric-types-counter-gauge-histogram.md) | Counter, gauge or histogram: choosing metric types that tell the truth | Python | Concept |
+| [S-039](../questions/03-senior/S-039-kubernetes-multi-tenant-namespace-security.md) | Designing a secure multi-tenant Kubernetes cluster | Kubernetes | Architecture |
 
 ### DevOps · Lead
 
@@ -249,6 +250,11 @@ Service reliability: SLIs and SLOs, alerting, incident response, capacity, perfo
 | [S-031](../questions/03-senior/S-031-python-safe-cleanup-automation-design.md) | Design cleanup automation that can't wipe out production | Python | Architecture |
 | [S-032](../questions/03-senior/S-032-python-exporter-memory-leak.md) | A Python metrics exporter keeps getting OOMKilled | Python | Incident |
 | [S-033](../questions/03-senior/S-033-python-metric-types-counter-gauge-histogram.md) | Counter, gauge or histogram: choosing metric types that tell the truth | Python | Concept |
+| [S-034](../questions/03-senior/S-034-kubernetes-pdb-blocks-node-drain.md) | A PodDisruptionBudget blocks a node drain during an upgrade | Kubernetes | Incident |
+| [S-035](../questions/03-senior/S-035-kubernetes-in-place-versus-blue-green-cluster-upgrade.md) | In-place or blue/green: how should we upgrade Kubernetes clusters? | Kubernetes | Decision |
+| [S-036](../questions/03-senior/S-036-kubernetes-dns-ndots-latency.md) | Slow external calls and a busy CoreDNS: the ndots problem | Kubernetes | Incident |
+| [S-037](../questions/03-senior/S-037-kubernetes-topology-spread-for-zone-resilience.md) | Spreading Pods across zones with topology spread constraints | Kubernetes | Architecture |
+| [S-038](../questions/03-senior/S-038-kubernetes-evicted-pods-disk-pressure.md) | Hundreds of evicted Pods and a node under DiskPressure | Kubernetes | Incident |
 
 ### SRE · Lead
 
@@ -382,6 +388,12 @@ Cloud foundations and shared platforms: accounts and subscriptions, networking, 
 | [S-030](../questions/03-senior/S-030-python-asyncio-bounded-concurrency.md) | Bounded concurrency in asyncio: 200,000 checks without falling over | Python | Hands-on |
 | [S-031](../questions/03-senior/S-031-python-safe-cleanup-automation-design.md) | Design cleanup automation that can't wipe out production | Python | Architecture |
 | [S-033](../questions/03-senior/S-033-python-metric-types-counter-gauge-histogram.md) | Counter, gauge or histogram: choosing metric types that tell the truth | Python | Concept |
+| [S-034](../questions/03-senior/S-034-kubernetes-pdb-blocks-node-drain.md) | A PodDisruptionBudget blocks a node drain during an upgrade | Kubernetes | Incident |
+| [S-035](../questions/03-senior/S-035-kubernetes-in-place-versus-blue-green-cluster-upgrade.md) | In-place or blue/green: how should we upgrade Kubernetes clusters? | Kubernetes | Decision |
+| [S-036](../questions/03-senior/S-036-kubernetes-dns-ndots-latency.md) | Slow external calls and a busy CoreDNS: the ndots problem | Kubernetes | Incident |
+| [S-037](../questions/03-senior/S-037-kubernetes-topology-spread-for-zone-resilience.md) | Spreading Pods across zones with topology spread constraints | Kubernetes | Architecture |
+| [S-038](../questions/03-senior/S-038-kubernetes-evicted-pods-disk-pressure.md) | Hundreds of evicted Pods and a node under DiskPressure | Kubernetes | Incident |
+| [S-039](../questions/03-senior/S-039-kubernetes-multi-tenant-namespace-security.md) | Designing a secure multi-tenant Kubernetes cluster | Kubernetes | Architecture |
 
 ### Cloud Platform · Lead
 

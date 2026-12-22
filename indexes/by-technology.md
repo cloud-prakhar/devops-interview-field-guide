@@ -15,7 +15,7 @@ Each question has exactly one primary technology. Secondary technologies appear 
 | [Jenkins](#jenkins) | 3 | 3 | 3 | 3 | 12 |
 | [Terraform](#terraform) | 5 | 5 | 5 | 5 | 20 |
 | [Python](#python) | 4 | 4 | 4 | 4 | 16 |
-| [Kubernetes](#kubernetes) | 6 | 6 | 0 | 0 | 12 |
+| [Kubernetes](#kubernetes) | 6 | 6 | 6 | 0 | 18 |
 | [Ansible](#ansible) | 0 | 0 | 0 | 0 | 0 |
 | [Azure](#azure) | 0 | 0 | 0 | 0 | 0 |
 | [Google Cloud](#google-cloud) | 0 | 0 | 0 | 0 | 0 |
@@ -261,6 +261,12 @@ Each question has exactly one primary technology. Secondary technologies appear 
 | [S-020](../questions/03-senior/S-020-memory-pressure-page-cache-and-psi.md) | Memory pressure without OOM: page cache, refaults and PSI | Senior | Concept | secondary |
 | [S-022](../questions/03-senior/S-022-jenkins-controller-recovery-with-jcasc.md) | Design a Jenkins controller you can rebuild in minutes | Senior | Architecture | secondary |
 | [S-032](../questions/03-senior/S-032-python-exporter-memory-leak.md) | A Python metrics exporter keeps getting OOMKilled | Senior | Incident | secondary |
+| [S-034](../questions/03-senior/S-034-kubernetes-pdb-blocks-node-drain.md) | A PodDisruptionBudget blocks a node drain during an upgrade | Senior | Incident | primary |
+| [S-035](../questions/03-senior/S-035-kubernetes-in-place-versus-blue-green-cluster-upgrade.md) | In-place or blue/green: how should we upgrade Kubernetes clusters? | Senior | Decision | primary |
+| [S-036](../questions/03-senior/S-036-kubernetes-dns-ndots-latency.md) | Slow external calls and a busy CoreDNS: the ndots problem | Senior | Incident | primary |
+| [S-037](../questions/03-senior/S-037-kubernetes-topology-spread-for-zone-resilience.md) | Spreading Pods across zones with topology spread constraints | Senior | Architecture | primary |
+| [S-038](../questions/03-senior/S-038-kubernetes-evicted-pods-disk-pressure.md) | Hundreds of evicted Pods and a node under DiskPressure | Senior | Incident | primary |
+| [S-039](../questions/03-senior/S-039-kubernetes-multi-tenant-namespace-security.md) | Designing a secure multi-tenant Kubernetes cluster | Senior | Architecture | primary |
 | [L-014](../questions/04-lead/L-014-hosted-versus-self-hosted-runners-cost.md) | GitHub-hosted or self-hosted runners: a cost decision you can defend | Lead | Decision | secondary |
 | [L-033](../questions/04-lead/L-033-python-versus-go-for-platform-tools.md) | Python or Go for the platform team's tools? | Lead | Decision | secondary |
 

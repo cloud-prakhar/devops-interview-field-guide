@@ -8,14 +8,14 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 
 | Domain | Foundations | Practitioner | Senior | Lead |
 | --- | ---: | ---: | ---: | ---: |
-| [Architecture and infrastructure](#architecture-and-infrastructure) | 14 | 13 | 12 | 17 |
-| [Monitoring and reliability](#monitoring-and-reliability) | 26 | 24 | 21 | 20 |
-| [Networking](#networking) | 7 | 7 | 3 | 2 |
+| [Architecture and infrastructure](#architecture-and-infrastructure) | 14 | 13 | 15 | 17 |
+| [Monitoring and reliability](#monitoring-and-reliability) | 26 | 24 | 25 | 20 |
+| [Networking](#networking) | 7 | 7 | 4 | 2 |
 | [Databases](#databases) | 3 | 4 | 3 | 3 |
 | [Analytics](#analytics) | 1 | 2 | 1 | 3 |
-| [Security](#security) | 14 | 16 | 13 | 20 |
-| [Performance optimization](#performance-optimization) | 7 | 13 | 14 | 4 |
-| [Cost and FinOps](#cost-and-finops) | 4 | 5 | 7 | 11 |
+| [Security](#security) | 14 | 16 | 14 | 20 |
+| [Performance optimization](#performance-optimization) | 7 | 13 | 16 | 4 |
+| [Cost and FinOps](#cost-and-finops) | 4 | 5 | 8 | 11 |
 | [Well-Architected reviews](#well-architected-reviews) | 1 | 1 | 2 | 2 |
 
 ## Architecture and infrastructure
@@ -61,6 +61,9 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [S-025](../questions/03-senior/S-025-terraform-state-boundaries-split.md) | Where to draw Terraform state boundaries | Senior | Terraform | Decision |
 | [S-027](../questions/03-senior/S-027-terraform-provider-major-upgrade.md) | Upgrade a Terraform provider across a major version safely | Senior | Terraform | Hands-on |
 | [S-029](../questions/03-senior/S-029-terraform-cross-stack-dependencies.md) | How Terraform stacks depend on each other, and how those links break | Senior | Terraform | Concept |
+| [S-035](../questions/03-senior/S-035-kubernetes-in-place-versus-blue-green-cluster-upgrade.md) | In-place or blue/green: how should we upgrade Kubernetes clusters? | Senior | Kubernetes | Decision |
+| [S-037](../questions/03-senior/S-037-kubernetes-topology-spread-for-zone-resilience.md) | Spreading Pods across zones with topology spread constraints | Senior | Kubernetes | Architecture |
+| [S-039](../questions/03-senior/S-039-kubernetes-multi-tenant-namespace-security.md) | Designing a secure multi-tenant Kubernetes cluster | Senior | Kubernetes | Architecture |
 | [L-001](../questions/04-lead/L-001-second-region-for-contractual-rto.md) | Does a second region justify its cost? | Lead | AWS | Decision |
 | [L-002](../questions/04-lead/L-002-single-account-to-multi-account.md) | How do you move a company from one big AWS account to many, without stopping delivery? | Lead | AWS | Architecture |
 | [L-003](../questions/04-lead/L-003-regional-dependency-outage-command.md) | A regional AWS service is impaired and checkout is failing: do you fail over? | Lead | AWS | Incident |
@@ -154,6 +157,10 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [S-031](../questions/03-senior/S-031-python-safe-cleanup-automation-design.md) | Design cleanup automation that can't wipe out production | Senior | Python | Architecture |
 | [S-032](../questions/03-senior/S-032-python-exporter-memory-leak.md) | A Python metrics exporter keeps getting OOMKilled | Senior | Python | Incident |
 | [S-033](../questions/03-senior/S-033-python-metric-types-counter-gauge-histogram.md) | Counter, gauge or histogram: choosing metric types that tell the truth | Senior | Python | Concept |
+| [S-034](../questions/03-senior/S-034-kubernetes-pdb-blocks-node-drain.md) | A PodDisruptionBudget blocks a node drain during an upgrade | Senior | Kubernetes | Incident |
+| [S-035](../questions/03-senior/S-035-kubernetes-in-place-versus-blue-green-cluster-upgrade.md) | In-place or blue/green: how should we upgrade Kubernetes clusters? | Senior | Kubernetes | Decision |
+| [S-037](../questions/03-senior/S-037-kubernetes-topology-spread-for-zone-resilience.md) | Spreading Pods across zones with topology spread constraints | Senior | Kubernetes | Architecture |
+| [S-038](../questions/03-senior/S-038-kubernetes-evicted-pods-disk-pressure.md) | Hundreds of evicted Pods and a node under DiskPressure | Senior | Kubernetes | Incident |
 | [L-001](../questions/04-lead/L-001-second-region-for-contractual-rto.md) | Does a second region justify its cost? | Lead | AWS | Decision |
 | [L-003](../questions/04-lead/L-003-regional-dependency-outage-command.md) | A regional AWS service is impaired and checkout is failing: do you fail over? | Lead | AWS | Incident |
 | [L-005](../questions/04-lead/L-005-finance-data-freshness-slo.md) | Design a data freshness SLO for finance that auditors will accept | Lead | AWS | Architecture |
@@ -196,6 +203,7 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [S-006](../questions/03-senior/S-006-cross-zone-data-transfer-cost.md) | Should we cut cross-zone traffic to save money, and what does it cost us in resilience? | Senior | AWS | Decision |
 | [S-008](../questions/03-senior/S-008-5xx-after-deploy-behind-cloudfront.md) | 5xx errors after a deploy behind CloudFront and an ALB: how do you lead it? | Senior | AWS | Incident |
 | [S-018](../questions/03-senior/S-018-new-connections-dropped-conntrack-and-listen-queue.md) | New connections time out at peak while existing ones work | Senior | Linux | Incident |
+| [S-036](../questions/03-senior/S-036-kubernetes-dns-ndots-latency.md) | Slow external calls and a busy CoreDNS: the ndots problem | Senior | Kubernetes | Incident |
 | [L-008](../questions/04-lead/L-008-transit-gateway-privatelink-or-lattice.md) | Transit Gateway, PrivateLink or VPC Lattice: how should sixty VPCs talk to each other? | Lead | AWS | Architecture |
 | [L-027](../questions/04-lead/L-027-mass-drift-after-provider-bug.md) | Hundreds of Terraform plans suddenly show changes overnight | Lead | Terraform | Incident |
 
@@ -276,6 +284,7 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [S-026](../questions/03-senior/S-026-ci-plan-wants-to-destroy-prod-database.md) | The CI plan says it will destroy the production database | Senior | Terraform | Incident |
 | [S-028](../questions/03-senior/S-028-terraform-policy-as-code-tags-and-encryption.md) | Enforce tagging and encryption on Terraform plans with policy as code | Senior | Terraform | Hands-on |
 | [S-031](../questions/03-senior/S-031-python-safe-cleanup-automation-design.md) | Design cleanup automation that can't wipe out production | Senior | Python | Architecture |
+| [S-039](../questions/03-senior/S-039-kubernetes-multi-tenant-namespace-security.md) | Designing a secure multi-tenant Kubernetes cluster | Senior | Kubernetes | Architecture |
 | [L-002](../questions/04-lead/L-002-single-account-to-multi-account.md) | How do you move a company from one big AWS account to many, without stopping delivery? | Lead | AWS | Architecture |
 | [L-005](../questions/04-lead/L-005-finance-data-freshness-slo.md) | Design a data freshness SLO for finance that auditors will accept | Lead | AWS | Architecture |
 | [L-006](../questions/04-lead/L-006-well-architected-review-program-for-payments.md) | Run an AWS Well-Architected review program across a payments platform | Lead | AWS | Architecture |
@@ -335,6 +344,8 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [S-030](../questions/03-senior/S-030-python-asyncio-bounded-concurrency.md) | Bounded concurrency in asyncio: 200,000 checks without falling over | Senior | Python | Hands-on |
 | [S-032](../questions/03-senior/S-032-python-exporter-memory-leak.md) | A Python metrics exporter keeps getting OOMKilled | Senior | Python | Incident |
 | [S-033](../questions/03-senior/S-033-python-metric-types-counter-gauge-histogram.md) | Counter, gauge or histogram: choosing metric types that tell the truth | Senior | Python | Concept |
+| [S-036](../questions/03-senior/S-036-kubernetes-dns-ndots-latency.md) | Slow external calls and a busy CoreDNS: the ndots problem | Senior | Kubernetes | Incident |
+| [S-038](../questions/03-senior/S-038-kubernetes-evicted-pods-disk-pressure.md) | Hundreds of evicted Pods and a node under DiskPressure | Senior | Kubernetes | Incident |
 | [L-018](../questions/04-lead/L-018-latency-regression-after-kernel-upgrade.md) | p99 latency regressed after a fleet kernel upgrade | Lead | Linux | Incident |
 | [L-020](../questions/04-lead/L-020-consolidation-and-utilisation-targets.md) | Set utilisation targets before consolidating a Linux fleet | Lead | Linux | Decision |
 | [L-021](../questions/04-lead/L-021-host-observability-standard-use-and-cardinality.md) | Define a host observability standard: USE, pressure and cardinality | Lead | Linux | Concept |
@@ -360,6 +371,7 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [S-024](../questions/03-senior/S-024-migrate-jenkins-to-github-actions.md) | Should we migrate from Jenkins to GitHub Actions? | Senior | Jenkins | Decision |
 | [S-028](../questions/03-senior/S-028-terraform-policy-as-code-tags-and-encryption.md) | Enforce tagging and encryption on Terraform plans with policy as code | Senior | Terraform | Hands-on |
 | [S-031](../questions/03-senior/S-031-python-safe-cleanup-automation-design.md) | Design cleanup automation that can't wipe out production | Senior | Python | Architecture |
+| [S-035](../questions/03-senior/S-035-kubernetes-in-place-versus-blue-green-cluster-upgrade.md) | In-place or blue/green: how should we upgrade Kubernetes clusters? | Senior | Kubernetes | Decision |
 | [L-001](../questions/04-lead/L-001-second-region-for-contractual-rto.md) | Does a second region justify its cost? | Lead | AWS | Decision |
 | [L-004](../questions/04-lead/L-004-savings-plans-commitment-strategy.md) | How much should we commit to Savings Plans, and which kind? | Lead | AWS | Decision |
 | [L-006](../questions/04-lead/L-006-well-architected-review-program-for-payments.md) | Run an AWS Well-Architected review program across a payments platform | Lead | AWS | Architecture |
