@@ -8,9 +8,9 @@ Job titles overlap. Use this map to find the questions that match the work you d
 
 | Role | Foundations | Practitioner | Senior | Lead |
 | --- | ---: | ---: | ---: | ---: |
-| [DevOps](#devops) | 35 | 37 | 28 | 26 |
-| [SRE](#sre) | 22 | 24 | 29 | 27 |
-| [Cloud Platform](#cloud-platform) | 27 | 28 | 33 | 32 |
+| [DevOps](#devops) | 46 | 48 | 34 | 41 |
+| [SRE](#sre) | 31 | 31 | 38 | 41 |
+| [Cloud Platform](#cloud-platform) | 38 | 38 | 44 | 49 |
 
 ## DevOps
 
@@ -55,6 +55,17 @@ Delivery pipelines, source control, build systems, infrastructure as code and th
 | [F-037](../questions/01-foundations/F-037-kubernetes-configmap-versus-secret.md) | ConfigMap versus Secret in Kubernetes | Kubernetes | Concept |
 | [F-038](../questions/01-foundations/F-038-kubernetes-requests-limits-oomkilled.md) | Requests, limits and OOMKilled in Kubernetes | Kubernetes | Concept |
 | [F-039](../questions/01-foundations/F-039-kubernetes-service-types-and-ingress.md) | Service types and the path from the internet to a Pod | Kubernetes | Architecture |
+| [F-040](../questions/01-foundations/F-040-ansible-inventory-ad-hoc-versus-playbook.md) | Ansible inventory, ad-hoc commands and playbooks: when do you use which? | Ansible | Concept |
+| [F-041](../questions/01-foundations/F-041-ansible-idempotence-shell-versus-module.md) | Make an Ansible task idempotent: shell commands versus modules | Ansible | Hands-on |
+| [F-042](../questions/01-foundations/F-042-ansible-check-diff-limit-preview.md) | Preview an Ansible change safely with --check, --diff and --limit | Ansible | Hands-on |
+| [F-043](../questions/01-foundations/F-043-azure-management-groups-subscriptions-resource-groups.md) | Azure management groups, subscriptions and resource groups | Azure | Concept |
+| [F-044](../questions/01-foundations/F-044-azure-cannot-ssh-to-vm-nsg.md) | Can't SSH to an Azure VM: reading network security groups | Azure | Incident |
+| [F-045](../questions/01-foundations/F-045-azure-managed-identity-to-key-vault.md) | Reading a Key Vault secret with a managed identity | Azure | Hands-on |
+| [F-046](../questions/01-foundations/F-046-azure-well-architected-review-app-service-sql.md) | Azure Well-Architected review of an App Service and Azure SQL app | Azure | Architecture |
+| [F-047](../questions/01-foundations/F-047-google-cloud-resource-hierarchy-iam-roles.md) | Google Cloud resource hierarchy and IAM role types | Google Cloud | Concept |
+| [F-048](../questions/01-foundations/F-048-google-cloud-vpc-vm-cloud-sql-private-ip.md) | A Google Cloud VPC for a VM and a private Cloud SQL database | Google Cloud | Architecture |
+| [F-049](../questions/01-foundations/F-049-google-cloud-gcs-to-bigquery-partitioned-load.md) | Loading files from Cloud Storage into a partitioned BigQuery table | Google Cloud | Hands-on |
+| [F-050](../questions/01-foundations/F-050-google-cloud-well-architected-review-cloud-run.md) | Google Cloud Well-Architected review of a Cloud Run service | Google Cloud | Architecture |
 
 ### DevOps · Practitioner
 
@@ -97,6 +108,17 @@ Delivery pipelines, source control, build systems, infrastructure as code and th
 | [P-037](../questions/02-practitioner/P-037-kubernetes-networkpolicy-design.md) | Designing NetworkPolicies for a namespace | Kubernetes | Architecture |
 | [P-038](../questions/02-practitioner/P-038-kubernetes-ingress-502-503-504.md) | Ingress returns 502, 503 or 504 | Kubernetes | Incident |
 | [P-039](../questions/02-practitioner/P-039-kubernetes-statefulset-versus-deployment.md) | StatefulSet versus Deployment | Kubernetes | Concept |
+| [P-040](../questions/02-practitioner/P-040-ansible-roles-handlers-variable-precedence.md) | Ansible roles, handlers and variable precedence: why didn't my value apply? | Ansible | Concept |
+| [P-041](../questions/02-practitioner/P-041-ansible-rolling-update-serial-max-fail-percentage.md) | Roll out an Ansible change in batches that stops when hosts fail | Ansible | Hands-on |
+| [P-042](../questions/02-practitioner/P-042-ansible-vault-secrets.md) | Ansible Vault: what it protects and what it doesn't | Ansible | Concept |
+| [P-043](../questions/02-practitioner/P-043-azure-private-endpoint-dns-hub-spoke.md) | Private endpoint works in the hub but not from the spoke: DNS in hub-and-spoke | Azure | Incident |
+| [P-044](../questions/02-practitioner/P-044-azure-aks-acr-workload-identity.md) | AKS, ACR and workload identity without stored secrets | Azure | Architecture |
+| [P-045](../questions/02-practitioner/P-045-azure-kql-alert-failed-requests.md) | A KQL alert on failed requests that doesn't cry wolf | Azure | Hands-on |
+| [P-046](../questions/02-practitioner/P-046-azure-well-architected-review-aks-api.md) | Azure Well-Architected review of an API running on AKS | Azure | Architecture |
+| [P-047](../questions/02-practitioner/P-047-google-cloud-pubsub-dataflow-bigquery-late-data.md) | Pub/Sub, Dataflow and BigQuery: designing for late data | Google Cloud | Architecture |
+| [P-048](../questions/02-practitioner/P-048-google-cloud-gke-workload-identity-to-gcs.md) | GKE Workload Identity Federation: reading Cloud Storage without keys | Google Cloud | Hands-on |
+| [P-049](../questions/02-practitioner/P-049-google-cloud-bigquery-partition-cluster-cost.md) | BigQuery costs: partition, cluster or rewrite the dashboard? | Google Cloud | Decision |
+| [P-050](../questions/02-practitioner/P-050-google-cloud-well-architected-review-gke-cloud-sql.md) | Google Cloud Well-Architected review of a GKE service with Cloud SQL | Google Cloud | Architecture |
 
 ### DevOps · Senior
 
@@ -130,6 +152,12 @@ Delivery pipelines, source control, build systems, infrastructure as code and th
 | [S-032](../questions/03-senior/S-032-python-exporter-memory-leak.md) | A Python metrics exporter keeps getting OOMKilled | Python | Incident |
 | [S-033](../questions/03-senior/S-033-python-metric-types-counter-gauge-histogram.md) | Counter, gauge or histogram: choosing metric types that tell the truth | Python | Concept |
 | [S-039](../questions/03-senior/S-039-kubernetes-multi-tenant-namespace-security.md) | Designing a secure multi-tenant Kubernetes cluster | Kubernetes | Architecture |
+| [S-040](../questions/03-senior/S-040-ansible-phased-change-across-2000-hosts.md) | Design a phased Ansible rollout to 2,000 hosts | Ansible | Architecture |
+| [S-041](../questions/03-senior/S-041-ansible-partial-failure-midway.md) | An Ansible upgrade failed halfway through the fleet: what now? | Ansible | Incident |
+| [S-042](../questions/03-senior/S-042-ansible-playbook-performance-tuning.md) | Our Ansible run takes three hours: make it faster without making it riskier | Ansible | Hands-on |
+| [S-043](../questions/03-senior/S-043-azure-landing-zone-policy-guardrails.md) | An Azure landing zone with policy guardrails teams don't fight | Azure | Architecture |
+| [S-044](../questions/03-senior/S-044-azure-application-gateway-502-after-cert-rotation.md) | Application Gateway returns 502 after a certificate rotation | Azure | Incident |
+| [S-047](../questions/03-senior/S-047-google-cloud-vpc-service-controls-org-policy.md) | Guarding a Google Cloud data platform with organization policies and VPC Service Controls | Google Cloud | Architecture |
 
 ### DevOps · Lead
 
@@ -161,6 +189,21 @@ Delivery pipelines, source control, build systems, infrastructure as code and th
 | [L-030](../questions/04-lead/L-030-automation-deleted-production-backups-postmortem.md) | Our cleanup script deleted production backups: run the postmortem | Python | Incident |
 | [L-031](../questions/04-lead/L-031-python-tooling-standards-in-ci.md) | Set a quality bar for internal Python tools, enforced in CI | Python | Hands-on |
 | [L-033](../questions/04-lead/L-033-python-versus-go-for-platform-tools.md) | Python or Go for the platform team's tools? | Python | Decision |
+| [L-034](../questions/04-lead/L-034-kubernetes-one-cluster-versus-many.md) | One shared Kubernetes cluster or many: how do you decide? | Kubernetes | Decision |
+| [L-035](../questions/04-lead/L-035-kubernetes-upgrade-programme-deprecated-apis.md) | Run a Kubernetes upgrade programme across a fleet without surprises | Kubernetes | Hands-on |
+| [L-036](../questions/04-lead/L-036-kubernetes-api-server-overload-from-controller.md) | A new controller is overloading the Kubernetes API server: lead the incident | Kubernetes | Incident |
+| [L-037](../questions/04-lead/L-037-kubernetes-internal-developer-platform-golden-path.md) | Design the golden path for a new service on the internal Kubernetes platform | Kubernetes | Architecture |
+| [L-038](../questions/04-lead/L-038-kubernetes-shared-cluster-cost-allocation.md) | Who pays for the shared Kubernetes cluster? Choose a cost allocation model | Kubernetes | Decision |
+| [L-039](../questions/04-lead/L-039-kubernetes-platform-slos-error-budget-policy.md) | What SLOs should a Kubernetes platform team commit to? | Kubernetes | Concept |
+| [L-040](../questions/04-lead/L-040-ansible-push-config-versus-immutable-images.md) | Keep pushing config with Ansible, or move to immutable images? | Ansible | Decision |
+| [L-041](../questions/04-lead/L-041-ansible-compliance-remediation-with-audit-evidence.md) | Design compliance remediation with Ansible that auditors will accept | Ansible | Architecture |
+| [L-042](../questions/04-lead/L-042-ansible-bad-sshd-config-locks-out-fleet.md) | An Ansible change to sshd locked us out of the fleet: lead the recovery | Ansible | Incident |
+| [L-045](../questions/04-lead/L-045-azure-well-architected-review-programme-regulated.md) | Running a Well-Architected review programme for a regulated client | Azure | Architecture |
+| [L-046](../questions/04-lead/L-046-azure-databricks-lakehouse-freshness-cost.md) | An Azure Databricks lakehouse: buying freshness without burning money | Azure | Architecture |
+| [L-047](../questions/04-lead/L-047-google-cloud-bigquery-editions-versus-on-demand.md) | BigQuery editions or on-demand: choosing the organisation's pricing model | Google Cloud | Decision |
+| [L-048](../questions/04-lead/L-048-google-cloud-organization-shared-vpc.md) | Designing a Google Cloud organisation with Shared VPC | Google Cloud | Architecture |
+| [L-049](../questions/04-lead/L-049-google-cloud-late-pipeline-at-finance-close.md) | The finance-close pipeline is late and the CFO is on the call | Google Cloud | Incident |
+| [L-050](../questions/04-lead/L-050-google-cloud-well-architected-review-gke-spanner-platform.md) | Google Cloud Well-Architected review of a two-region GKE and Spanner platform | Google Cloud | Architecture |
 
 ## SRE
 
@@ -192,6 +235,15 @@ Service reliability: SLIs and SLOs, alerting, incident response, capacity, perfo
 | [F-037](../questions/01-foundations/F-037-kubernetes-configmap-versus-secret.md) | ConfigMap versus Secret in Kubernetes | Kubernetes | Concept |
 | [F-038](../questions/01-foundations/F-038-kubernetes-requests-limits-oomkilled.md) | Requests, limits and OOMKilled in Kubernetes | Kubernetes | Concept |
 | [F-039](../questions/01-foundations/F-039-kubernetes-service-types-and-ingress.md) | Service types and the path from the internet to a Pod | Kubernetes | Architecture |
+| [F-040](../questions/01-foundations/F-040-ansible-inventory-ad-hoc-versus-playbook.md) | Ansible inventory, ad-hoc commands and playbooks: when do you use which? | Ansible | Concept |
+| [F-041](../questions/01-foundations/F-041-ansible-idempotence-shell-versus-module.md) | Make an Ansible task idempotent: shell commands versus modules | Ansible | Hands-on |
+| [F-042](../questions/01-foundations/F-042-ansible-check-diff-limit-preview.md) | Preview an Ansible change safely with --check, --diff and --limit | Ansible | Hands-on |
+| [F-043](../questions/01-foundations/F-043-azure-management-groups-subscriptions-resource-groups.md) | Azure management groups, subscriptions and resource groups | Azure | Concept |
+| [F-044](../questions/01-foundations/F-044-azure-cannot-ssh-to-vm-nsg.md) | Can't SSH to an Azure VM: reading network security groups | Azure | Incident |
+| [F-045](../questions/01-foundations/F-045-azure-managed-identity-to-key-vault.md) | Reading a Key Vault secret with a managed identity | Azure | Hands-on |
+| [F-046](../questions/01-foundations/F-046-azure-well-architected-review-app-service-sql.md) | Azure Well-Architected review of an App Service and Azure SQL app | Azure | Architecture |
+| [F-047](../questions/01-foundations/F-047-google-cloud-resource-hierarchy-iam-roles.md) | Google Cloud resource hierarchy and IAM role types | Google Cloud | Concept |
+| [F-050](../questions/01-foundations/F-050-google-cloud-well-architected-review-cloud-run.md) | Google Cloud Well-Architected review of a Cloud Run service | Google Cloud | Architecture |
 
 ### SRE · Practitioner
 
@@ -221,6 +273,13 @@ Service reliability: SLIs and SLOs, alerting, incident response, capacity, perfo
 | [P-037](../questions/02-practitioner/P-037-kubernetes-networkpolicy-design.md) | Designing NetworkPolicies for a namespace | Kubernetes | Architecture |
 | [P-038](../questions/02-practitioner/P-038-kubernetes-ingress-502-503-504.md) | Ingress returns 502, 503 or 504 | Kubernetes | Incident |
 | [P-039](../questions/02-practitioner/P-039-kubernetes-statefulset-versus-deployment.md) | StatefulSet versus Deployment | Kubernetes | Concept |
+| [P-040](../questions/02-practitioner/P-040-ansible-roles-handlers-variable-precedence.md) | Ansible roles, handlers and variable precedence: why didn't my value apply? | Ansible | Concept |
+| [P-041](../questions/02-practitioner/P-041-ansible-rolling-update-serial-max-fail-percentage.md) | Roll out an Ansible change in batches that stops when hosts fail | Ansible | Hands-on |
+| [P-042](../questions/02-practitioner/P-042-ansible-vault-secrets.md) | Ansible Vault: what it protects and what it doesn't | Ansible | Concept |
+| [P-043](../questions/02-practitioner/P-043-azure-private-endpoint-dns-hub-spoke.md) | Private endpoint works in the hub but not from the spoke: DNS in hub-and-spoke | Azure | Incident |
+| [P-045](../questions/02-practitioner/P-045-azure-kql-alert-failed-requests.md) | A KQL alert on failed requests that doesn't cry wolf | Azure | Hands-on |
+| [P-046](../questions/02-practitioner/P-046-azure-well-architected-review-aks-api.md) | Azure Well-Architected review of an API running on AKS | Azure | Architecture |
+| [P-050](../questions/02-practitioner/P-050-google-cloud-well-architected-review-gke-cloud-sql.md) | Google Cloud Well-Architected review of a GKE service with Cloud SQL | Google Cloud | Architecture |
 
 ### SRE · Senior
 
@@ -255,6 +314,15 @@ Service reliability: SLIs and SLOs, alerting, incident response, capacity, perfo
 | [S-036](../questions/03-senior/S-036-kubernetes-dns-ndots-latency.md) | Slow external calls and a busy CoreDNS: the ndots problem | Kubernetes | Incident |
 | [S-037](../questions/03-senior/S-037-kubernetes-topology-spread-for-zone-resilience.md) | Spreading Pods across zones with topology spread constraints | Kubernetes | Architecture |
 | [S-038](../questions/03-senior/S-038-kubernetes-evicted-pods-disk-pressure.md) | Hundreds of evicted Pods and a node under DiskPressure | Kubernetes | Incident |
+| [S-040](../questions/03-senior/S-040-ansible-phased-change-across-2000-hosts.md) | Design a phased Ansible rollout to 2,000 hosts | Ansible | Architecture |
+| [S-041](../questions/03-senior/S-041-ansible-partial-failure-midway.md) | An Ansible upgrade failed halfway through the fleet: what now? | Ansible | Incident |
+| [S-042](../questions/03-senior/S-042-ansible-playbook-performance-tuning.md) | Our Ansible run takes three hours: make it faster without making it riskier | Ansible | Hands-on |
+| [S-044](../questions/03-senior/S-044-azure-application-gateway-502-after-cert-rotation.md) | Application Gateway returns 502 after a certificate rotation | Azure | Incident |
+| [S-045](../questions/03-senior/S-045-azure-sql-zone-redundancy-versus-failover-groups.md) | Azure SQL: zone redundancy, failover groups, or both? | Azure | Decision |
+| [S-046](../questions/03-senior/S-046-azure-well-architected-review-event-analytics.md) | Azure Well-Architected review of an event analytics pipeline | Azure | Architecture |
+| [S-048](../questions/03-senior/S-048-google-cloud-gke-regional-versus-zonal.md) | Regional or zonal GKE cluster for production? | Google Cloud | Decision |
+| [S-049](../questions/03-senior/S-049-google-cloud-bigquery-duplicates-and-freshness.md) | Duplicate orders and stale dashboards in a streaming BigQuery pipeline | Google Cloud | Incident |
+| [S-050](../questions/03-senior/S-050-google-cloud-well-architected-review-global-database.md) | Google Cloud Well-Architected review: Cloud SQL or Spanner for a global SaaS database | Google Cloud | Architecture |
 
 ### SRE · Lead
 
@@ -287,6 +355,20 @@ Service reliability: SLIs and SLOs, alerting, incident response, capacity, perfo
 | [L-031](../questions/04-lead/L-031-python-tooling-standards-in-ci.md) | Set a quality bar for internal Python tools, enforced in CI | Python | Hands-on |
 | [L-032](../questions/04-lead/L-032-python-cost-anomaly-detector.md) | Build or buy a cloud cost anomaly detector | Python | Hands-on |
 | [L-033](../questions/04-lead/L-033-python-versus-go-for-platform-tools.md) | Python or Go for the platform team's tools? | Python | Decision |
+| [L-034](../questions/04-lead/L-034-kubernetes-one-cluster-versus-many.md) | One shared Kubernetes cluster or many: how do you decide? | Kubernetes | Decision |
+| [L-035](../questions/04-lead/L-035-kubernetes-upgrade-programme-deprecated-apis.md) | Run a Kubernetes upgrade programme across a fleet without surprises | Kubernetes | Hands-on |
+| [L-036](../questions/04-lead/L-036-kubernetes-api-server-overload-from-controller.md) | A new controller is overloading the Kubernetes API server: lead the incident | Kubernetes | Incident |
+| [L-037](../questions/04-lead/L-037-kubernetes-internal-developer-platform-golden-path.md) | Design the golden path for a new service on the internal Kubernetes platform | Kubernetes | Architecture |
+| [L-038](../questions/04-lead/L-038-kubernetes-shared-cluster-cost-allocation.md) | Who pays for the shared Kubernetes cluster? Choose a cost allocation model | Kubernetes | Decision |
+| [L-039](../questions/04-lead/L-039-kubernetes-platform-slos-error-budget-policy.md) | What SLOs should a Kubernetes platform team commit to? | Kubernetes | Concept |
+| [L-040](../questions/04-lead/L-040-ansible-push-config-versus-immutable-images.md) | Keep pushing config with Ansible, or move to immutable images? | Ansible | Decision |
+| [L-041](../questions/04-lead/L-041-ansible-compliance-remediation-with-audit-evidence.md) | Design compliance remediation with Ansible that auditors will accept | Ansible | Architecture |
+| [L-042](../questions/04-lead/L-042-ansible-bad-sshd-config-locks-out-fleet.md) | An Ansible change to sshd locked us out of the fleet: lead the recovery | Ansible | Incident |
+| [L-043](../questions/04-lead/L-043-azure-enterprise-landing-zone-expressroute.md) | Enterprise Azure landing zone with ExpressRoute connectivity | Azure | Architecture |
+| [L-044](../questions/04-lead/L-044-azure-regional-outage-bcdr-decision.md) | Leading a regional outage: when to fail over, and what the DR plan forgot | Azure | Incident |
+| [L-045](../questions/04-lead/L-045-azure-well-architected-review-programme-regulated.md) | Running a Well-Architected review programme for a regulated client | Azure | Architecture |
+| [L-049](../questions/04-lead/L-049-google-cloud-late-pipeline-at-finance-close.md) | The finance-close pipeline is late and the CFO is on the call | Google Cloud | Incident |
+| [L-050](../questions/04-lead/L-050-google-cloud-well-architected-review-gke-spanner-platform.md) | Google Cloud Well-Architected review of a two-region GKE and Spanner platform | Google Cloud | Architecture |
 
 ## Cloud Platform
 
@@ -323,6 +405,17 @@ Cloud foundations and shared platforms: accounts and subscriptions, networking, 
 | [F-037](../questions/01-foundations/F-037-kubernetes-configmap-versus-secret.md) | ConfigMap versus Secret in Kubernetes | Kubernetes | Concept |
 | [F-038](../questions/01-foundations/F-038-kubernetes-requests-limits-oomkilled.md) | Requests, limits and OOMKilled in Kubernetes | Kubernetes | Concept |
 | [F-039](../questions/01-foundations/F-039-kubernetes-service-types-and-ingress.md) | Service types and the path from the internet to a Pod | Kubernetes | Architecture |
+| [F-040](../questions/01-foundations/F-040-ansible-inventory-ad-hoc-versus-playbook.md) | Ansible inventory, ad-hoc commands and playbooks: when do you use which? | Ansible | Concept |
+| [F-041](../questions/01-foundations/F-041-ansible-idempotence-shell-versus-module.md) | Make an Ansible task idempotent: shell commands versus modules | Ansible | Hands-on |
+| [F-042](../questions/01-foundations/F-042-ansible-check-diff-limit-preview.md) | Preview an Ansible change safely with --check, --diff and --limit | Ansible | Hands-on |
+| [F-043](../questions/01-foundations/F-043-azure-management-groups-subscriptions-resource-groups.md) | Azure management groups, subscriptions and resource groups | Azure | Concept |
+| [F-044](../questions/01-foundations/F-044-azure-cannot-ssh-to-vm-nsg.md) | Can't SSH to an Azure VM: reading network security groups | Azure | Incident |
+| [F-045](../questions/01-foundations/F-045-azure-managed-identity-to-key-vault.md) | Reading a Key Vault secret with a managed identity | Azure | Hands-on |
+| [F-046](../questions/01-foundations/F-046-azure-well-architected-review-app-service-sql.md) | Azure Well-Architected review of an App Service and Azure SQL app | Azure | Architecture |
+| [F-047](../questions/01-foundations/F-047-google-cloud-resource-hierarchy-iam-roles.md) | Google Cloud resource hierarchy and IAM role types | Google Cloud | Concept |
+| [F-048](../questions/01-foundations/F-048-google-cloud-vpc-vm-cloud-sql-private-ip.md) | A Google Cloud VPC for a VM and a private Cloud SQL database | Google Cloud | Architecture |
+| [F-049](../questions/01-foundations/F-049-google-cloud-gcs-to-bigquery-partitioned-load.md) | Loading files from Cloud Storage into a partitioned BigQuery table | Google Cloud | Hands-on |
+| [F-050](../questions/01-foundations/F-050-google-cloud-well-architected-review-cloud-run.md) | Google Cloud Well-Architected review of a Cloud Run service | Google Cloud | Architecture |
 
 ### Cloud Platform · Practitioner
 
@@ -356,6 +449,16 @@ Cloud foundations and shared platforms: accounts and subscriptions, networking, 
 | [P-036](../questions/02-practitioner/P-036-kubernetes-hpa-not-scaling.md) | The Horizontal Pod Autoscaler isn't scaling | Kubernetes | Incident |
 | [P-037](../questions/02-practitioner/P-037-kubernetes-networkpolicy-design.md) | Designing NetworkPolicies for a namespace | Kubernetes | Architecture |
 | [P-039](../questions/02-practitioner/P-039-kubernetes-statefulset-versus-deployment.md) | StatefulSet versus Deployment | Kubernetes | Concept |
+| [P-040](../questions/02-practitioner/P-040-ansible-roles-handlers-variable-precedence.md) | Ansible roles, handlers and variable precedence: why didn't my value apply? | Ansible | Concept |
+| [P-041](../questions/02-practitioner/P-041-ansible-rolling-update-serial-max-fail-percentage.md) | Roll out an Ansible change in batches that stops when hosts fail | Ansible | Hands-on |
+| [P-042](../questions/02-practitioner/P-042-ansible-vault-secrets.md) | Ansible Vault: what it protects and what it doesn't | Ansible | Concept |
+| [P-043](../questions/02-practitioner/P-043-azure-private-endpoint-dns-hub-spoke.md) | Private endpoint works in the hub but not from the spoke: DNS in hub-and-spoke | Azure | Incident |
+| [P-044](../questions/02-practitioner/P-044-azure-aks-acr-workload-identity.md) | AKS, ACR and workload identity without stored secrets | Azure | Architecture |
+| [P-046](../questions/02-practitioner/P-046-azure-well-architected-review-aks-api.md) | Azure Well-Architected review of an API running on AKS | Azure | Architecture |
+| [P-047](../questions/02-practitioner/P-047-google-cloud-pubsub-dataflow-bigquery-late-data.md) | Pub/Sub, Dataflow and BigQuery: designing for late data | Google Cloud | Architecture |
+| [P-048](../questions/02-practitioner/P-048-google-cloud-gke-workload-identity-to-gcs.md) | GKE Workload Identity Federation: reading Cloud Storage without keys | Google Cloud | Hands-on |
+| [P-049](../questions/02-practitioner/P-049-google-cloud-bigquery-partition-cluster-cost.md) | BigQuery costs: partition, cluster or rewrite the dashboard? | Google Cloud | Decision |
+| [P-050](../questions/02-practitioner/P-050-google-cloud-well-architected-review-gke-cloud-sql.md) | Google Cloud Well-Architected review of a GKE service with Cloud SQL | Google Cloud | Architecture |
 
 ### Cloud Platform · Senior
 
@@ -394,6 +497,17 @@ Cloud foundations and shared platforms: accounts and subscriptions, networking, 
 | [S-037](../questions/03-senior/S-037-kubernetes-topology-spread-for-zone-resilience.md) | Spreading Pods across zones with topology spread constraints | Kubernetes | Architecture |
 | [S-038](../questions/03-senior/S-038-kubernetes-evicted-pods-disk-pressure.md) | Hundreds of evicted Pods and a node under DiskPressure | Kubernetes | Incident |
 | [S-039](../questions/03-senior/S-039-kubernetes-multi-tenant-namespace-security.md) | Designing a secure multi-tenant Kubernetes cluster | Kubernetes | Architecture |
+| [S-040](../questions/03-senior/S-040-ansible-phased-change-across-2000-hosts.md) | Design a phased Ansible rollout to 2,000 hosts | Ansible | Architecture |
+| [S-041](../questions/03-senior/S-041-ansible-partial-failure-midway.md) | An Ansible upgrade failed halfway through the fleet: what now? | Ansible | Incident |
+| [S-042](../questions/03-senior/S-042-ansible-playbook-performance-tuning.md) | Our Ansible run takes three hours: make it faster without making it riskier | Ansible | Hands-on |
+| [S-043](../questions/03-senior/S-043-azure-landing-zone-policy-guardrails.md) | An Azure landing zone with policy guardrails teams don't fight | Azure | Architecture |
+| [S-044](../questions/03-senior/S-044-azure-application-gateway-502-after-cert-rotation.md) | Application Gateway returns 502 after a certificate rotation | Azure | Incident |
+| [S-045](../questions/03-senior/S-045-azure-sql-zone-redundancy-versus-failover-groups.md) | Azure SQL: zone redundancy, failover groups, or both? | Azure | Decision |
+| [S-046](../questions/03-senior/S-046-azure-well-architected-review-event-analytics.md) | Azure Well-Architected review of an event analytics pipeline | Azure | Architecture |
+| [S-047](../questions/03-senior/S-047-google-cloud-vpc-service-controls-org-policy.md) | Guarding a Google Cloud data platform with organization policies and VPC Service Controls | Google Cloud | Architecture |
+| [S-048](../questions/03-senior/S-048-google-cloud-gke-regional-versus-zonal.md) | Regional or zonal GKE cluster for production? | Google Cloud | Decision |
+| [S-049](../questions/03-senior/S-049-google-cloud-bigquery-duplicates-and-freshness.md) | Duplicate orders and stale dashboards in a streaming BigQuery pipeline | Google Cloud | Incident |
+| [S-050](../questions/03-senior/S-050-google-cloud-well-architected-review-global-database.md) | Google Cloud Well-Architected review: Cloud SQL or Spanner for a global SaaS database | Google Cloud | Architecture |
 
 ### Cloud Platform · Lead
 
@@ -431,3 +545,20 @@ Cloud foundations and shared platforms: accounts and subscriptions, networking, 
 | [L-031](../questions/04-lead/L-031-python-tooling-standards-in-ci.md) | Set a quality bar for internal Python tools, enforced in CI | Python | Hands-on |
 | [L-032](../questions/04-lead/L-032-python-cost-anomaly-detector.md) | Build or buy a cloud cost anomaly detector | Python | Hands-on |
 | [L-033](../questions/04-lead/L-033-python-versus-go-for-platform-tools.md) | Python or Go for the platform team's tools? | Python | Decision |
+| [L-034](../questions/04-lead/L-034-kubernetes-one-cluster-versus-many.md) | One shared Kubernetes cluster or many: how do you decide? | Kubernetes | Decision |
+| [L-035](../questions/04-lead/L-035-kubernetes-upgrade-programme-deprecated-apis.md) | Run a Kubernetes upgrade programme across a fleet without surprises | Kubernetes | Hands-on |
+| [L-036](../questions/04-lead/L-036-kubernetes-api-server-overload-from-controller.md) | A new controller is overloading the Kubernetes API server: lead the incident | Kubernetes | Incident |
+| [L-037](../questions/04-lead/L-037-kubernetes-internal-developer-platform-golden-path.md) | Design the golden path for a new service on the internal Kubernetes platform | Kubernetes | Architecture |
+| [L-038](../questions/04-lead/L-038-kubernetes-shared-cluster-cost-allocation.md) | Who pays for the shared Kubernetes cluster? Choose a cost allocation model | Kubernetes | Decision |
+| [L-039](../questions/04-lead/L-039-kubernetes-platform-slos-error-budget-policy.md) | What SLOs should a Kubernetes platform team commit to? | Kubernetes | Concept |
+| [L-040](../questions/04-lead/L-040-ansible-push-config-versus-immutable-images.md) | Keep pushing config with Ansible, or move to immutable images? | Ansible | Decision |
+| [L-041](../questions/04-lead/L-041-ansible-compliance-remediation-with-audit-evidence.md) | Design compliance remediation with Ansible that auditors will accept | Ansible | Architecture |
+| [L-042](../questions/04-lead/L-042-ansible-bad-sshd-config-locks-out-fleet.md) | An Ansible change to sshd locked us out of the fleet: lead the recovery | Ansible | Incident |
+| [L-043](../questions/04-lead/L-043-azure-enterprise-landing-zone-expressroute.md) | Enterprise Azure landing zone with ExpressRoute connectivity | Azure | Architecture |
+| [L-044](../questions/04-lead/L-044-azure-regional-outage-bcdr-decision.md) | Leading a regional outage: when to fail over, and what the DR plan forgot | Azure | Incident |
+| [L-045](../questions/04-lead/L-045-azure-well-architected-review-programme-regulated.md) | Running a Well-Architected review programme for a regulated client | Azure | Architecture |
+| [L-046](../questions/04-lead/L-046-azure-databricks-lakehouse-freshness-cost.md) | An Azure Databricks lakehouse: buying freshness without burning money | Azure | Architecture |
+| [L-047](../questions/04-lead/L-047-google-cloud-bigquery-editions-versus-on-demand.md) | BigQuery editions or on-demand: choosing the organisation's pricing model | Google Cloud | Decision |
+| [L-048](../questions/04-lead/L-048-google-cloud-organization-shared-vpc.md) | Designing a Google Cloud organisation with Shared VPC | Google Cloud | Architecture |
+| [L-049](../questions/04-lead/L-049-google-cloud-late-pipeline-at-finance-close.md) | The finance-close pipeline is late and the CFO is on the call | Google Cloud | Incident |
+| [L-050](../questions/04-lead/L-050-google-cloud-well-architected-review-gke-spanner-platform.md) | Google Cloud Well-Architected review of a two-region GKE and Spanner platform | Google Cloud | Architecture |

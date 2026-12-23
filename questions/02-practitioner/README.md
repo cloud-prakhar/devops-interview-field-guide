@@ -6,11 +6,11 @@ You independently deploy or debug a service, test hypotheses, mitigate and verif
 
 ← [Foundations (Fresher to 2 years)](../01-foundations/README.md) · [Home](../../README.md) · [Senior (5–8 years)](../03-senior/README.md) →
 
-**Published questions:** 39 of the 50 planned for the first release.
+**Published questions:** 50 of the 50 planned for the first release.
 
-**By style:** Concept 7, Hands-on 10, Incident 13, Architecture 5, Decision 4
+**By style:** Concept 9, Hands-on 13, Incident 14, Architecture 9, Decision 5
 
-Practise under time pressure: [Practitioner mock interview](../../mock-interviews/practitioner-round-1.md)
+Practise under time pressure: Practitioner mock interviews, [round 1](../../mock-interviews/practitioner-round-1.md), [round 2](../../mock-interviews/practitioner-round-2.md)
 
 | ID | Question | Technology | Style | Roles | Domains |
 | --- | --- | --- | --- | --- | --- |
@@ -53,3 +53,14 @@ Practise under time pressure: [Practitioner mock interview](../../mock-interview
 | [P-037](../../questions/02-practitioner/P-037-kubernetes-networkpolicy-design.md) | Designing NetworkPolicies for a namespace | Kubernetes | Architecture | Cloud Platform, DevOps, SRE | Security, Networking, Architecture |
 | [P-038](../../questions/02-practitioner/P-038-kubernetes-ingress-502-503-504.md) | Ingress returns 502, 503 or 504 | Kubernetes | Incident | SRE, DevOps | Networking, Reliability |
 | [P-039](../../questions/02-practitioner/P-039-kubernetes-statefulset-versus-deployment.md) | StatefulSet versus Deployment | Kubernetes | Concept | Cloud Platform, SRE, DevOps | Databases, Reliability |
+| [P-040](../../questions/02-practitioner/P-040-ansible-roles-handlers-variable-precedence.md) | Ansible roles, handlers and variable precedence: why didn't my value apply? | Ansible | Concept | DevOps, SRE, Cloud Platform | Architecture, Reliability |
+| [P-041](../../questions/02-practitioner/P-041-ansible-rolling-update-serial-max-fail-percentage.md) | Roll out an Ansible change in batches that stops when hosts fail | Ansible | Hands-on | SRE, DevOps, Cloud Platform | Reliability |
+| [P-042](../../questions/02-practitioner/P-042-ansible-vault-secrets.md) | Ansible Vault: what it protects and what it doesn't | Ansible | Concept | DevOps, SRE, Cloud Platform | Security |
+| [P-043](../../questions/02-practitioner/P-043-azure-private-endpoint-dns-hub-spoke.md) | Private endpoint works in the hub but not from the spoke: DNS in hub-and-spoke | Azure | Incident | Cloud Platform, SRE, DevOps | Networking, Databases, Security |
+| [P-044](../../questions/02-practitioner/P-044-azure-aks-acr-workload-identity.md) | AKS, ACR and workload identity without stored secrets | Azure | Architecture | Cloud Platform, DevOps | Architecture, Security |
+| [P-045](../../questions/02-practitioner/P-045-azure-kql-alert-failed-requests.md) | A KQL alert on failed requests that doesn't cry wolf | Azure | Hands-on | SRE, DevOps | Reliability, Performance |
+| [P-046](../../questions/02-practitioner/P-046-azure-well-architected-review-aks-api.md) | Azure Well-Architected review of an API running on AKS | Azure | Architecture | Cloud Platform, SRE, DevOps | Well-Architected, Reliability, Security, Cost |
+| [P-047](../../questions/02-practitioner/P-047-google-cloud-pubsub-dataflow-bigquery-late-data.md) | Pub/Sub, Dataflow and BigQuery: designing for late data | Google Cloud | Architecture | DevOps, Cloud Platform | Analytics, Reliability, Architecture |
+| [P-048](../../questions/02-practitioner/P-048-google-cloud-gke-workload-identity-to-gcs.md) | GKE Workload Identity Federation: reading Cloud Storage without keys | Google Cloud | Hands-on | Cloud Platform, DevOps | Security |
+| [P-049](../../questions/02-practitioner/P-049-google-cloud-bigquery-partition-cluster-cost.md) | BigQuery costs: partition, cluster or rewrite the dashboard? | Google Cloud | Decision | Cloud Platform, DevOps | Cost, Analytics, Performance |
+| [P-050](../../questions/02-practitioner/P-050-google-cloud-well-architected-review-gke-cloud-sql.md) | Google Cloud Well-Architected review of a GKE service with Cloud SQL | Google Cloud | Architecture | Cloud Platform, SRE, DevOps | Well-Architected, Reliability, Security, Cost |

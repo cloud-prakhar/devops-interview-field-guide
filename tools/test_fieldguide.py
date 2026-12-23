@@ -212,6 +212,14 @@ class ValidatorTests(unittest.TestCase):
         self.assertTrue(any("Practitioner: no mock interview round" in e for e in rep.errors), rep.errors)
         self.assertFalse(any("Foundations: no mock interview round" in e for e in rep.errors), rep.errors)
 
+    def test_band_readme_links_every_mock_round(self):
+        self.repo.write("mock-interviews/foundations-round-2.md",
+                        "# Mock 2\n\n[Home](../README.md)\n\n1. F-001\n")
+        self.repo.build()
+        readme = (self.repo.dir / "questions" / "01-foundations" / "README.md").read_text(encoding="utf-8")
+        self.assertIn("foundations-round-1.md", readme)
+        self.assertIn("foundations-round-2.md", readme)
+
     def test_documented_example_key_is_allowed(self):
         art = make_article() + "\naws_access_key_id = AKIA" + "IOSFODNN7EXAMPLE\n"
         self.repo.write("questions/01-foundations/F-001-sample.md", art)

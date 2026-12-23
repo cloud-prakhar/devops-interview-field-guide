@@ -8,15 +8,15 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 
 | Domain | Foundations | Practitioner | Senior | Lead |
 | --- | ---: | ---: | ---: | ---: |
-| [Architecture and infrastructure](#architecture-and-infrastructure) | 14 | 13 | 15 | 17 |
-| [Monitoring and reliability](#monitoring-and-reliability) | 26 | 24 | 25 | 20 |
-| [Networking](#networking) | 7 | 7 | 4 | 2 |
-| [Databases](#databases) | 3 | 4 | 3 | 3 |
-| [Analytics](#analytics) | 1 | 2 | 1 | 3 |
-| [Security](#security) | 14 | 16 | 14 | 20 |
-| [Performance optimization](#performance-optimization) | 7 | 13 | 16 | 4 |
-| [Cost and FinOps](#cost-and-finops) | 4 | 5 | 8 | 11 |
-| [Well-Architected reviews](#well-architected-reviews) | 1 | 1 | 2 | 2 |
+| [Architecture and infrastructure](#architecture-and-infrastructure) | 17 | 16 | 19 | 27 |
+| [Monitoring and reliability](#monitoring-and-reliability) | 31 | 30 | 33 | 32 |
+| [Networking](#networking) | 9 | 8 | 5 | 4 |
+| [Databases](#databases) | 5 | 5 | 6 | 5 |
+| [Analytics](#analytics) | 2 | 4 | 4 | 6 |
+| [Security](#security) | 21 | 22 | 18 | 29 |
+| [Performance optimization](#performance-optimization) | 8 | 15 | 19 | 7 |
+| [Cost and FinOps](#cost-and-finops) | 5 | 8 | 10 | 16 |
+| [Well-Architected reviews](#well-architected-reviews) | 3 | 3 | 5 | 4 |
 
 ## Architecture and infrastructure
 
@@ -36,6 +36,9 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [F-029](../questions/01-foundations/F-029-terraform-count-versus-for-each.md) | Choose between count and for_each in Terraform | Foundations | Terraform | Decision |
 | [F-034](../questions/01-foundations/F-034-kubernetes-pod-deployment-service.md) | Pod, Deployment and Service in Kubernetes: who does what? | Foundations | Kubernetes | Concept |
 | [F-039](../questions/01-foundations/F-039-kubernetes-service-types-and-ingress.md) | Service types and the path from the internet to a Pod | Foundations | Kubernetes | Architecture |
+| [F-040](../questions/01-foundations/F-040-ansible-inventory-ad-hoc-versus-playbook.md) | Ansible inventory, ad-hoc commands and playbooks: when do you use which? | Foundations | Ansible | Concept |
+| [F-043](../questions/01-foundations/F-043-azure-management-groups-subscriptions-resource-groups.md) | Azure management groups, subscriptions and resource groups | Foundations | Azure | Concept |
+| [F-047](../questions/01-foundations/F-047-google-cloud-resource-hierarchy-iam-roles.md) | Google Cloud resource hierarchy and IAM role types | Foundations | Google Cloud | Concept |
 | [P-001](../questions/02-practitioner/P-001-three-tier-orders-on-aws.md) | Trace an order through a three-tier AWS design | Practitioner | AWS | Architecture |
 | [P-007](../questions/02-practitioner/P-007-streaming-events-to-athena.md) | Stream app events to S3 for Athena, with late and duplicate events | Practitioner | AWS | Architecture |
 | [P-008](../questions/02-practitioner/P-008-sqs-lambda-order-pipeline-review.md) | Design and review an SQS + Lambda order pipeline | Practitioner | AWS | Architecture |
@@ -49,6 +52,9 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [P-032](../questions/02-practitioner/P-032-python-pytest-and-mocking-for-automation.md) | Test automation scripts with pytest and mocks | Practitioner | Python | Hands-on |
 | [P-033](../questions/02-practitioner/P-033-python-gil-threads-asyncio-processes.md) | The GIL: threads, asyncio or processes in Python? | Practitioner | Python | Concept |
 | [P-037](../questions/02-practitioner/P-037-kubernetes-networkpolicy-design.md) | Designing NetworkPolicies for a namespace | Practitioner | Kubernetes | Architecture |
+| [P-040](../questions/02-practitioner/P-040-ansible-roles-handlers-variable-precedence.md) | Ansible roles, handlers and variable precedence: why didn't my value apply? | Practitioner | Ansible | Concept |
+| [P-044](../questions/02-practitioner/P-044-azure-aks-acr-workload-identity.md) | AKS, ACR and workload identity without stored secrets | Practitioner | Azure | Architecture |
+| [P-047](../questions/02-practitioner/P-047-google-cloud-pubsub-dataflow-bigquery-late-data.md) | Pub/Sub, Dataflow and BigQuery: designing for late data | Practitioner | Google Cloud | Architecture |
 | [S-001](../questions/03-senior/S-001-hung-process-health-checks.md) | Detect, route around and replace a hung web process | Senior | AWS | Architecture |
 | [S-003](../questions/03-senior/S-003-multi-account-landing-zone.md) | How would you structure AWS accounts for forty product teams? | Senior | AWS | Architecture |
 | [S-009](../questions/03-senior/S-009-monorepo-versus-polyrepo.md) | Monorepo or many repositories: how would you decide for twelve services? | Senior | Git and GitHub | Decision |
@@ -64,6 +70,10 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [S-035](../questions/03-senior/S-035-kubernetes-in-place-versus-blue-green-cluster-upgrade.md) | In-place or blue/green: how should we upgrade Kubernetes clusters? | Senior | Kubernetes | Decision |
 | [S-037](../questions/03-senior/S-037-kubernetes-topology-spread-for-zone-resilience.md) | Spreading Pods across zones with topology spread constraints | Senior | Kubernetes | Architecture |
 | [S-039](../questions/03-senior/S-039-kubernetes-multi-tenant-namespace-security.md) | Designing a secure multi-tenant Kubernetes cluster | Senior | Kubernetes | Architecture |
+| [S-040](../questions/03-senior/S-040-ansible-phased-change-across-2000-hosts.md) | Design a phased Ansible rollout to 2,000 hosts | Senior | Ansible | Architecture |
+| [S-043](../questions/03-senior/S-043-azure-landing-zone-policy-guardrails.md) | An Azure landing zone with policy guardrails teams don't fight | Senior | Azure | Architecture |
+| [S-047](../questions/03-senior/S-047-google-cloud-vpc-service-controls-org-policy.md) | Guarding a Google Cloud data platform with organization policies and VPC Service Controls | Senior | Google Cloud | Architecture |
+| [S-048](../questions/03-senior/S-048-google-cloud-gke-regional-versus-zonal.md) | Regional or zonal GKE cluster for production? | Senior | Google Cloud | Decision |
 | [L-001](../questions/04-lead/L-001-second-region-for-contractual-rto.md) | Does a second region justify its cost? | Lead | AWS | Decision |
 | [L-002](../questions/04-lead/L-002-single-account-to-multi-account.md) | How do you move a company from one big AWS account to many, without stopping delivery? | Lead | AWS | Architecture |
 | [L-003](../questions/04-lead/L-003-regional-dependency-outage-command.md) | A regional AWS service is impaired and checkout is failing: do you fail over? | Lead | AWS | Incident |
@@ -81,6 +91,16 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [L-028](../questions/04-lead/L-028-brownfield-import-program.md) | Run a programme to bring 3,000 hand-made resources under Terraform | Lead | Terraform | Hands-on |
 | [L-029](../questions/04-lead/L-029-self-service-platform-versus-ticket-queue.md) | Self-service infrastructure or a ticket queue? | Lead | Terraform | Decision |
 | [L-033](../questions/04-lead/L-033-python-versus-go-for-platform-tools.md) | Python or Go for the platform team's tools? | Lead | Python | Decision |
+| [L-034](../questions/04-lead/L-034-kubernetes-one-cluster-versus-many.md) | One shared Kubernetes cluster or many: how do you decide? | Lead | Kubernetes | Decision |
+| [L-035](../questions/04-lead/L-035-kubernetes-upgrade-programme-deprecated-apis.md) | Run a Kubernetes upgrade programme across a fleet without surprises | Lead | Kubernetes | Hands-on |
+| [L-037](../questions/04-lead/L-037-kubernetes-internal-developer-platform-golden-path.md) | Design the golden path for a new service on the internal Kubernetes platform | Lead | Kubernetes | Architecture |
+| [L-038](../questions/04-lead/L-038-kubernetes-shared-cluster-cost-allocation.md) | Who pays for the shared Kubernetes cluster? Choose a cost allocation model | Lead | Kubernetes | Decision |
+| [L-040](../questions/04-lead/L-040-ansible-push-config-versus-immutable-images.md) | Keep pushing config with Ansible, or move to immutable images? | Lead | Ansible | Decision |
+| [L-041](../questions/04-lead/L-041-ansible-compliance-remediation-with-audit-evidence.md) | Design compliance remediation with Ansible that auditors will accept | Lead | Ansible | Architecture |
+| [L-043](../questions/04-lead/L-043-azure-enterprise-landing-zone-expressroute.md) | Enterprise Azure landing zone with ExpressRoute connectivity | Lead | Azure | Architecture |
+| [L-044](../questions/04-lead/L-044-azure-regional-outage-bcdr-decision.md) | Leading a regional outage: when to fail over, and what the DR plan forgot | Lead | Azure | Incident |
+| [L-046](../questions/04-lead/L-046-azure-databricks-lakehouse-freshness-cost.md) | An Azure Databricks lakehouse: buying freshness without burning money | Lead | Azure | Architecture |
+| [L-048](../questions/04-lead/L-048-google-cloud-organization-shared-vpc.md) | Designing a Google Cloud organisation with Shared VPC | Lead | Google Cloud | Architecture |
 
 ## Monitoring and reliability
 
@@ -112,6 +132,11 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [F-036](../questions/01-foundations/F-036-kubernetes-crashloopbackoff.md) | A Pod is in CrashLoopBackOff: find out why | Foundations | Kubernetes | Incident |
 | [F-037](../questions/01-foundations/F-037-kubernetes-configmap-versus-secret.md) | ConfigMap versus Secret in Kubernetes | Foundations | Kubernetes | Concept |
 | [F-038](../questions/01-foundations/F-038-kubernetes-requests-limits-oomkilled.md) | Requests, limits and OOMKilled in Kubernetes | Foundations | Kubernetes | Concept |
+| [F-040](../questions/01-foundations/F-040-ansible-inventory-ad-hoc-versus-playbook.md) | Ansible inventory, ad-hoc commands and playbooks: when do you use which? | Foundations | Ansible | Concept |
+| [F-041](../questions/01-foundations/F-041-ansible-idempotence-shell-versus-module.md) | Make an Ansible task idempotent: shell commands versus modules | Foundations | Ansible | Hands-on |
+| [F-042](../questions/01-foundations/F-042-ansible-check-diff-limit-preview.md) | Preview an Ansible change safely with --check, --diff and --limit | Foundations | Ansible | Hands-on |
+| [F-046](../questions/01-foundations/F-046-azure-well-architected-review-app-service-sql.md) | Azure Well-Architected review of an App Service and Azure SQL app | Foundations | Azure | Architecture |
+| [F-050](../questions/01-foundations/F-050-google-cloud-well-architected-review-cloud-run.md) | Google Cloud Well-Architected review of a Cloud Run service | Foundations | Google Cloud | Architecture |
 | [P-002](../questions/02-practitioner/P-002-rds-connection-exhaustion.md) | “Too many clients” during a traffic spike | Practitioner | AWS | Incident |
 | [P-005](../questions/02-practitioner/P-005-logs-insights-latency-and-errors.md) | Find the slow endpoint with CloudWatch Logs Insights | Practitioner | AWS | Hands-on |
 | [P-006](../questions/02-practitioner/P-006-route-53-cutover-plan.md) | Cut a public API over to a new load balancer with Route 53 | Practitioner | AWS | Decision |
@@ -136,6 +161,12 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [P-036](../questions/02-practitioner/P-036-kubernetes-hpa-not-scaling.md) | The Horizontal Pod Autoscaler isn't scaling | Practitioner | Kubernetes | Incident |
 | [P-038](../questions/02-practitioner/P-038-kubernetes-ingress-502-503-504.md) | Ingress returns 502, 503 or 504 | Practitioner | Kubernetes | Incident |
 | [P-039](../questions/02-practitioner/P-039-kubernetes-statefulset-versus-deployment.md) | StatefulSet versus Deployment | Practitioner | Kubernetes | Concept |
+| [P-040](../questions/02-practitioner/P-040-ansible-roles-handlers-variable-precedence.md) | Ansible roles, handlers and variable precedence: why didn't my value apply? | Practitioner | Ansible | Concept |
+| [P-041](../questions/02-practitioner/P-041-ansible-rolling-update-serial-max-fail-percentage.md) | Roll out an Ansible change in batches that stops when hosts fail | Practitioner | Ansible | Hands-on |
+| [P-045](../questions/02-practitioner/P-045-azure-kql-alert-failed-requests.md) | A KQL alert on failed requests that doesn't cry wolf | Practitioner | Azure | Hands-on |
+| [P-046](../questions/02-practitioner/P-046-azure-well-architected-review-aks-api.md) | Azure Well-Architected review of an API running on AKS | Practitioner | Azure | Architecture |
+| [P-047](../questions/02-practitioner/P-047-google-cloud-pubsub-dataflow-bigquery-late-data.md) | Pub/Sub, Dataflow and BigQuery: designing for late data | Practitioner | Google Cloud | Architecture |
+| [P-050](../questions/02-practitioner/P-050-google-cloud-well-architected-review-gke-cloud-sql.md) | Google Cloud Well-Architected review of a GKE service with Cloud SQL | Practitioner | Google Cloud | Architecture |
 | [S-001](../questions/03-senior/S-001-hung-process-health-checks.md) | Detect, route around and replace a hung web process | Senior | AWS | Architecture |
 | [S-002](../questions/03-senior/S-002-capacity-for-zone-loss.md) | How much capacity do you need to survive losing a zone? | Senior | AWS | Decision |
 | [S-004](../questions/03-senior/S-004-aurora-failover-errors.md) | Why did errors last ten minutes after a 30-second Aurora failover? | Senior | AWS | Incident |
@@ -161,6 +192,14 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [S-035](../questions/03-senior/S-035-kubernetes-in-place-versus-blue-green-cluster-upgrade.md) | In-place or blue/green: how should we upgrade Kubernetes clusters? | Senior | Kubernetes | Decision |
 | [S-037](../questions/03-senior/S-037-kubernetes-topology-spread-for-zone-resilience.md) | Spreading Pods across zones with topology spread constraints | Senior | Kubernetes | Architecture |
 | [S-038](../questions/03-senior/S-038-kubernetes-evicted-pods-disk-pressure.md) | Hundreds of evicted Pods and a node under DiskPressure | Senior | Kubernetes | Incident |
+| [S-040](../questions/03-senior/S-040-ansible-phased-change-across-2000-hosts.md) | Design a phased Ansible rollout to 2,000 hosts | Senior | Ansible | Architecture |
+| [S-041](../questions/03-senior/S-041-ansible-partial-failure-midway.md) | An Ansible upgrade failed halfway through the fleet: what now? | Senior | Ansible | Incident |
+| [S-044](../questions/03-senior/S-044-azure-application-gateway-502-after-cert-rotation.md) | Application Gateway returns 502 after a certificate rotation | Senior | Azure | Incident |
+| [S-045](../questions/03-senior/S-045-azure-sql-zone-redundancy-versus-failover-groups.md) | Azure SQL: zone redundancy, failover groups, or both? | Senior | Azure | Decision |
+| [S-046](../questions/03-senior/S-046-azure-well-architected-review-event-analytics.md) | Azure Well-Architected review of an event analytics pipeline | Senior | Azure | Architecture |
+| [S-048](../questions/03-senior/S-048-google-cloud-gke-regional-versus-zonal.md) | Regional or zonal GKE cluster for production? | Senior | Google Cloud | Decision |
+| [S-049](../questions/03-senior/S-049-google-cloud-bigquery-duplicates-and-freshness.md) | Duplicate orders and stale dashboards in a streaming BigQuery pipeline | Senior | Google Cloud | Incident |
+| [S-050](../questions/03-senior/S-050-google-cloud-well-architected-review-global-database.md) | Google Cloud Well-Architected review: Cloud SQL or Spanner for a global SaaS database | Senior | Google Cloud | Architecture |
 | [L-001](../questions/04-lead/L-001-second-region-for-contractual-rto.md) | Does a second region justify its cost? | Lead | AWS | Decision |
 | [L-003](../questions/04-lead/L-003-regional-dependency-outage-command.md) | A regional AWS service is impaired and checkout is failing: do you fail over? | Lead | AWS | Incident |
 | [L-005](../questions/04-lead/L-005-finance-data-freshness-slo.md) | Design a data freshness SLO for finance that auditors will accept | Lead | AWS | Architecture |
@@ -181,6 +220,18 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [L-028](../questions/04-lead/L-028-brownfield-import-program.md) | Run a programme to bring 3,000 hand-made resources under Terraform | Lead | Terraform | Hands-on |
 | [L-030](../questions/04-lead/L-030-automation-deleted-production-backups-postmortem.md) | Our cleanup script deleted production backups: run the postmortem | Lead | Python | Incident |
 | [L-031](../questions/04-lead/L-031-python-tooling-standards-in-ci.md) | Set a quality bar for internal Python tools, enforced in CI | Lead | Python | Hands-on |
+| [L-035](../questions/04-lead/L-035-kubernetes-upgrade-programme-deprecated-apis.md) | Run a Kubernetes upgrade programme across a fleet without surprises | Lead | Kubernetes | Hands-on |
+| [L-036](../questions/04-lead/L-036-kubernetes-api-server-overload-from-controller.md) | A new controller is overloading the Kubernetes API server: lead the incident | Lead | Kubernetes | Incident |
+| [L-037](../questions/04-lead/L-037-kubernetes-internal-developer-platform-golden-path.md) | Design the golden path for a new service on the internal Kubernetes platform | Lead | Kubernetes | Architecture |
+| [L-039](../questions/04-lead/L-039-kubernetes-platform-slos-error-budget-policy.md) | What SLOs should a Kubernetes platform team commit to? | Lead | Kubernetes | Concept |
+| [L-040](../questions/04-lead/L-040-ansible-push-config-versus-immutable-images.md) | Keep pushing config with Ansible, or move to immutable images? | Lead | Ansible | Decision |
+| [L-041](../questions/04-lead/L-041-ansible-compliance-remediation-with-audit-evidence.md) | Design compliance remediation with Ansible that auditors will accept | Lead | Ansible | Architecture |
+| [L-042](../questions/04-lead/L-042-ansible-bad-sshd-config-locks-out-fleet.md) | An Ansible change to sshd locked us out of the fleet: lead the recovery | Lead | Ansible | Incident |
+| [L-043](../questions/04-lead/L-043-azure-enterprise-landing-zone-expressroute.md) | Enterprise Azure landing zone with ExpressRoute connectivity | Lead | Azure | Architecture |
+| [L-044](../questions/04-lead/L-044-azure-regional-outage-bcdr-decision.md) | Leading a regional outage: when to fail over, and what the DR plan forgot | Lead | Azure | Incident |
+| [L-045](../questions/04-lead/L-045-azure-well-architected-review-programme-regulated.md) | Running a Well-Architected review programme for a regulated client | Lead | Azure | Architecture |
+| [L-049](../questions/04-lead/L-049-google-cloud-late-pipeline-at-finance-close.md) | The finance-close pipeline is late and the CFO is on the call | Lead | Google Cloud | Incident |
+| [L-050](../questions/04-lead/L-050-google-cloud-well-architected-review-gke-spanner-platform.md) | Google Cloud Well-Architected review of a two-region GKE and Spanner platform | Lead | Google Cloud | Architecture |
 
 ## Networking
 
@@ -193,6 +244,8 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [F-031](../questions/01-foundations/F-031-python-call-an-http-api-safely.md) | Call an HTTP API safely from a Python script | Foundations | Python | Hands-on |
 | [F-035](../questions/01-foundations/F-035-kubernetes-failing-readiness-probe.md) | A deploy is stuck: new Pods are Running but never Ready | Foundations | Kubernetes | Incident |
 | [F-039](../questions/01-foundations/F-039-kubernetes-service-types-and-ingress.md) | Service types and the path from the internet to a Pod | Foundations | Kubernetes | Architecture |
+| [F-044](../questions/01-foundations/F-044-azure-cannot-ssh-to-vm-nsg.md) | Can't SSH to an Azure VM: reading network security groups | Foundations | Azure | Incident |
+| [F-048](../questions/01-foundations/F-048-google-cloud-vpc-vm-cloud-sql-private-ip.md) | A Google Cloud VPC for a VM and a private Cloud SQL database | Foundations | Google Cloud | Architecture |
 | [P-001](../questions/02-practitioner/P-001-three-tier-orders-on-aws.md) | Trace an order through a three-tier AWS design | Practitioner | AWS | Architecture |
 | [P-004](../questions/02-practitioner/P-004-nat-gateway-versus-vpc-endpoints.md) | NAT gateway or VPC endpoints for AWS traffic? | Practitioner | AWS | Decision |
 | [P-006](../questions/02-practitioner/P-006-route-53-cutover-plan.md) | Cut a public API over to a new load balancer with Route 53 | Practitioner | AWS | Decision |
@@ -200,12 +253,16 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [P-021](../questions/02-practitioner/P-021-tcp-states-ss-and-time-wait.md) | TCP states, `ss`, and the truth about TIME_WAIT | Practitioner | Linux | Concept |
 | [P-037](../questions/02-practitioner/P-037-kubernetes-networkpolicy-design.md) | Designing NetworkPolicies for a namespace | Practitioner | Kubernetes | Architecture |
 | [P-038](../questions/02-practitioner/P-038-kubernetes-ingress-502-503-504.md) | Ingress returns 502, 503 or 504 | Practitioner | Kubernetes | Incident |
+| [P-043](../questions/02-practitioner/P-043-azure-private-endpoint-dns-hub-spoke.md) | Private endpoint works in the hub but not from the spoke: DNS in hub-and-spoke | Practitioner | Azure | Incident |
 | [S-006](../questions/03-senior/S-006-cross-zone-data-transfer-cost.md) | Should we cut cross-zone traffic to save money, and what does it cost us in resilience? | Senior | AWS | Decision |
 | [S-008](../questions/03-senior/S-008-5xx-after-deploy-behind-cloudfront.md) | 5xx errors after a deploy behind CloudFront and an ALB: how do you lead it? | Senior | AWS | Incident |
 | [S-018](../questions/03-senior/S-018-new-connections-dropped-conntrack-and-listen-queue.md) | New connections time out at peak while existing ones work | Senior | Linux | Incident |
 | [S-036](../questions/03-senior/S-036-kubernetes-dns-ndots-latency.md) | Slow external calls and a busy CoreDNS: the ndots problem | Senior | Kubernetes | Incident |
+| [S-044](../questions/03-senior/S-044-azure-application-gateway-502-after-cert-rotation.md) | Application Gateway returns 502 after a certificate rotation | Senior | Azure | Incident |
 | [L-008](../questions/04-lead/L-008-transit-gateway-privatelink-or-lattice.md) | Transit Gateway, PrivateLink or VPC Lattice: how should sixty VPCs talk to each other? | Lead | AWS | Architecture |
 | [L-027](../questions/04-lead/L-027-mass-drift-after-provider-bug.md) | Hundreds of Terraform plans suddenly show changes overnight | Lead | Terraform | Incident |
+| [L-043](../questions/04-lead/L-043-azure-enterprise-landing-zone-expressroute.md) | Enterprise Azure landing zone with ExpressRoute connectivity | Lead | Azure | Architecture |
+| [L-048](../questions/04-lead/L-048-google-cloud-organization-shared-vpc.md) | Designing a Google Cloud organisation with Shared VPC | Lead | Google Cloud | Architecture |
 
 ## Databases
 
@@ -214,28 +271,45 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [F-009](../questions/01-foundations/F-009-choose-ec2-storage.md) | EBS, instance store, EFS or S3? | Foundations | AWS | Concept |
 | [F-011](../questions/01-foundations/F-011-well-architected-review-single-ec2-site.md) | Well-Architected review of a one-server website | Foundations | AWS | Architecture |
 | [F-028](../questions/01-foundations/F-028-read-a-terraform-plan-update-versus-replace.md) | Read a Terraform plan: update in place versus replace | Foundations | Terraform | Concept |
+| [F-046](../questions/01-foundations/F-046-azure-well-architected-review-app-service-sql.md) | Azure Well-Architected review of an App Service and Azure SQL app | Foundations | Azure | Architecture |
+| [F-048](../questions/01-foundations/F-048-google-cloud-vpc-vm-cloud-sql-private-ip.md) | A Google Cloud VPC for a VM and a private Cloud SQL database | Foundations | Google Cloud | Architecture |
 | [P-001](../questions/02-practitioner/P-001-three-tier-orders-on-aws.md) | Trace an order through a three-tier AWS design | Practitioner | AWS | Architecture |
 | [P-002](../questions/02-practitioner/P-002-rds-connection-exhaustion.md) | “Too many clients” during a traffic spike | Practitioner | AWS | Incident |
 | [P-008](../questions/02-practitioner/P-008-sqs-lambda-order-pipeline-review.md) | Design and review an SQS + Lambda order pipeline | Practitioner | AWS | Architecture |
 | [P-039](../questions/02-practitioner/P-039-kubernetes-statefulset-versus-deployment.md) | StatefulSet versus Deployment | Practitioner | Kubernetes | Concept |
+| [P-043](../questions/02-practitioner/P-043-azure-private-endpoint-dns-hub-spoke.md) | Private endpoint works in the hub but not from the spoke: DNS in hub-and-spoke | Practitioner | Azure | Incident |
 | [S-004](../questions/03-senior/S-004-aurora-failover-errors.md) | Why did errors last ten minutes after a 30-second Aurora failover? | Senior | AWS | Incident |
 | [S-005](../questions/03-senior/S-005-dynamodb-hot-partition.md) | Why is DynamoDB throttling when the table is far below its capacity? | Senior | AWS | Incident |
 | [S-026](../questions/03-senior/S-026-ci-plan-wants-to-destroy-prod-database.md) | The CI plan says it will destroy the production database | Senior | Terraform | Incident |
+| [S-045](../questions/03-senior/S-045-azure-sql-zone-redundancy-versus-failover-groups.md) | Azure SQL: zone redundancy, failover groups, or both? | Senior | Azure | Decision |
+| [S-049](../questions/03-senior/S-049-google-cloud-bigquery-duplicates-and-freshness.md) | Duplicate orders and stale dashboards in a streaming BigQuery pipeline | Senior | Google Cloud | Incident |
+| [S-050](../questions/03-senior/S-050-google-cloud-well-architected-review-global-database.md) | Google Cloud Well-Architected review: Cloud SQL or Spanner for a global SaaS database | Senior | Google Cloud | Architecture |
 | [L-001](../questions/04-lead/L-001-second-region-for-contractual-rto.md) | Does a second region justify its cost? | Lead | AWS | Decision |
 | [L-007](../questions/04-lead/L-007-postgres-to-aurora-within-downtime-budget.md) | Move a 3 TB PostgreSQL database to Aurora with at most 15 minutes of downtime | Lead | AWS | Decision |
 | [L-030](../questions/04-lead/L-030-automation-deleted-production-backups-postmortem.md) | Our cleanup script deleted production backups: run the postmortem | Lead | Python | Incident |
+| [L-044](../questions/04-lead/L-044-azure-regional-outage-bcdr-decision.md) | Leading a regional outage: when to fail over, and what the DR plan forgot | Lead | Azure | Incident |
+| [L-050](../questions/04-lead/L-050-google-cloud-well-architected-review-gke-spanner-platform.md) | Google Cloud Well-Architected review of a two-region GKE and Spanner platform | Lead | Google Cloud | Architecture |
 
 ## Analytics
 
 | ID | Question | Band | Technology | Style |
 | --- | --- | --- | --- | --- |
 | [F-007](../questions/01-foundations/F-007-s3-lifecycle-for-log-archives.md) | Choose S3 storage classes for a year of logs | Foundations | AWS | Decision |
+| [F-049](../questions/01-foundations/F-049-google-cloud-gcs-to-bigquery-partitioned-load.md) | Loading files from Cloud Storage into a partitioned BigQuery table | Foundations | Google Cloud | Hands-on |
 | [P-003](../questions/02-practitioner/P-003-cross-account-s3-access-denied.md) | Cross-account S3 read fails with AccessDenied | Practitioner | AWS | Incident |
 | [P-007](../questions/02-practitioner/P-007-streaming-events-to-athena.md) | Stream app events to S3 for Athena, with late and duplicate events | Practitioner | AWS | Architecture |
+| [P-047](../questions/02-practitioner/P-047-google-cloud-pubsub-dataflow-bigquery-late-data.md) | Pub/Sub, Dataflow and BigQuery: designing for late data | Practitioner | Google Cloud | Architecture |
+| [P-049](../questions/02-practitioner/P-049-google-cloud-bigquery-partition-cluster-cost.md) | BigQuery costs: partition, cluster or rewrite the dashboard? | Practitioner | Google Cloud | Decision |
 | [S-007](../questions/03-senior/S-007-well-architected-review-analytics-pipeline.md) | Review a nightly S3, Glue and Athena pipeline against the AWS Well-Architected Data Analytics Lens | Senior | AWS | Architecture |
+| [S-046](../questions/03-senior/S-046-azure-well-architected-review-event-analytics.md) | Azure Well-Architected review of an event analytics pipeline | Senior | Azure | Architecture |
+| [S-047](../questions/03-senior/S-047-google-cloud-vpc-service-controls-org-policy.md) | Guarding a Google Cloud data platform with organization policies and VPC Service Controls | Senior | Google Cloud | Architecture |
+| [S-049](../questions/03-senior/S-049-google-cloud-bigquery-duplicates-and-freshness.md) | Duplicate orders and stale dashboards in a streaming BigQuery pipeline | Senior | Google Cloud | Incident |
 | [L-005](../questions/04-lead/L-005-finance-data-freshness-slo.md) | Design a data freshness SLO for finance that auditors will accept | Lead | AWS | Architecture |
 | [L-012](../questions/04-lead/L-012-dora-metrics-from-git-and-deploy-data.md) | DORA metrics from Git and deployment data, without gaming them | Lead | Git and GitHub | Concept |
 | [L-032](../questions/04-lead/L-032-python-cost-anomaly-detector.md) | Build or buy a cloud cost anomaly detector | Lead | Python | Hands-on |
+| [L-046](../questions/04-lead/L-046-azure-databricks-lakehouse-freshness-cost.md) | An Azure Databricks lakehouse: buying freshness without burning money | Lead | Azure | Architecture |
+| [L-047](../questions/04-lead/L-047-google-cloud-bigquery-editions-versus-on-demand.md) | BigQuery editions or on-demand: choosing the organisation's pricing model | Lead | Google Cloud | Decision |
+| [L-049](../questions/04-lead/L-049-google-cloud-late-pipeline-at-finance-close.md) | The finance-close pipeline is late and the CFO is on the call | Lead | Google Cloud | Incident |
 
 ## Security
 
@@ -255,6 +329,13 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [F-032](../questions/01-foundations/F-032-python-pin-dependencies-ranges-versus-lock-file.md) | Pin Python dependencies: version ranges or a lock file? | Foundations | Python | Decision |
 | [F-033](../questions/01-foundations/F-033-python-subprocess-safely-and-exit-codes.md) | Run commands from Python safely: subprocess and exit codes | Foundations | Python | Concept |
 | [F-037](../questions/01-foundations/F-037-kubernetes-configmap-versus-secret.md) | ConfigMap versus Secret in Kubernetes | Foundations | Kubernetes | Concept |
+| [F-043](../questions/01-foundations/F-043-azure-management-groups-subscriptions-resource-groups.md) | Azure management groups, subscriptions and resource groups | Foundations | Azure | Concept |
+| [F-044](../questions/01-foundations/F-044-azure-cannot-ssh-to-vm-nsg.md) | Can't SSH to an Azure VM: reading network security groups | Foundations | Azure | Incident |
+| [F-045](../questions/01-foundations/F-045-azure-managed-identity-to-key-vault.md) | Reading a Key Vault secret with a managed identity | Foundations | Azure | Hands-on |
+| [F-046](../questions/01-foundations/F-046-azure-well-architected-review-app-service-sql.md) | Azure Well-Architected review of an App Service and Azure SQL app | Foundations | Azure | Architecture |
+| [F-047](../questions/01-foundations/F-047-google-cloud-resource-hierarchy-iam-roles.md) | Google Cloud resource hierarchy and IAM role types | Foundations | Google Cloud | Concept |
+| [F-048](../questions/01-foundations/F-048-google-cloud-vpc-vm-cloud-sql-private-ip.md) | A Google Cloud VPC for a VM and a private Cloud SQL database | Foundations | Google Cloud | Architecture |
+| [F-050](../questions/01-foundations/F-050-google-cloud-well-architected-review-cloud-run.md) | Google Cloud Well-Architected review of a Cloud Run service | Foundations | Google Cloud | Architecture |
 | [P-001](../questions/02-practitioner/P-001-three-tier-orders-on-aws.md) | Trace an order through a three-tier AWS design | Practitioner | AWS | Architecture |
 | [P-003](../questions/02-practitioner/P-003-cross-account-s3-access-denied.md) | Cross-account S3 read fails with AccessDenied | Practitioner | AWS | Incident |
 | [P-004](../questions/02-practitioner/P-004-nat-gateway-versus-vpc-endpoints.md) | NAT gateway or VPC endpoints for AWS traffic? | Practitioner | AWS | Decision |
@@ -271,6 +352,12 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [P-029](../questions/02-practitioner/P-029-terraform-stuck-state-lock.md) | Every Terraform run fails on a state lock nobody holds | Practitioner | Terraform | Incident |
 | [P-031](../questions/02-practitioner/P-031-python-boto3-report-unattached-ebs-volumes.md) | Report unattached EBS volumes with boto3, safely | Practitioner | Python | Hands-on |
 | [P-037](../questions/02-practitioner/P-037-kubernetes-networkpolicy-design.md) | Designing NetworkPolicies for a namespace | Practitioner | Kubernetes | Architecture |
+| [P-042](../questions/02-practitioner/P-042-ansible-vault-secrets.md) | Ansible Vault: what it protects and what it doesn't | Practitioner | Ansible | Concept |
+| [P-043](../questions/02-practitioner/P-043-azure-private-endpoint-dns-hub-spoke.md) | Private endpoint works in the hub but not from the spoke: DNS in hub-and-spoke | Practitioner | Azure | Incident |
+| [P-044](../questions/02-practitioner/P-044-azure-aks-acr-workload-identity.md) | AKS, ACR and workload identity without stored secrets | Practitioner | Azure | Architecture |
+| [P-046](../questions/02-practitioner/P-046-azure-well-architected-review-aks-api.md) | Azure Well-Architected review of an API running on AKS | Practitioner | Azure | Architecture |
+| [P-048](../questions/02-practitioner/P-048-google-cloud-gke-workload-identity-to-gcs.md) | GKE Workload Identity Federation: reading Cloud Storage without keys | Practitioner | Google Cloud | Hands-on |
+| [P-050](../questions/02-practitioner/P-050-google-cloud-well-architected-review-gke-cloud-sql.md) | Google Cloud Well-Architected review of a GKE service with Cloud SQL | Practitioner | Google Cloud | Architecture |
 | [S-003](../questions/03-senior/S-003-multi-account-landing-zone.md) | How would you structure AWS accounts for forty product teams? | Senior | AWS | Architecture |
 | [S-007](../questions/03-senior/S-007-well-architected-review-analytics-pipeline.md) | Review a nightly S3, Glue and Athena pipeline against the AWS Well-Architected Data Analytics Lens | Senior | AWS | Architecture |
 | [S-010](../questions/03-senior/S-010-secret-pushed-to-public-repository.md) | An AWS access key was pushed to a public repository: what do you do in the first hour? | Senior | Git and GitHub | Incident |
@@ -285,6 +372,10 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [S-028](../questions/03-senior/S-028-terraform-policy-as-code-tags-and-encryption.md) | Enforce tagging and encryption on Terraform plans with policy as code | Senior | Terraform | Hands-on |
 | [S-031](../questions/03-senior/S-031-python-safe-cleanup-automation-design.md) | Design cleanup automation that can't wipe out production | Senior | Python | Architecture |
 | [S-039](../questions/03-senior/S-039-kubernetes-multi-tenant-namespace-security.md) | Designing a secure multi-tenant Kubernetes cluster | Senior | Kubernetes | Architecture |
+| [S-040](../questions/03-senior/S-040-ansible-phased-change-across-2000-hosts.md) | Design a phased Ansible rollout to 2,000 hosts | Senior | Ansible | Architecture |
+| [S-043](../questions/03-senior/S-043-azure-landing-zone-policy-guardrails.md) | An Azure landing zone with policy guardrails teams don't fight | Senior | Azure | Architecture |
+| [S-044](../questions/03-senior/S-044-azure-application-gateway-502-after-cert-rotation.md) | Application Gateway returns 502 after a certificate rotation | Senior | Azure | Incident |
+| [S-047](../questions/03-senior/S-047-google-cloud-vpc-service-controls-org-policy.md) | Guarding a Google Cloud data platform with organization policies and VPC Service Controls | Senior | Google Cloud | Architecture |
 | [L-002](../questions/04-lead/L-002-single-account-to-multi-account.md) | How do you move a company from one big AWS account to many, without stopping delivery? | Lead | AWS | Architecture |
 | [L-005](../questions/04-lead/L-005-finance-data-freshness-slo.md) | Design a data freshness SLO for finance that auditors will accept | Lead | AWS | Architecture |
 | [L-006](../questions/04-lead/L-006-well-architected-review-program-for-payments.md) | Run an AWS Well-Architected review program across a payments platform | Lead | AWS | Architecture |
@@ -305,6 +396,15 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [L-029](../questions/04-lead/L-029-self-service-platform-versus-ticket-queue.md) | Self-service infrastructure or a ticket queue? | Lead | Terraform | Decision |
 | [L-030](../questions/04-lead/L-030-automation-deleted-production-backups-postmortem.md) | Our cleanup script deleted production backups: run the postmortem | Lead | Python | Incident |
 | [L-031](../questions/04-lead/L-031-python-tooling-standards-in-ci.md) | Set a quality bar for internal Python tools, enforced in CI | Lead | Python | Hands-on |
+| [L-034](../questions/04-lead/L-034-kubernetes-one-cluster-versus-many.md) | One shared Kubernetes cluster or many: how do you decide? | Lead | Kubernetes | Decision |
+| [L-037](../questions/04-lead/L-037-kubernetes-internal-developer-platform-golden-path.md) | Design the golden path for a new service on the internal Kubernetes platform | Lead | Kubernetes | Architecture |
+| [L-040](../questions/04-lead/L-040-ansible-push-config-versus-immutable-images.md) | Keep pushing config with Ansible, or move to immutable images? | Lead | Ansible | Decision |
+| [L-041](../questions/04-lead/L-041-ansible-compliance-remediation-with-audit-evidence.md) | Design compliance remediation with Ansible that auditors will accept | Lead | Ansible | Architecture |
+| [L-042](../questions/04-lead/L-042-ansible-bad-sshd-config-locks-out-fleet.md) | An Ansible change to sshd locked us out of the fleet: lead the recovery | Lead | Ansible | Incident |
+| [L-043](../questions/04-lead/L-043-azure-enterprise-landing-zone-expressroute.md) | Enterprise Azure landing zone with ExpressRoute connectivity | Lead | Azure | Architecture |
+| [L-045](../questions/04-lead/L-045-azure-well-architected-review-programme-regulated.md) | Running a Well-Architected review programme for a regulated client | Lead | Azure | Architecture |
+| [L-048](../questions/04-lead/L-048-google-cloud-organization-shared-vpc.md) | Designing a Google Cloud organisation with Shared VPC | Lead | Google Cloud | Architecture |
+| [L-050](../questions/04-lead/L-050-google-cloud-well-architected-review-gke-spanner-platform.md) | Google Cloud Well-Architected review of a two-region GKE and Spanner platform | Lead | Google Cloud | Architecture |
 
 ## Performance optimization
 
@@ -317,6 +417,7 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [F-025](../questions/01-foundations/F-025-build-stuck-waiting-for-an-executor.md) | Jenkins builds stuck “waiting for next available executor” | Foundations | Jenkins | Incident |
 | [F-030](../questions/01-foundations/F-030-python-parse-an-access-log-for-errors-per-path.md) | Parse an access log in Python: 5xx errors per path | Foundations | Python | Hands-on |
 | [F-038](../questions/01-foundations/F-038-kubernetes-requests-limits-oomkilled.md) | Requests, limits and OOMKilled in Kubernetes | Foundations | Kubernetes | Concept |
+| [F-050](../questions/01-foundations/F-050-google-cloud-well-architected-review-cloud-run.md) | Google Cloud Well-Architected review of a Cloud Run service | Foundations | Google Cloud | Architecture |
 | [P-002](../questions/02-practitioner/P-002-rds-connection-exhaustion.md) | “Too many clients” during a traffic spike | Practitioner | AWS | Incident |
 | [P-005](../questions/02-practitioner/P-005-logs-insights-latency-and-errors.md) | Find the slow endpoint with CloudWatch Logs Insights | Practitioner | AWS | Hands-on |
 | [P-009](../questions/02-practitioner/P-009-find-a-regression-with-git-bisect.md) | Find the commit that broke it with `git bisect` | Practitioner | Git and GitHub | Hands-on |
@@ -330,6 +431,8 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [P-033](../questions/02-practitioner/P-033-python-gil-threads-asyncio-processes.md) | The GIL: threads, asyncio or processes in Python? | Practitioner | Python | Concept |
 | [P-035](../questions/02-practitioner/P-035-kubernetes-pods-stuck-pending.md) | Pods stuck in Pending | Practitioner | Kubernetes | Incident |
 | [P-036](../questions/02-practitioner/P-036-kubernetes-hpa-not-scaling.md) | The Horizontal Pod Autoscaler isn't scaling | Practitioner | Kubernetes | Incident |
+| [P-045](../questions/02-practitioner/P-045-azure-kql-alert-failed-requests.md) | A KQL alert on failed requests that doesn't cry wolf | Practitioner | Azure | Hands-on |
+| [P-049](../questions/02-practitioner/P-049-google-cloud-bigquery-partition-cluster-cost.md) | BigQuery costs: partition, cluster or rewrite the dashboard? | Practitioner | Google Cloud | Decision |
 | [S-001](../questions/03-senior/S-001-hung-process-health-checks.md) | Detect, route around and replace a hung web process | Senior | AWS | Architecture |
 | [S-002](../questions/03-senior/S-002-capacity-for-zone-loss.md) | How much capacity do you need to survive losing a zone? | Senior | AWS | Decision |
 | [S-005](../questions/03-senior/S-005-dynamodb-hot-partition.md) | Why is DynamoDB throttling when the table is far below its capacity? | Senior | AWS | Incident |
@@ -346,10 +449,16 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [S-033](../questions/03-senior/S-033-python-metric-types-counter-gauge-histogram.md) | Counter, gauge or histogram: choosing metric types that tell the truth | Senior | Python | Concept |
 | [S-036](../questions/03-senior/S-036-kubernetes-dns-ndots-latency.md) | Slow external calls and a busy CoreDNS: the ndots problem | Senior | Kubernetes | Incident |
 | [S-038](../questions/03-senior/S-038-kubernetes-evicted-pods-disk-pressure.md) | Hundreds of evicted Pods and a node under DiskPressure | Senior | Kubernetes | Incident |
+| [S-042](../questions/03-senior/S-042-ansible-playbook-performance-tuning.md) | Our Ansible run takes three hours: make it faster without making it riskier | Senior | Ansible | Hands-on |
+| [S-046](../questions/03-senior/S-046-azure-well-architected-review-event-analytics.md) | Azure Well-Architected review of an event analytics pipeline | Senior | Azure | Architecture |
+| [S-050](../questions/03-senior/S-050-google-cloud-well-architected-review-global-database.md) | Google Cloud Well-Architected review: Cloud SQL or Spanner for a global SaaS database | Senior | Google Cloud | Architecture |
 | [L-018](../questions/04-lead/L-018-latency-regression-after-kernel-upgrade.md) | p99 latency regressed after a fleet kernel upgrade | Lead | Linux | Incident |
 | [L-020](../questions/04-lead/L-020-consolidation-and-utilisation-targets.md) | Set utilisation targets before consolidating a Linux fleet | Lead | Linux | Decision |
 | [L-021](../questions/04-lead/L-021-host-observability-standard-use-and-cardinality.md) | Define a host observability standard: USE, pressure and cardinality | Lead | Linux | Concept |
 | [L-033](../questions/04-lead/L-033-python-versus-go-for-platform-tools.md) | Python or Go for the platform team's tools? | Lead | Python | Decision |
+| [L-036](../questions/04-lead/L-036-kubernetes-api-server-overload-from-controller.md) | A new controller is overloading the Kubernetes API server: lead the incident | Lead | Kubernetes | Incident |
+| [L-039](../questions/04-lead/L-039-kubernetes-platform-slos-error-budget-policy.md) | What SLOs should a Kubernetes platform team commit to? | Lead | Kubernetes | Concept |
+| [L-049](../questions/04-lead/L-049-google-cloud-late-pipeline-at-finance-close.md) | The finance-close pipeline is late and the CFO is on the call | Lead | Google Cloud | Incident |
 
 ## Cost and FinOps
 
@@ -359,11 +468,15 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [F-011](../questions/01-foundations/F-011-well-architected-review-single-ec2-site.md) | Well-Architected review of a one-server website | Foundations | AWS | Architecture |
 | [F-017](../questions/01-foundations/F-017-ci-matrix-and-dependency-cache.md) | Build a CI workflow that tests three Python versions and caches dependencies | Foundations | GitHub Actions | Hands-on |
 | [F-038](../questions/01-foundations/F-038-kubernetes-requests-limits-oomkilled.md) | Requests, limits and OOMKilled in Kubernetes | Foundations | Kubernetes | Concept |
+| [F-049](../questions/01-foundations/F-049-google-cloud-gcs-to-bigquery-partitioned-load.md) | Loading files from Cloud Storage into a partitioned BigQuery table | Foundations | Google Cloud | Hands-on |
 | [P-004](../questions/02-practitioner/P-004-nat-gateway-versus-vpc-endpoints.md) | NAT gateway or VPC endpoints for AWS traffic? | Practitioner | AWS | Decision |
 | [P-007](../questions/02-practitioner/P-007-streaming-events-to-athena.md) | Stream app events to S3 for Athena, with late and duplicate events | Practitioner | AWS | Architecture |
 | [P-015](../questions/02-practitioner/P-015-speed-up-a-slow-ci-pipeline.md) | A 38-minute CI pipeline: cache, split, or buy a bigger runner? | Practitioner | GitHub Actions | Decision |
 | [P-023](../questions/02-practitioner/P-023-ephemeral-kubernetes-agents-for-jenkins.md) | Design ephemeral Kubernetes agents for Jenkins | Practitioner | Jenkins | Architecture |
 | [P-031](../questions/02-practitioner/P-031-python-boto3-report-unattached-ebs-volumes.md) | Report unattached EBS volumes with boto3, safely | Practitioner | Python | Hands-on |
+| [P-046](../questions/02-practitioner/P-046-azure-well-architected-review-aks-api.md) | Azure Well-Architected review of an API running on AKS | Practitioner | Azure | Architecture |
+| [P-049](../questions/02-practitioner/P-049-google-cloud-bigquery-partition-cluster-cost.md) | BigQuery costs: partition, cluster or rewrite the dashboard? | Practitioner | Google Cloud | Decision |
+| [P-050](../questions/02-practitioner/P-050-google-cloud-well-architected-review-gke-cloud-sql.md) | Google Cloud Well-Architected review of a GKE service with Cloud SQL | Practitioner | Google Cloud | Architecture |
 | [S-002](../questions/03-senior/S-002-capacity-for-zone-loss.md) | How much capacity do you need to survive losing a zone? | Senior | AWS | Decision |
 | [S-006](../questions/03-senior/S-006-cross-zone-data-transfer-cost.md) | Should we cut cross-zone traffic to save money, and what does it cost us in resilience? | Senior | AWS | Decision |
 | [S-007](../questions/03-senior/S-007-well-architected-review-analytics-pipeline.md) | Review a nightly S3, Glue and Athena pipeline against the AWS Well-Architected Data Analytics Lens | Senior | AWS | Architecture |
@@ -372,6 +485,8 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [S-028](../questions/03-senior/S-028-terraform-policy-as-code-tags-and-encryption.md) | Enforce tagging and encryption on Terraform plans with policy as code | Senior | Terraform | Hands-on |
 | [S-031](../questions/03-senior/S-031-python-safe-cleanup-automation-design.md) | Design cleanup automation that can't wipe out production | Senior | Python | Architecture |
 | [S-035](../questions/03-senior/S-035-kubernetes-in-place-versus-blue-green-cluster-upgrade.md) | In-place or blue/green: how should we upgrade Kubernetes clusters? | Senior | Kubernetes | Decision |
+| [S-045](../questions/03-senior/S-045-azure-sql-zone-redundancy-versus-failover-groups.md) | Azure SQL: zone redundancy, failover groups, or both? | Senior | Azure | Decision |
+| [S-048](../questions/03-senior/S-048-google-cloud-gke-regional-versus-zonal.md) | Regional or zonal GKE cluster for production? | Senior | Google Cloud | Decision |
 | [L-001](../questions/04-lead/L-001-second-region-for-contractual-rto.md) | Does a second region justify its cost? | Lead | AWS | Decision |
 | [L-004](../questions/04-lead/L-004-savings-plans-commitment-strategy.md) | How much should we commit to Savings Plans, and which kind? | Lead | AWS | Decision |
 | [L-006](../questions/04-lead/L-006-well-architected-review-program-for-payments.md) | Run an AWS Well-Architected review program across a payments platform | Lead | AWS | Architecture |
@@ -383,14 +498,28 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [L-026](../questions/04-lead/L-026-terraform-versus-opentofu.md) | Terraform or OpenTofu: making the call for a whole organisation | Lead | Terraform | Decision |
 | [L-029](../questions/04-lead/L-029-self-service-platform-versus-ticket-queue.md) | Self-service infrastructure or a ticket queue? | Lead | Terraform | Decision |
 | [L-032](../questions/04-lead/L-032-python-cost-anomaly-detector.md) | Build or buy a cloud cost anomaly detector | Lead | Python | Hands-on |
+| [L-034](../questions/04-lead/L-034-kubernetes-one-cluster-versus-many.md) | One shared Kubernetes cluster or many: how do you decide? | Lead | Kubernetes | Decision |
+| [L-038](../questions/04-lead/L-038-kubernetes-shared-cluster-cost-allocation.md) | Who pays for the shared Kubernetes cluster? Choose a cost allocation model | Lead | Kubernetes | Decision |
+| [L-045](../questions/04-lead/L-045-azure-well-architected-review-programme-regulated.md) | Running a Well-Architected review programme for a regulated client | Lead | Azure | Architecture |
+| [L-046](../questions/04-lead/L-046-azure-databricks-lakehouse-freshness-cost.md) | An Azure Databricks lakehouse: buying freshness without burning money | Lead | Azure | Architecture |
+| [L-047](../questions/04-lead/L-047-google-cloud-bigquery-editions-versus-on-demand.md) | BigQuery editions or on-demand: choosing the organisation's pricing model | Lead | Google Cloud | Decision |
 
 ## Well-Architected reviews
 
 | ID | Question | Band | Technology | Style |
 | --- | --- | --- | --- | --- |
 | [F-011](../questions/01-foundations/F-011-well-architected-review-single-ec2-site.md) | Well-Architected review of a one-server website | Foundations | AWS | Architecture |
+| [F-046](../questions/01-foundations/F-046-azure-well-architected-review-app-service-sql.md) | Azure Well-Architected review of an App Service and Azure SQL app | Foundations | Azure | Architecture |
+| [F-050](../questions/01-foundations/F-050-google-cloud-well-architected-review-cloud-run.md) | Google Cloud Well-Architected review of a Cloud Run service | Foundations | Google Cloud | Architecture |
 | [P-008](../questions/02-practitioner/P-008-sqs-lambda-order-pipeline-review.md) | Design and review an SQS + Lambda order pipeline | Practitioner | AWS | Architecture |
+| [P-046](../questions/02-practitioner/P-046-azure-well-architected-review-aks-api.md) | Azure Well-Architected review of an API running on AKS | Practitioner | Azure | Architecture |
+| [P-050](../questions/02-practitioner/P-050-google-cloud-well-architected-review-gke-cloud-sql.md) | Google Cloud Well-Architected review of a GKE service with Cloud SQL | Practitioner | Google Cloud | Architecture |
 | [S-003](../questions/03-senior/S-003-multi-account-landing-zone.md) | How would you structure AWS accounts for forty product teams? | Senior | AWS | Architecture |
 | [S-007](../questions/03-senior/S-007-well-architected-review-analytics-pipeline.md) | Review a nightly S3, Glue and Athena pipeline against the AWS Well-Architected Data Analytics Lens | Senior | AWS | Architecture |
+| [S-043](../questions/03-senior/S-043-azure-landing-zone-policy-guardrails.md) | An Azure landing zone with policy guardrails teams don't fight | Senior | Azure | Architecture |
+| [S-046](../questions/03-senior/S-046-azure-well-architected-review-event-analytics.md) | Azure Well-Architected review of an event analytics pipeline | Senior | Azure | Architecture |
+| [S-050](../questions/03-senior/S-050-google-cloud-well-architected-review-global-database.md) | Google Cloud Well-Architected review: Cloud SQL or Spanner for a global SaaS database | Senior | Google Cloud | Architecture |
 | [L-002](../questions/04-lead/L-002-single-account-to-multi-account.md) | How do you move a company from one big AWS account to many, without stopping delivery? | Lead | AWS | Architecture |
 | [L-006](../questions/04-lead/L-006-well-architected-review-program-for-payments.md) | Run an AWS Well-Architected review program across a payments platform | Lead | AWS | Architecture |
+| [L-045](../questions/04-lead/L-045-azure-well-architected-review-programme-regulated.md) | Running a Well-Architected review programme for a regulated client | Lead | Azure | Architecture |
+| [L-050](../questions/04-lead/L-050-google-cloud-well-architected-review-gke-spanner-platform.md) | Google Cloud Well-Architected review of a two-region GKE and Spanner platform | Lead | Google Cloud | Architecture |

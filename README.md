@@ -45,11 +45,11 @@ Job titles vary between companies. The [role map](indexes/by-role.md) groups que
 
 | Band | Experience | Published | Concepts | Hands-on | Incidents | Architecture | Decisions |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [Foundations](questions/01-foundations/README.md) | Fresher to 2 years | 39 | 15 | 10 | 9 | 2 | 3 |
-| [Practitioner](questions/02-practitioner/README.md) | 3–5 years | 39 | 7 | 10 | 13 | 5 | 4 |
-| [Senior](questions/03-senior/README.md) | 5–8 years | 39 | 5 | 7 | 12 | 8 | 7 |
-| [Lead](questions/04-lead/README.md) | 8–12 years | 33 | 2 | 4 | 8 | 8 | 11 |
-| **Total** | | **150** | 29 | 31 | 42 | 23 | 25 |
+| [Foundations](questions/01-foundations/README.md) | Fresher to 2 years | 50 | 18 | 14 | 10 | 5 | 3 |
+| [Practitioner](questions/02-practitioner/README.md) | 3–5 years | 50 | 9 | 13 | 14 | 9 | 5 |
+| [Senior](questions/03-senior/README.md) | 5–8 years | 50 | 5 | 8 | 15 | 13 | 9 |
+| [Lead](questions/04-lead/README.md) | 8–12 years | 50 | 3 | 5 | 12 | 15 | 15 |
+| **Total** | | **200** | 35 | 40 | 51 | 42 | 32 |
 
 Counts are generated from the articles themselves. See the [coverage report](indexes/coverage-report.md) for technology, role and domain totals and any remaining gaps.
 

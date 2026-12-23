@@ -6,11 +6,11 @@ You design for failure, size capacity, quantify trade-offs and lead incident res
 
 ← [Practitioner (3–5 years)](../02-practitioner/README.md) · [Home](../../README.md) · [Lead (8–12 years)](../04-lead/README.md) →
 
-**Published questions:** 39 of the 50 planned for the first release.
+**Published questions:** 50 of the 50 planned for the first release.
 
-**By style:** Concept 5, Hands-on 7, Incident 12, Architecture 8, Decision 7
+**By style:** Concept 5, Hands-on 8, Incident 15, Architecture 13, Decision 9
 
-Practise under time pressure: [Senior mock interview](../../mock-interviews/senior-round-1.md)
+Practise under time pressure: Senior mock interviews, [round 1](../../mock-interviews/senior-round-1.md), [round 2](../../mock-interviews/senior-round-2.md)
 
 | ID | Question | Technology | Style | Roles | Domains |
 | --- | --- | --- | --- | --- | --- |
@@ -53,3 +53,14 @@ Practise under time pressure: [Senior mock interview](../../mock-interviews/seni
 | [S-037](../../questions/03-senior/S-037-kubernetes-topology-spread-for-zone-resilience.md) | Spreading Pods across zones with topology spread constraints | Kubernetes | Architecture | Cloud Platform, SRE | Reliability, Architecture |
 | [S-038](../../questions/03-senior/S-038-kubernetes-evicted-pods-disk-pressure.md) | Hundreds of evicted Pods and a node under DiskPressure | Kubernetes | Incident | SRE, Cloud Platform | Reliability, Performance |
 | [S-039](../../questions/03-senior/S-039-kubernetes-multi-tenant-namespace-security.md) | Designing a secure multi-tenant Kubernetes cluster | Kubernetes | Architecture | Cloud Platform, DevOps | Security, Architecture |
+| [S-040](../../questions/03-senior/S-040-ansible-phased-change-across-2000-hosts.md) | Design a phased Ansible rollout to 2,000 hosts | Ansible | Architecture | Cloud Platform, SRE, DevOps | Architecture, Reliability, Security |
+| [S-041](../../questions/03-senior/S-041-ansible-partial-failure-midway.md) | An Ansible upgrade failed halfway through the fleet: what now? | Ansible | Incident | SRE, DevOps, Cloud Platform | Reliability |
+| [S-042](../../questions/03-senior/S-042-ansible-playbook-performance-tuning.md) | Our Ansible run takes three hours: make it faster without making it riskier | Ansible | Hands-on | SRE, DevOps, Cloud Platform | Performance |
+| [S-043](../../questions/03-senior/S-043-azure-landing-zone-policy-guardrails.md) | An Azure landing zone with policy guardrails teams don't fight | Azure | Architecture | Cloud Platform, DevOps | Architecture, Security, Well-Architected |
+| [S-044](../../questions/03-senior/S-044-azure-application-gateway-502-after-cert-rotation.md) | Application Gateway returns 502 after a certificate rotation | Azure | Incident | SRE, Cloud Platform, DevOps | Networking, Security, Reliability |
+| [S-045](../../questions/03-senior/S-045-azure-sql-zone-redundancy-versus-failover-groups.md) | Azure SQL: zone redundancy, failover groups, or both? | Azure | Decision | SRE, Cloud Platform | Databases, Reliability, Cost |
+| [S-046](../../questions/03-senior/S-046-azure-well-architected-review-event-analytics.md) | Azure Well-Architected review of an event analytics pipeline | Azure | Architecture | Cloud Platform, SRE | Well-Architected, Analytics, Reliability, Performance |
+| [S-047](../../questions/03-senior/S-047-google-cloud-vpc-service-controls-org-policy.md) | Guarding a Google Cloud data platform with organization policies and VPC Service Controls | Google Cloud | Architecture | Cloud Platform, DevOps | Security, Architecture, Analytics |
+| [S-048](../../questions/03-senior/S-048-google-cloud-gke-regional-versus-zonal.md) | Regional or zonal GKE cluster for production? | Google Cloud | Decision | Cloud Platform, SRE | Reliability, Cost, Architecture |
+| [S-049](../../questions/03-senior/S-049-google-cloud-bigquery-duplicates-and-freshness.md) | Duplicate orders and stale dashboards in a streaming BigQuery pipeline | Google Cloud | Incident | SRE, Cloud Platform | Analytics, Reliability, Databases |
+| [S-050](../../questions/03-senior/S-050-google-cloud-well-architected-review-global-database.md) | Google Cloud Well-Architected review: Cloud SQL or Spanner for a global SaaS database | Google Cloud | Architecture | Cloud Platform, SRE | Well-Architected, Databases, Reliability, Performance |

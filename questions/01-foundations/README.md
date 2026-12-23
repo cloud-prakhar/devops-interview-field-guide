@@ -6,11 +6,11 @@ You can explain a mechanism, perform a safe task, read the result and name one c
 
 [Home](../../README.md) · [Practitioner (3–5 years)](../02-practitioner/README.md) →
 
-**Published questions:** 39 of the 50 planned for the first release.
+**Published questions:** 50 of the 50 planned for the first release.
 
-**By style:** Concept 15, Hands-on 10, Incident 9, Architecture 2, Decision 3
+**By style:** Concept 18, Hands-on 14, Incident 10, Architecture 5, Decision 3
 
-Practise under time pressure: [Foundations mock interview](../../mock-interviews/foundations-round-1.md)
+Practise under time pressure: Foundations mock interviews, [round 1](../../mock-interviews/foundations-round-1.md), [round 2](../../mock-interviews/foundations-round-2.md)
 
 | ID | Question | Technology | Style | Roles | Domains |
 | --- | --- | --- | --- | --- | --- |
@@ -53,3 +53,14 @@ Practise under time pressure: [Foundations mock interview](../../mock-interviews
 | [F-037](../../questions/01-foundations/F-037-kubernetes-configmap-versus-secret.md) | ConfigMap versus Secret in Kubernetes | Kubernetes | Concept | DevOps, SRE, Cloud Platform | Security, Reliability |
 | [F-038](../../questions/01-foundations/F-038-kubernetes-requests-limits-oomkilled.md) | Requests, limits and OOMKilled in Kubernetes | Kubernetes | Concept | DevOps, SRE, Cloud Platform | Performance, Cost, Reliability |
 | [F-039](../../questions/01-foundations/F-039-kubernetes-service-types-and-ingress.md) | Service types and the path from the internet to a Pod | Kubernetes | Architecture | DevOps, Cloud Platform, SRE | Networking, Architecture |
+| [F-040](../../questions/01-foundations/F-040-ansible-inventory-ad-hoc-versus-playbook.md) | Ansible inventory, ad-hoc commands and playbooks: when do you use which? | Ansible | Concept | DevOps, SRE, Cloud Platform | Architecture, Reliability |
+| [F-041](../../questions/01-foundations/F-041-ansible-idempotence-shell-versus-module.md) | Make an Ansible task idempotent: shell commands versus modules | Ansible | Hands-on | DevOps, SRE, Cloud Platform | Reliability |
+| [F-042](../../questions/01-foundations/F-042-ansible-check-diff-limit-preview.md) | Preview an Ansible change safely with --check, --diff and --limit | Ansible | Hands-on | DevOps, SRE, Cloud Platform | Reliability |
+| [F-043](../../questions/01-foundations/F-043-azure-management-groups-subscriptions-resource-groups.md) | Azure management groups, subscriptions and resource groups | Azure | Concept | Cloud Platform, DevOps, SRE | Architecture, Security |
+| [F-044](../../questions/01-foundations/F-044-azure-cannot-ssh-to-vm-nsg.md) | Can't SSH to an Azure VM: reading network security groups | Azure | Incident | DevOps, SRE, Cloud Platform | Networking, Security |
+| [F-045](../../questions/01-foundations/F-045-azure-managed-identity-to-key-vault.md) | Reading a Key Vault secret with a managed identity | Azure | Hands-on | DevOps, Cloud Platform, SRE | Security |
+| [F-046](../../questions/01-foundations/F-046-azure-well-architected-review-app-service-sql.md) | Azure Well-Architected review of an App Service and Azure SQL app | Azure | Architecture | Cloud Platform, DevOps, SRE | Well-Architected, Reliability, Security, Databases |
+| [F-047](../../questions/01-foundations/F-047-google-cloud-resource-hierarchy-iam-roles.md) | Google Cloud resource hierarchy and IAM role types | Google Cloud | Concept | Cloud Platform, DevOps, SRE | Security, Architecture |
+| [F-048](../../questions/01-foundations/F-048-google-cloud-vpc-vm-cloud-sql-private-ip.md) | A Google Cloud VPC for a VM and a private Cloud SQL database | Google Cloud | Architecture | Cloud Platform, DevOps | Networking, Security, Databases |
+| [F-049](../../questions/01-foundations/F-049-google-cloud-gcs-to-bigquery-partitioned-load.md) | Loading files from Cloud Storage into a partitioned BigQuery table | Google Cloud | Hands-on | DevOps, Cloud Platform | Analytics, Cost |
+| [F-050](../../questions/01-foundations/F-050-google-cloud-well-architected-review-cloud-run.md) | Google Cloud Well-Architected review of a Cloud Run service | Google Cloud | Architecture | Cloud Platform, DevOps, SRE | Well-Architected, Security, Reliability, Performance |

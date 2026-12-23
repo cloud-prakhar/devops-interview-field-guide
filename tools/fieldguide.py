@@ -544,7 +544,7 @@ BAND_INTRO = {
 }
 
 
-def band_readme(code: str, arts: list[Article], has_mock: bool = True) -> str:
+def band_readme(code: str, arts: list[Article], mock_rounds: list[int] | None = None) -> str:
     folder, name, years = BANDS[code]
     intro, prev, nxt = BAND_INTRO[code]
     band = sorted([a for a in arts if a.band == code], key=lambda a: a.id)
@@ -559,8 +559,9 @@ def band_readme(code: str, arts: list[Article], has_mock: bool = True) -> str:
     out += [f"**Published questions:** {len(band)} of the {BAND_MIN} planned for the first release.", ""]
     sc = collections.Counter(a.style for a in band)
     out += ["**By style:** " + ", ".join(f"{s} {sc[s]}" for s in STYLES), ""]
-    if has_mock:
-        out += [f"Practise under time pressure: [{name} mock interview](../../mock-interviews/{folder[3:]}-round-1.md)", ""]
+    if mock_rounds:
+        links = ", ".join(f"[round {n}](../../mock-interviews/{folder[3:]}-round-{n}.md)" for n in mock_rounds)
+        out += [f"Practise under time pressure: {name} mock interviews, {links}", ""]
     out += ["| ID | Question | Technology | Style | Roles | Domains |", "| --- | --- | --- | --- | --- | --- |"]
     out += [row(a, f"questions/{folder}") for a in band]
     if not band:
@@ -742,8 +743,9 @@ def readme_block(arts):
 def generated_files(root: Path, arts) -> dict[Path, str]:
     files = {}
     for c, (folder, _, _) in BANDS.items():
-        has_mock = (root / "mock-interviews" / f"{folder[3:]}-round-1.md").exists()
-        files[root / "questions" / folder / "README.md"] = band_readme(c, arts, has_mock)
+        mock_rounds = sorted(int(m.group(1)) for p in (root / "mock-interviews").glob(f"{folder[3:]}-round-*.md")
+                             if (m := re.fullmatch(rf"{folder[3:]}-round-(\d+)\.md", p.name)))
+        files[root / "questions" / folder / "README.md"] = band_readme(c, arts, mock_rounds)
     files[root / "indexes" / "by-technology.md"] = by_technology(arts)
     files[root / "indexes" / "by-domain.md"] = by_domain(arts)
     files[root / "indexes" / "by-role.md"] = by_role(arts)

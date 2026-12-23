@@ -6,11 +6,11 @@ You own cross-team decisions, migration sequencing, risk, governance, budget, re
 
 ← [Senior (5–8 years)](../03-senior/README.md) · [Home](../../README.md)
 
-**Published questions:** 33 of the 50 planned for the first release.
+**Published questions:** 50 of the 50 planned for the first release.
 
-**By style:** Concept 2, Hands-on 4, Incident 8, Architecture 8, Decision 11
+**By style:** Concept 3, Hands-on 5, Incident 12, Architecture 15, Decision 15
 
-Practise under time pressure: [Lead mock interview](../../mock-interviews/lead-round-1.md)
+Practise under time pressure: Lead mock interviews, [round 1](../../mock-interviews/lead-round-1.md), [round 2](../../mock-interviews/lead-round-2.md)
 
 | ID | Question | Technology | Style | Roles | Domains |
 | --- | --- | --- | --- | --- | --- |
@@ -47,3 +47,20 @@ Practise under time pressure: [Lead mock interview](../../mock-interviews/lead-r
 | [L-031](../../questions/04-lead/L-031-python-tooling-standards-in-ci.md) | Set a quality bar for internal Python tools, enforced in CI | Python | Hands-on | DevOps, Cloud Platform, SRE | Security, Reliability |
 | [L-032](../../questions/04-lead/L-032-python-cost-anomaly-detector.md) | Build or buy a cloud cost anomaly detector | Python | Hands-on | Cloud Platform, SRE | Cost, Analytics |
 | [L-033](../../questions/04-lead/L-033-python-versus-go-for-platform-tools.md) | Python or Go for the platform team's tools? | Python | Decision | Cloud Platform, DevOps, SRE | Architecture, Performance |
+| [L-034](../../questions/04-lead/L-034-kubernetes-one-cluster-versus-many.md) | One shared Kubernetes cluster or many: how do you decide? | Kubernetes | Decision | Cloud Platform, SRE, DevOps | Architecture, Security, Cost |
+| [L-035](../../questions/04-lead/L-035-kubernetes-upgrade-programme-deprecated-apis.md) | Run a Kubernetes upgrade programme across a fleet without surprises | Kubernetes | Hands-on | Cloud Platform, SRE, DevOps | Reliability, Architecture |
+| [L-036](../../questions/04-lead/L-036-kubernetes-api-server-overload-from-controller.md) | A new controller is overloading the Kubernetes API server: lead the incident | Kubernetes | Incident | SRE, Cloud Platform, DevOps | Reliability, Performance |
+| [L-037](../../questions/04-lead/L-037-kubernetes-internal-developer-platform-golden-path.md) | Design the golden path for a new service on the internal Kubernetes platform | Kubernetes | Architecture | Cloud Platform, DevOps, SRE | Architecture, Security, Reliability |
+| [L-038](../../questions/04-lead/L-038-kubernetes-shared-cluster-cost-allocation.md) | Who pays for the shared Kubernetes cluster? Choose a cost allocation model | Kubernetes | Decision | Cloud Platform, DevOps, SRE | Cost, Architecture |
+| [L-039](../../questions/04-lead/L-039-kubernetes-platform-slos-error-budget-policy.md) | What SLOs should a Kubernetes platform team commit to? | Kubernetes | Concept | SRE, Cloud Platform, DevOps | Reliability, Performance |
+| [L-040](../../questions/04-lead/L-040-ansible-push-config-versus-immutable-images.md) | Keep pushing config with Ansible, or move to immutable images? | Ansible | Decision | Cloud Platform, SRE, DevOps | Architecture, Reliability, Security |
+| [L-041](../../questions/04-lead/L-041-ansible-compliance-remediation-with-audit-evidence.md) | Design compliance remediation with Ansible that auditors will accept | Ansible | Architecture | Cloud Platform, SRE, DevOps | Security, Architecture, Reliability |
+| [L-042](../../questions/04-lead/L-042-ansible-bad-sshd-config-locks-out-fleet.md) | An Ansible change to sshd locked us out of the fleet: lead the recovery | Ansible | Incident | SRE, Cloud Platform, DevOps | Reliability, Security |
+| [L-043](../../questions/04-lead/L-043-azure-enterprise-landing-zone-expressroute.md) | Enterprise Azure landing zone with ExpressRoute connectivity | Azure | Architecture | Cloud Platform, SRE | Architecture, Networking, Reliability, Security |
+| [L-044](../../questions/04-lead/L-044-azure-regional-outage-bcdr-decision.md) | Leading a regional outage: when to fail over, and what the DR plan forgot | Azure | Incident | SRE, Cloud Platform | Reliability, Databases, Architecture |
+| [L-045](../../questions/04-lead/L-045-azure-well-architected-review-programme-regulated.md) | Running a Well-Architected review programme for a regulated client | Azure | Architecture | Cloud Platform, SRE, DevOps | Well-Architected, Security, Reliability, Cost |
+| [L-046](../../questions/04-lead/L-046-azure-databricks-lakehouse-freshness-cost.md) | An Azure Databricks lakehouse: buying freshness without burning money | Azure | Architecture | Cloud Platform, DevOps | Analytics, Cost, Architecture |
+| [L-047](../../questions/04-lead/L-047-google-cloud-bigquery-editions-versus-on-demand.md) | BigQuery editions or on-demand: choosing the organisation's pricing model | Google Cloud | Decision | Cloud Platform, DevOps | Cost, Analytics |
+| [L-048](../../questions/04-lead/L-048-google-cloud-organization-shared-vpc.md) | Designing a Google Cloud organisation with Shared VPC | Google Cloud | Architecture | Cloud Platform, DevOps | Networking, Security, Architecture |
+| [L-049](../../questions/04-lead/L-049-google-cloud-late-pipeline-at-finance-close.md) | The finance-close pipeline is late and the CFO is on the call | Google Cloud | Incident | SRE, Cloud Platform, DevOps | Analytics, Reliability, Performance |
+| [L-050](../../questions/04-lead/L-050-google-cloud-well-architected-review-gke-spanner-platform.md) | Google Cloud Well-Architected review of a two-region GKE and Spanner platform | Google Cloud | Architecture | Cloud Platform, SRE, DevOps | Well-Architected, Reliability, Security, Databases |

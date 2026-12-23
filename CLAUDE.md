@@ -68,6 +68,6 @@ git ls-files -- MASTER_PROMPT.md UPDATE_PROMPT.md memory.md          # must prin
 
 ## Current handoff
 
-- Published: 150 articles (F-001–F-039, P-001–P-039, S-001–S-039, L-001–L-033). Terraform and Python minimums met in every band; Kubernetes met in Foundations, Practitioner and Senior. The five required starting points are done. One mock round per band exists.
-- Next: L-034–L-039 with Kubernetes, then Ansible, Azure and Google Cloud in every band, following the coverage plan. Balance styles as you go (`stats` shows the gaps). Add mock rounds once each band has enough questions.
+- Published: 200 articles (F-001–F-050, P-001–P-050, S-001–S-050, L-001–L-050). Every band meets every technology minimum and matches its style targets exactly. Google Cloud (batch 15) is complete, including Google Cloud Well-Architected reviews F-050, P-050, S-050 and L-050, and the BigQuery cost exercise in P-049. `check --mode release` passes with 0 errors and 0 warnings. Two mock rounds per band exist (round 2 covers Kubernetes, Terraform, Ansible, Azure and Google Cloud); band READMEs link every round.
+- Initial acceptance criteria are met. Next: owner review and commit. Future additions must keep IDs stable, must not create cloud resources, and must keep the release gate green.
 - Licence chosen by the owner: CC BY 4.0 for content, MIT for `tools/` and code blocks (`LICENSE`, `LICENSES/`). `main` is protected by the ruleset in `.github/rulesets/main.json`; only repository admins can bypass it.

@@ -150,3 +150,4 @@ Standard: 2,000 × 0.023 = 46.00. Glacier IR for months 1–12: 22,000 GB × 0.0
 - Official: [Partition your data (Amazon Athena)](https://docs.aws.amazon.com/athena/latest/ug/partitions.html) — Reading goal: see how a partition filter restricts the data scanned.
 - Study: [Query restored Amazon Glacier objects (Athena)](https://docs.aws.amazon.com/athena/latest/ug/querying-glacier.html) — Reading goal: understand what auditors' queries require once logs are archived.
 
+**Related:** [F-049 Loading files from Cloud Storage into a partitioned BigQuery table](F-049-google-cloud-gcs-to-bigquery-partitioned-load.md)
