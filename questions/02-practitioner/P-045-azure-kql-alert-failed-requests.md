@@ -75,7 +75,7 @@ flowchart LR
 
 ## Worked example
 
-**The query** (KQL; written against the documented `AppRequests` schema, *not executed* here because no workspace was used):
+**The query** (KQL, written against the documented `AppRequests` schema):
 
 ```kusto
 AppRequests
@@ -87,31 +87,37 @@ AppRequests
 | extend FailurePct = round(100.0 * Failed / Total, 1)
 ```
 
-**Checking the logic locally.** To test the logic before trusting it, I generated an hour of synthetic request data in Python and ran the same grouping and filters in SQLite. This is the same logic, not KQL. The data:
+**Running it locally.** No Azure workspace was used. Instead I ran the query in the Kusto emulator, Microsoft's free local Docker container for the Kusto engine, against an hour of synthetic data in an `AppRequests` table with the same column names. The data:
 - `POST /checkout`: 40 requests a minute, 1% failing, rising to 12% between minutes 30 and 45;
 - `GET /admin/report`: one request every 10 minutes, with one failure at minute 20;
 - `GET /wp-login.php`: 5 scanner requests a minute, all 404.
 
-Real output (selected bins):
+Real output. The lookback was widened from `ago(15m)` to `ago(60m)` to cover the whole synthetic hour, and minutes are counted from the start of that hour:
 
 ```text
-bin  operation            total failed  pct  breach(pct>5 and total>=50)
-  0  GET /admin/report        1      0   0.0
-  0  POST /checkout         200      2   1.0
- 20  GET /admin/report        1      1 100.0
- 20  POST /checkout         200      1   0.5
- 25  POST /checkout         200      3   1.5
- 30  POST /checkout         200     23  11.5  YES
- 35  POST /checkout         200     20  10.0  YES
- 40  POST /checkout         200     28  14.0  YES
- 45  POST /checkout         200      2   1.0
+rows ingested: 2706
+== P-045 query, ago(60m) — columns: TimeGenerated, OperationName, Total, Failed, FailurePct
+  bin  0  POST /checkout   Total 120  Failed  2  FailurePct   1.7
+  bin  5  POST /checkout   Total 200  Failed  1  FailurePct   0.5
+  ...
+  bin 25  POST /checkout   Total 200  Failed  3  FailurePct   1.5
+  bin 30  POST /checkout   Total 200  Failed 23  FailurePct  11.5  > 5
+  bin 35  POST /checkout   Total 200  Failed 20  FailurePct  10.0  > 5
+  bin 40  POST /checkout   Total 200  Failed 28  FailurePct  14.0  > 5
+  bin 45  POST /checkout   Total 200  Failed  2  FailurePct   1.0
+  ...
+== P-045 query, ago(15m)
+  bin 45  POST /checkout   Total 120  Failed  1  FailurePct   0.8
+  bin 50  POST /checkout   Total 200  Failed  2  FailurePct   1.0
+  bin 55  POST /checkout   Total 200  Failed  1  FailurePct   0.5
 naive whole-hour failure % counting 404s: 14.5
 ```
 
 What it shows:
 - **The real incident is caught:** three consecutive breaching bins for `/checkout`, so "2 of 3" fires by the second bin, about 10 minutes in.
-- **The quiet page doesn't page:** 1 of 1 failing at minute 20 is 100%, but it's filtered out by `Total >= 50`.
+- **The quiet page doesn't page:** at minute 20 the admin page is 1 of 1 failing (100%), but `Total >= 50` removes it. It never appears in the output, and neither do the scanner requests (25 per bin).
 - **The old approach was noise:** counting every `Success == false`, including scanner 404s, gives 14.5% for the whole hour, above the threshold all the time.
+- **Partial bins:** `ago()` isn't aligned to bin boundaries, so the oldest bin in each run holds only part of its 5 minutes (Total 120 instead of 200). A partial bin has fewer requests, so its percentage is noisier. The `Total >= 50` floor limits how much that can matter.
 
 **The alert rule** (syntax from `az monitor scheduled-query create --help` in Azure CLI 2.94.1; not created):
 
@@ -162,6 +168,6 @@ Add a latency condition based on percentiles, not averages:
 - Official: [Create or edit a log search alert rule](https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-create-log-alert-rule) — Reading goal: understand measure, aggregation granularity, dimensions and number of violations.
 - Official: [countif() aggregation function](https://learn.microsoft.com/en-us/kusto/query/countif-aggregation-function) — Reading goal: count conditional rows inside `summarize`.
 - Official: [bin() function](https://learn.microsoft.com/en-us/kusto/query/bin-function) — Reading goal: group timestamps into fixed windows.
-- Study: [Kusto emulator](https://learn.microsoft.com/en-us/azure/data-explorer/kusto-emulator-install) — Reading goal: learn how to run KQL locally on sample data (the image requires accepting Microsoft's licence terms).
+- Study: [Kusto emulator](https://learn.microsoft.com/en-us/azure/data-explorer/kusto-emulator-install) — Reading goal: run KQL locally on sample data (starting the container requires accepting Microsoft's licence terms).
 
 **Related:** [L-039 Kubernetes platform SLOs and error budget policy](../04-lead/L-039-kubernetes-platform-slos-error-budget-policy.md)
