@@ -6,9 +6,9 @@ You can explain a mechanism, perform a safe task, read the result and name one c
 
 [Home](../../README.md) · [Practitioner (3–5 years)](../02-practitioner/README.md) →
 
-**Published questions:** 55 (first-release target: 50).
+**Published questions:** 60 (first-release target: 50).
 
-**By style:** Concept 19, Hands-on 15, Incident 12, Architecture 5, Decision 4
+**By style:** Concept 21, Hands-on 17, Incident 12, Architecture 6, Decision 4
 
 Practise under time pressure: Foundations mock interviews, [round 1](../../mock-interviews/foundations-round-1.md), [round 2](../../mock-interviews/foundations-round-2.md), [round 3](../../mock-interviews/foundations-round-3.md)
 
@@ -69,3 +69,8 @@ Practise under time pressure: Foundations mock interviews, [round 1](../../mock-
 | [F-053](../../questions/01-foundations/F-053-dockerfile-cmd-entrypoint-run-copy-add.md) | Write a Dockerfile: RUN, COPY, ADD, CMD and ENTRYPOINT | Docker | Hands-on | DevOps, Cloud Platform | Architecture, Reliability |
 | [F-054](../../questions/01-foundations/F-054-docker-port-published-but-unreachable.md) | The container is running, but the browser can't reach it | Docker | Incident | DevOps, SRE, Cloud Platform | Networking |
 | [F-055](../../questions/01-foundations/F-055-docker-volumes-bind-mounts-lost-database.md) | We recreated the database container and the data is gone | Docker | Incident | DevOps, SRE | Reliability, Databases |
+| [F-056](../../questions/01-foundations/F-056-monitoring-versus-observability-metrics-logs-traces.md) | Monitoring or observability, and which signal answers which question? | Monitoring and Observability | Concept | DevOps, SRE, Cloud Platform | Reliability, Architecture |
+| [F-057](../../questions/01-foundations/F-057-prometheus-architecture-exporters-scraping.md) | How does Prometheus get a number out of a server? | Monitoring and Observability | Hands-on | DevOps, SRE, Cloud Platform | Reliability, Architecture |
+| [F-058](../../questions/01-foundations/F-058-prometheus-metric-types-first-promql.md) | This counter says 48,000. Is that a lot? | Monitoring and Observability | Hands-on | DevOps, SRE | Reliability, Performance |
+| [F-059](../../questions/01-foundations/F-059-grafana-data-sources-dashboards-deleted.md) | Someone deleted Grafana. Did we lose our metrics? | Monitoring and Observability | Concept | DevOps, SRE, Cloud Platform | Reliability, Architecture |
+| [F-060](../../questions/01-foundations/F-060-elk-stack-log-processing-flow.md) | Follow one log line from the server to Kibana | Monitoring and Observability | Architecture | DevOps, SRE | Architecture, Reliability, Analytics |

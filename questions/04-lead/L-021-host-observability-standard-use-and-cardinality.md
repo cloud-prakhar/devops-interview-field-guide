@@ -2,7 +2,7 @@
 
 > “Every team monitors its Linux hosts differently: some have hundreds of dashboards, some have nothing, and the metrics bill doubled last year. You're asked to define one host observability standard for 5,000 hosts. What goes in it, and what stays out?”
 
-**ID:** L-021 · **Band:** Lead · **Technology:** Linux · **Style:** Concept · **Roles:** SRE, Cloud Platform, DevOps · **Domains:** Reliability, Performance, Cost · **Verified:** 2026-12-22
+**ID:** L-021 · **Band:** Lead · **Technology:** Linux · **Style:** Concept · **Roles:** SRE, Cloud Platform, DevOps · **Domains:** Reliability, Performance, Cost · **Also:** Monitoring and Observability · **Verified:** 2026-12-22
 
 [← Lead index](README.md)
 
@@ -175,4 +175,4 @@ It runs locally at no cost; remove the container and image afterwards.
 - Official: [The USE Method](https://www.brendangregg.com/usemethod.html) — Reading goal: build a checklist of utilisation, saturation and errors per resource.
 - Study: [Monitoring distributed systems (Google SRE book)](https://sre.google/sre-book/monitoring-distributed-systems/) — Reading goal: understand the four golden signals and symptom-based paging.
 
-**Related:** [L-019 golden image pipeline](L-019-golden-image-pipeline-and-cis-hardening.md) · [L-020 consolidation and utilisation targets](L-020-consolidation-and-utilisation-targets.md) · [S-020 memory pressure and PSI](../03-senior/S-020-memory-pressure-page-cache-and-psi.md)
+**Related:** [S-058 finding the label that costs the most](../03-senior/S-058-prometheus-cardinality-recording-rules-performance.md) · [L-059 the cost of observability](L-059-observability-cost-retention-ingestion.md) · [L-019 golden image pipeline](L-019-golden-image-pipeline-and-cis-hardening.md) · [L-020 consolidation and utilisation targets](L-020-consolidation-and-utilisation-targets.md) · [S-020 memory pressure and PSI](../03-senior/S-020-memory-pressure-page-cache-and-psi.md)

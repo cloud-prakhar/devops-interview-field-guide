@@ -41,7 +41,7 @@ BAND_BY_NAME = {v[1]: k for k, v in BANDS.items()}
 TECH_MIN = collections.OrderedDict([
     ("AWS", 8), ("Git and GitHub", 4), ("GitHub Actions", 4), ("Linux", 5), ("Jenkins", 3),
     ("Terraform", 5), ("Python", 4), ("Docker", 5), ("Kubernetes", 6), ("Ansible", 3), ("Azure", 4),
-    ("Google Cloud", 4),
+    ("Google Cloud", 4), ("Monitoring and Observability", 5),
 ])
 STYLES = ["Concept", "Hands-on", "Incident", "Architecture", "Decision"]
 STYLE_TARGET = {
@@ -86,6 +86,7 @@ OFFICIAL_DOMAINS = (
     "plugins.jenkins.io", "developer.hashicorp.com", "docs.python.org", "peps.python.org",
     "packaging.python.org", "pip.pypa.io", "go.dev", "pkg.go.dev", "kubernetes.io", "docs.ansible.com", "learn.microsoft.com",
     "cloud.google.com", "docs.cloud.google.com", "sre.google", "opentofu.org", "prometheus.io",
+    "prometheus-operator.dev", "github.com/prometheus", "grafana.com/docs", "thanos.io", "www.elastic.co/docs",
     "www.freedesktop.org", "systemd.io", "docs.pytest.org", "slsa.dev", "openssf.org",
     "www.postgresql.org", "dev.mysql.com", "www.rfc-editor.org", "datatracker.ietf.org",
     "docs.databricks.com", "opentelemetry.io", "www.cisecurity.org", "csrc.nist.gov",

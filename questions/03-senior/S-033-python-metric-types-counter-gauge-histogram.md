@@ -2,7 +2,7 @@
 
 > “You're adding metrics to a Python service: requests handled, jobs waiting in a queue, and request latency for an SLO. Which Prometheus metric type do you use for each, and what goes wrong if you pick the wrong one?”
 
-**ID:** S-033 · **Band:** Senior · **Technology:** Python · **Style:** Concept · **Roles:** SRE, DevOps, Cloud Platform · **Domains:** Reliability, Performance · **Verified:** 2026-12-22
+**ID:** S-033 · **Band:** Senior · **Technology:** Python · **Style:** Concept · **Roles:** SRE, DevOps, Cloud Platform · **Domains:** Reliability, Performance · **Also:** Monitoring and Observability · **Verified:** 2026-12-22
 
 [← Senior index](README.md)
 
@@ -170,4 +170,4 @@ It runs offline with promtool and no cost.
 - Official: [Native histograms specification](https://prometheus.io/docs/specs/native_histograms/) — Reading goal: note the stable status from v3.8.0 and the scrape setting.
 - Study: [Prometheus Python client: histogram](https://prometheus.github.io/client_python/instrumenting/histogram/) — Reading goal: set custom buckets and time code with a histogram.
 
-**Related:** [S-032 exporter memory leak](S-032-python-exporter-memory-leak.md) · [L-021 host observability standard](../04-lead/L-021-host-observability-standard-use-and-cardinality.md)
+**Related:** [F-058 metric types and first PromQL queries](../01-foundations/F-058-prometheus-metric-types-first-promql.md) · [P-058 PromQL for CPU, memory and errors](../02-practitioner/P-058-promql-cpu-memory-error-queries.md) · [S-032 exporter memory leak](S-032-python-exporter-memory-leak.md) · [L-021 host observability standard](../04-lead/L-021-host-observability-standard-use-and-cardinality.md)

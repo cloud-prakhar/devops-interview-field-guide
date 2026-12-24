@@ -36,7 +36,7 @@ Job titles vary between companies. The [role map](indexes/by-role.md) groups que
 
 ### By technology or domain
 
-- [Questions by technology](indexes/by-technology.md): AWS, Git and GitHub, GitHub Actions, Linux, Jenkins, Terraform, Python, Docker, Kubernetes, Ansible, Azure, Google Cloud.
+- [Questions by technology](indexes/by-technology.md): AWS, Git and GitHub, GitHub Actions, Linux, Jenkins, Terraform, Python, Docker, Kubernetes, Ansible, Azure, Google Cloud, Monitoring and Observability (Prometheus, Grafana and the ELK Stack).
 - [Questions by domain](indexes/by-domain.md): architecture, reliability, networking, databases, analytics, security, performance, cost and FinOps, and Well-Architected reviews.
 
 ## Browse
@@ -45,11 +45,11 @@ Job titles vary between companies. The [role map](indexes/by-role.md) groups que
 
 | Band | Experience | Published | Concepts | Hands-on | Incidents | Architecture | Decisions |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [Foundations](questions/01-foundations/README.md) | Fresher to 2 years | 55 | 19 | 15 | 12 | 5 | 4 |
-| [Practitioner](questions/02-practitioner/README.md) | 3–5 years | 55 | 9 | 16 | 15 | 10 | 5 |
-| [Senior](questions/03-senior/README.md) | 5–8 years | 55 | 6 | 9 | 17 | 14 | 9 |
-| [Lead](questions/04-lead/README.md) | 8–12 years | 55 | 3 | 5 | 13 | 17 | 17 |
-| **Total** | | **220** | 37 | 45 | 57 | 46 | 35 |
+| [Foundations](questions/01-foundations/README.md) | Fresher to 2 years | 60 | 21 | 17 | 12 | 6 | 4 |
+| [Practitioner](questions/02-practitioner/README.md) | 3–5 years | 60 | 9 | 18 | 17 | 11 | 5 |
+| [Senior](questions/03-senior/README.md) | 5–8 years | 60 | 6 | 10 | 19 | 15 | 10 |
+| [Lead](questions/04-lead/README.md) | 8–12 years | 60 | 3 | 6 | 13 | 20 | 18 |
+| **Total** | | **240** | 39 | 51 | 61 | 52 | 37 |
 
 Counts are generated from the articles themselves. See the [coverage report](indexes/coverage-report.md) for technology, role and domain totals and any remaining gaps.
 
@@ -71,7 +71,7 @@ A suggested four-week sequence for someone studying alone:
 | --- | --- |
 | 1 | Linux, Git and networking fundamentals in your band, then one AWS, Azure or Google Cloud networking question |
 | 2 | Delivery: GitHub Actions or Jenkins, Terraform, and one Python automation question |
-| 3 | Containers and reliability: Docker, then Kubernetes probes, rollouts, incidents and SLOs |
+| 3 | Containers and reliability: Docker, then Kubernetes probes, rollouts and incidents, then monitoring with Prometheus, Grafana and ELK, and SLOs |
 | 4 | Design and decisions: architecture, cost and Well-Architected questions, then a full mock round |
 
 ## Run a mock interview

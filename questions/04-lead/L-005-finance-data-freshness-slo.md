@@ -145,4 +145,4 @@ Budget = 1% × 13,200 = **132 minutes**. 2% of the budget = 2.64 minutes; a full
 - Official: [Google SRE Workbook — Alerting on SLOs](https://sre.google/workbook/alerting-on-slos/) — Reading goal: learn multi-window burn-rate alerting and the recommended starting thresholds.
 - Study: [Google SRE Workbook — Implementing SLOs](https://sre.google/workbook/implementing-slos/) — Reading goal: see how freshness and correctness SLIs are specified for pipelines.
 
-**Related:** [S-007 Well-Architected review of an analytics pipeline](../03-senior/S-007-well-architected-review-analytics-pipeline.md) · [S-003 multi-account landing zone](../03-senior/S-003-multi-account-landing-zone.md) · [P-007 streaming events to Athena](../02-practitioner/P-007-streaming-events-to-athena.md)
+**Related:** [L-057 burn-rate alerts, tested](L-057-slo-error-budget-burn-rate-alerting.md) · [S-007 Well-Architected review of an analytics pipeline](../03-senior/S-007-well-architected-review-analytics-pipeline.md) · [S-003 multi-account landing zone](../03-senior/S-003-multi-account-landing-zone.md) · [P-007 streaming events to Athena](../02-practitioner/P-007-streaming-events-to-athena.md)

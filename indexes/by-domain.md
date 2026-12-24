@@ -8,15 +8,15 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 
 | Domain | Foundations | Practitioner | Senior | Lead |
 | --- | ---: | ---: | ---: | ---: |
-| [Architecture and infrastructure](#architecture-and-infrastructure) | 20 | 17 | 21 | 30 |
-| [Monitoring and reliability](#monitoring-and-reliability) | 33 | 34 | 36 | 35 |
-| [Networking](#networking) | 10 | 9 | 6 | 4 |
-| [Databases](#databases) | 6 | 5 | 7 | 5 |
-| [Analytics](#analytics) | 2 | 4 | 4 | 6 |
-| [Security](#security) | 21 | 25 | 19 | 32 |
-| [Performance optimization](#performance-optimization) | 9 | 17 | 21 | 8 |
-| [Cost and FinOps](#cost-and-finops) | 5 | 9 | 11 | 18 |
-| [Well-Architected reviews](#well-architected-reviews) | 3 | 3 | 5 | 4 |
+| [Architecture and infrastructure](#architecture-and-infrastructure) | 24 | 18 | 22 | 33 |
+| [Monitoring and reliability](#monitoring-and-reliability) | 38 | 39 | 41 | 40 |
+| [Networking](#networking) | 10 | 10 | 7 | 4 |
+| [Databases](#databases) | 6 | 5 | 9 | 5 |
+| [Analytics](#analytics) | 3 | 5 | 4 | 6 |
+| [Security](#security) | 21 | 28 | 20 | 34 |
+| [Performance optimization](#performance-optimization) | 10 | 19 | 25 | 12 |
+| [Cost and FinOps](#cost-and-finops) | 5 | 9 | 13 | 22 |
+| [Well-Architected reviews](#well-architected-reviews) | 3 | 3 | 5 | 6 |
 
 ## Architecture and infrastructure
 
@@ -42,6 +42,10 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [F-051](../questions/01-foundations/F-051-docker-architecture-and-container-lifecycle.md) | What happens when you type `docker run`? | Foundations | Docker | Concept |
 | [F-052](../questions/01-foundations/F-052-docker-image-container-or-virtual-machine.md) | Image, container or virtual machine: which one do you need? | Foundations | Docker | Decision |
 | [F-053](../questions/01-foundations/F-053-dockerfile-cmd-entrypoint-run-copy-add.md) | Write a Dockerfile: RUN, COPY, ADD, CMD and ENTRYPOINT | Foundations | Docker | Hands-on |
+| [F-056](../questions/01-foundations/F-056-monitoring-versus-observability-metrics-logs-traces.md) | Monitoring or observability, and which signal answers which question? | Foundations | Monitoring and Observability | Concept |
+| [F-057](../questions/01-foundations/F-057-prometheus-architecture-exporters-scraping.md) | How does Prometheus get a number out of a server? | Foundations | Monitoring and Observability | Hands-on |
+| [F-059](../questions/01-foundations/F-059-grafana-data-sources-dashboards-deleted.md) | Someone deleted Grafana. Did we lose our metrics? | Foundations | Monitoring and Observability | Concept |
+| [F-060](../questions/01-foundations/F-060-elk-stack-log-processing-flow.md) | Follow one log line from the server to Kibana | Foundations | Monitoring and Observability | Architecture |
 | [P-001](../questions/02-practitioner/P-001-three-tier-orders-on-aws.md) | Trace an order through a three-tier AWS design | Practitioner | AWS | Architecture |
 | [P-007](../questions/02-practitioner/P-007-streaming-events-to-athena.md) | Stream app events to S3 for Athena, with late and duplicate events | Practitioner | AWS | Architecture |
 | [P-008](../questions/02-practitioner/P-008-sqs-lambda-order-pipeline-review.md) | Design and review an SQS + Lambda order pipeline | Practitioner | AWS | Architecture |
@@ -59,6 +63,7 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [P-044](../questions/02-practitioner/P-044-azure-aks-acr-workload-identity.md) | AKS, ACR and workload identity without stored secrets | Practitioner | Azure | Architecture |
 | [P-047](../questions/02-practitioner/P-047-google-cloud-pubsub-dataflow-bigquery-late-data.md) | Pub/Sub, Dataflow and BigQuery: designing for late data | Practitioner | Google Cloud | Architecture |
 | [P-055](../questions/02-practitioner/P-055-docker-image-pipeline-private-registry.md) | Design the image pipeline from commit to private registry | Practitioner | Docker | Architecture |
+| [P-060](../questions/02-practitioner/P-060-centralized-logging-filebeat-logstash-elasticsearch.md) | Build a log pipeline that survives a restart and doesn’t leak emails | Practitioner | Monitoring and Observability | Architecture |
 | [S-001](../questions/03-senior/S-001-hung-process-health-checks.md) | Detect, route around and replace a hung web process | Senior | AWS | Architecture |
 | [S-003](../questions/03-senior/S-003-multi-account-landing-zone.md) | How would you structure AWS accounts for forty product teams? | Senior | AWS | Architecture |
 | [S-009](../questions/03-senior/S-009-monorepo-versus-polyrepo.md) | Monorepo or many repositories: how would you decide for twelve services? | Senior | Git and GitHub | Decision |
@@ -80,6 +85,7 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [S-048](../questions/03-senior/S-048-google-cloud-gke-regional-versus-zonal.md) | Regional or zonal GKE cluster for production? | Senior | Google Cloud | Decision |
 | [S-051](../questions/03-senior/S-051-docker-internals-namespaces-cgroups-runc.md) | What is a container made of, once you take Docker away? | Senior | Docker | Concept |
 | [S-055](../questions/03-senior/S-055-docker-reliable-application-architecture.md) | Design a containerised application that survives a host failure and a deploy | Senior | Docker | Architecture |
+| [S-056](../questions/03-senior/S-056-kubernetes-monitoring-prometheus-operator-design.md) | Design monitoring for a Kubernetes cluster shared by twelve teams | Senior | Monitoring and Observability | Architecture |
 | [L-001](../questions/04-lead/L-001-second-region-for-contractual-rto.md) | Does a second region justify its cost? | Lead | AWS | Decision |
 | [L-002](../questions/04-lead/L-002-single-account-to-multi-account.md) | How do you move a company from one big AWS account to many, without stopping delivery? | Lead | AWS | Architecture |
 | [L-003](../questions/04-lead/L-003-regional-dependency-outage-command.md) | A regional AWS service is impaired and checkout is failing: do you fail over? | Lead | AWS | Incident |
@@ -110,6 +116,9 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [L-051](../questions/04-lead/L-051-docker-legacy-application-migration.md) | Containerise 180 legacy applications: which ones, in what order, and which never? | Lead | Docker | Decision |
 | [L-052](../questions/04-lead/L-052-docker-base-image-governance.md) | Forty teams, sixty different base images: standardise them | Lead | Docker | Architecture |
 | [L-055](../questions/04-lead/L-055-docker-container-delivery-platform.md) | Design a container delivery platform for 500 engineers | Lead | Docker | Architecture |
+| [L-056](../questions/04-lead/L-056-multi-cluster-monitoring-thanos-mimir.md) | One view over fourteen clusters: Thanos, Mimir, or neither? | Lead | Monitoring and Observability | Architecture |
+| [L-058](../questions/04-lead/L-058-enterprise-logging-platform-terabytes-daily.md) | Five terabytes of logs a day, and one team can take the platform down | Lead | Monitoring and Observability | Architecture |
+| [L-060](../questions/04-lead/L-060-multi-cloud-observability-strategy.md) | An observability strategy for three clouds that survives losing one | Lead | Monitoring and Observability | Architecture |
 
 ## Monitoring and reliability
 
@@ -148,6 +157,11 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [F-050](../questions/01-foundations/F-050-google-cloud-well-architected-review-cloud-run.md) | Google Cloud Well-Architected review of a Cloud Run service | Foundations | Google Cloud | Architecture |
 | [F-053](../questions/01-foundations/F-053-dockerfile-cmd-entrypoint-run-copy-add.md) | Write a Dockerfile: RUN, COPY, ADD, CMD and ENTRYPOINT | Foundations | Docker | Hands-on |
 | [F-055](../questions/01-foundations/F-055-docker-volumes-bind-mounts-lost-database.md) | We recreated the database container and the data is gone | Foundations | Docker | Incident |
+| [F-056](../questions/01-foundations/F-056-monitoring-versus-observability-metrics-logs-traces.md) | Monitoring or observability, and which signal answers which question? | Foundations | Monitoring and Observability | Concept |
+| [F-057](../questions/01-foundations/F-057-prometheus-architecture-exporters-scraping.md) | How does Prometheus get a number out of a server? | Foundations | Monitoring and Observability | Hands-on |
+| [F-058](../questions/01-foundations/F-058-prometheus-metric-types-first-promql.md) | This counter says 48,000. Is that a lot? | Foundations | Monitoring and Observability | Hands-on |
+| [F-059](../questions/01-foundations/F-059-grafana-data-sources-dashboards-deleted.md) | Someone deleted Grafana. Did we lose our metrics? | Foundations | Monitoring and Observability | Concept |
+| [F-060](../questions/01-foundations/F-060-elk-stack-log-processing-flow.md) | Follow one log line from the server to Kibana | Foundations | Monitoring and Observability | Architecture |
 | [P-002](../questions/02-practitioner/P-002-rds-connection-exhaustion.md) | “Too many clients” during a traffic spike | Practitioner | AWS | Incident |
 | [P-005](../questions/02-practitioner/P-005-logs-insights-latency-and-errors.md) | Find the slow endpoint with CloudWatch Logs Insights | Practitioner | AWS | Hands-on |
 | [P-006](../questions/02-practitioner/P-006-route-53-cutover-plan.md) | Cut a public API over to a new load balancer with Route 53 | Practitioner | AWS | Decision |
@@ -182,6 +196,11 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [P-053](../questions/02-practitioner/P-053-docker-compose-multi-container-startup.md) | The Compose stack works on the second try | Practitioner | Docker | Hands-on |
 | [P-054](../questions/02-practitioner/P-054-docker-container-restart-loop.md) | A container keeps restarting on one host | Practitioner | Docker | Incident |
 | [P-055](../questions/02-practitioner/P-055-docker-image-pipeline-private-registry.md) | Design the image pipeline from commit to private registry | Practitioner | Docker | Architecture |
+| [P-056](../questions/02-practitioner/P-056-monitor-linux-servers-node-exporter-grafana.md) | Monitor forty Linux servers so that you know before the users do | Practitioner | Monitoring and Observability | Hands-on |
+| [P-057](../questions/02-practitioner/P-057-blackbox-exporter-availability-expired-certificate.md) | Every dashboard was green, and nobody could open the shop | Practitioner | Monitoring and Observability | Incident |
+| [P-058](../questions/02-practitioner/P-058-promql-cpu-memory-error-queries.md) | Three PromQL queries that look right and lie | Practitioner | Monitoring and Observability | Hands-on |
+| [P-059](../questions/02-practitioner/P-059-alertmanager-routing-alert-storm.md) | 214 notifications in one night, and the important one was missed | Practitioner | Monitoring and Observability | Incident |
+| [P-060](../questions/02-practitioner/P-060-centralized-logging-filebeat-logstash-elasticsearch.md) | Build a log pipeline that survives a restart and doesn’t leak emails | Practitioner | Monitoring and Observability | Architecture |
 | [S-001](../questions/03-senior/S-001-hung-process-health-checks.md) | Detect, route around and replace a hung web process | Senior | AWS | Architecture |
 | [S-002](../questions/03-senior/S-002-capacity-for-zone-loss.md) | How much capacity do you need to survive losing a zone? | Senior | AWS | Decision |
 | [S-004](../questions/03-senior/S-004-aurora-failover-errors.md) | Why did errors last ten minutes after a 30-second Aurora failover? | Senior | AWS | Incident |
@@ -218,6 +237,11 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [S-053](../questions/03-senior/S-053-docker-dns-and-mtu-failures.md) | Health checks pass, but the proxy returns 502 and large uploads hang | Senior | Docker | Incident |
 | [S-054](../questions/03-senior/S-054-docker-host-disk-cpu-memory-saturation.md) | The Docker host is slow and its disk is 96% full | Senior | Docker | Incident |
 | [S-055](../questions/03-senior/S-055-docker-reliable-application-architecture.md) | Design a containerised application that survives a host failure and a deploy | Senior | Docker | Architecture |
+| [S-056](../questions/03-senior/S-056-kubernetes-monitoring-prometheus-operator-design.md) | Design monitoring for a Kubernetes cluster shared by twelve teams | Senior | Monitoring and Observability | Architecture |
+| [S-057](../questions/03-senior/S-057-missing-metrics-failed-scrapes-no-data.md) | “No data”: find out where the metric got lost | Senior | Monitoring and Observability | Incident |
+| [S-058](../questions/03-senior/S-058-prometheus-cardinality-recording-rules-performance.md) | Prometheus is out of memory again: cardinality and slow queries | Senior | Monitoring and Observability | Hands-on |
+| [S-059](../questions/03-senior/S-059-elasticsearch-shards-ilm-storage.md) | 24,000 shards for 9 terabytes: repair an Elasticsearch cluster | Senior | Monitoring and Observability | Decision |
+| [S-060](../questions/03-senior/S-060-correlate-metrics-dashboards-logs-outage.md) | One in five checkouts fails: use metrics, dashboards and logs together | Senior | Monitoring and Observability | Incident |
 | [L-001](../questions/04-lead/L-001-second-region-for-contractual-rto.md) | Does a second region justify its cost? | Lead | AWS | Decision |
 | [L-003](../questions/04-lead/L-003-regional-dependency-outage-command.md) | A regional AWS service is impaired and checkout is failing: do you fail over? | Lead | AWS | Incident |
 | [L-005](../questions/04-lead/L-005-finance-data-freshness-slo.md) | Design a data freshness SLO for finance that auditors will accept | Lead | AWS | Architecture |
@@ -253,6 +277,11 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [L-051](../questions/04-lead/L-051-docker-legacy-application-migration.md) | Containerise 180 legacy applications: which ones, in what order, and which never? | Lead | Docker | Decision |
 | [L-053](../questions/04-lead/L-053-docker-critical-vulnerability-across-images.md) | A critical vulnerability is in hundreds of images: lead the response | Lead | Docker | Incident |
 | [L-055](../questions/04-lead/L-055-docker-container-delivery-platform.md) | Design a container delivery platform for 500 engineers | Lead | Docker | Architecture |
+| [L-056](../questions/04-lead/L-056-multi-cluster-monitoring-thanos-mimir.md) | One view over fourteen clusters: Thanos, Mimir, or neither? | Lead | Monitoring and Observability | Architecture |
+| [L-057](../questions/04-lead/L-057-slo-error-budget-burn-rate-alerting.md) | Replace sixty threshold alerts with an SLO that people act on | Lead | Monitoring and Observability | Hands-on |
+| [L-058](../questions/04-lead/L-058-enterprise-logging-platform-terabytes-daily.md) | Five terabytes of logs a day, and one team can take the platform down | Lead | Monitoring and Observability | Architecture |
+| [L-059](../questions/04-lead/L-059-observability-cost-retention-ingestion.md) | Halve the monitoring bill without going blind | Lead | Monitoring and Observability | Decision |
+| [L-060](../questions/04-lead/L-060-multi-cloud-observability-strategy.md) | An observability strategy for three clouds that survives losing one | Lead | Monitoring and Observability | Architecture |
 
 ## Networking
 
@@ -277,12 +306,14 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [P-038](../questions/02-practitioner/P-038-kubernetes-ingress-502-503-504.md) | Ingress returns 502, 503 or 504 | Practitioner | Kubernetes | Incident |
 | [P-043](../questions/02-practitioner/P-043-azure-private-endpoint-dns-hub-spoke.md) | Private endpoint works in the hub but not from the spoke: DNS in hub-and-spoke | Practitioner | Azure | Incident |
 | [P-053](../questions/02-practitioner/P-053-docker-compose-multi-container-startup.md) | The Compose stack works on the second try | Practitioner | Docker | Hands-on |
+| [P-057](../questions/02-practitioner/P-057-blackbox-exporter-availability-expired-certificate.md) | Every dashboard was green, and nobody could open the shop | Practitioner | Monitoring and Observability | Incident |
 | [S-006](../questions/03-senior/S-006-cross-zone-data-transfer-cost.md) | Should we cut cross-zone traffic to save money, and what does it cost us in resilience? | Senior | AWS | Decision |
 | [S-008](../questions/03-senior/S-008-5xx-after-deploy-behind-cloudfront.md) | 5xx errors after a deploy behind CloudFront and an ALB: how do you lead it? | Senior | AWS | Incident |
 | [S-018](../questions/03-senior/S-018-new-connections-dropped-conntrack-and-listen-queue.md) | New connections time out at peak while existing ones work | Senior | Linux | Incident |
 | [S-036](../questions/03-senior/S-036-kubernetes-dns-ndots-latency.md) | Slow external calls and a busy CoreDNS: the ndots problem | Senior | Kubernetes | Incident |
 | [S-044](../questions/03-senior/S-044-azure-application-gateway-502-after-cert-rotation.md) | Application Gateway returns 502 after a certificate rotation | Senior | Azure | Incident |
 | [S-053](../questions/03-senior/S-053-docker-dns-and-mtu-failures.md) | Health checks pass, but the proxy returns 502 and large uploads hang | Senior | Docker | Incident |
+| [S-057](../questions/03-senior/S-057-missing-metrics-failed-scrapes-no-data.md) | “No data”: find out where the metric got lost | Senior | Monitoring and Observability | Incident |
 | [L-008](../questions/04-lead/L-008-transit-gateway-privatelink-or-lattice.md) | Transit Gateway, PrivateLink or VPC Lattice: how should sixty VPCs talk to each other? | Lead | AWS | Architecture |
 | [L-027](../questions/04-lead/L-027-mass-drift-after-provider-bug.md) | Hundreds of Terraform plans suddenly show changes overnight | Lead | Terraform | Incident |
 | [L-043](../questions/04-lead/L-043-azure-enterprise-landing-zone-expressroute.md) | Enterprise Azure landing zone with ExpressRoute connectivity | Lead | Azure | Architecture |
@@ -310,6 +341,8 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [S-049](../questions/03-senior/S-049-google-cloud-bigquery-duplicates-and-freshness.md) | Duplicate orders and stale dashboards in a streaming BigQuery pipeline | Senior | Google Cloud | Incident |
 | [S-050](../questions/03-senior/S-050-google-cloud-well-architected-review-global-database.md) | Google Cloud Well-Architected review: Cloud SQL or Spanner for a global SaaS database | Senior | Google Cloud | Architecture |
 | [S-055](../questions/03-senior/S-055-docker-reliable-application-architecture.md) | Design a containerised application that survives a host failure and a deploy | Senior | Docker | Architecture |
+| [S-059](../questions/03-senior/S-059-elasticsearch-shards-ilm-storage.md) | 24,000 shards for 9 terabytes: repair an Elasticsearch cluster | Senior | Monitoring and Observability | Decision |
+| [S-060](../questions/03-senior/S-060-correlate-metrics-dashboards-logs-outage.md) | One in five checkouts fails: use metrics, dashboards and logs together | Senior | Monitoring and Observability | Incident |
 | [L-001](../questions/04-lead/L-001-second-region-for-contractual-rto.md) | Does a second region justify its cost? | Lead | AWS | Decision |
 | [L-007](../questions/04-lead/L-007-postgres-to-aurora-within-downtime-budget.md) | Move a 3 TB PostgreSQL database to Aurora with at most 15 minutes of downtime | Lead | AWS | Decision |
 | [L-030](../questions/04-lead/L-030-automation-deleted-production-backups-postmortem.md) | Our cleanup script deleted production backups: run the postmortem | Lead | Python | Incident |
@@ -322,10 +355,12 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | --- | --- | --- | --- | --- |
 | [F-007](../questions/01-foundations/F-007-s3-lifecycle-for-log-archives.md) | Choose S3 storage classes for a year of logs | Foundations | AWS | Decision |
 | [F-049](../questions/01-foundations/F-049-google-cloud-gcs-to-bigquery-partitioned-load.md) | Loading files from Cloud Storage into a partitioned BigQuery table | Foundations | Google Cloud | Hands-on |
+| [F-060](../questions/01-foundations/F-060-elk-stack-log-processing-flow.md) | Follow one log line from the server to Kibana | Foundations | Monitoring and Observability | Architecture |
 | [P-003](../questions/02-practitioner/P-003-cross-account-s3-access-denied.md) | Cross-account S3 read fails with AccessDenied | Practitioner | AWS | Incident |
 | [P-007](../questions/02-practitioner/P-007-streaming-events-to-athena.md) | Stream app events to S3 for Athena, with late and duplicate events | Practitioner | AWS | Architecture |
 | [P-047](../questions/02-practitioner/P-047-google-cloud-pubsub-dataflow-bigquery-late-data.md) | Pub/Sub, Dataflow and BigQuery: designing for late data | Practitioner | Google Cloud | Architecture |
 | [P-049](../questions/02-practitioner/P-049-google-cloud-bigquery-partition-cluster-cost.md) | BigQuery costs: partition, cluster or rewrite the dashboard? | Practitioner | Google Cloud | Decision |
+| [P-060](../questions/02-practitioner/P-060-centralized-logging-filebeat-logstash-elasticsearch.md) | Build a log pipeline that survives a restart and doesn’t leak emails | Practitioner | Monitoring and Observability | Architecture |
 | [S-007](../questions/03-senior/S-007-well-architected-review-analytics-pipeline.md) | Review a nightly S3, Glue and Athena pipeline against the AWS Well-Architected Data Analytics Lens | Senior | AWS | Architecture |
 | [S-046](../questions/03-senior/S-046-azure-well-architected-review-event-analytics.md) | Azure Well-Architected review of an event analytics pipeline | Senior | Azure | Architecture |
 | [S-047](../questions/03-senior/S-047-google-cloud-vpc-service-controls-org-policy.md) | Guarding a Google Cloud data platform with organization policies and VPC Service Controls | Senior | Google Cloud | Architecture |
@@ -387,6 +422,9 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [P-051](../questions/02-practitioner/P-051-docker-production-ready-dockerfile-review.md) | Review this Dockerfile before it goes to production | Practitioner | Docker | Hands-on |
 | [P-053](../questions/02-practitioner/P-053-docker-compose-multi-container-startup.md) | The Compose stack works on the second try | Practitioner | Docker | Hands-on |
 | [P-055](../questions/02-practitioner/P-055-docker-image-pipeline-private-registry.md) | Design the image pipeline from commit to private registry | Practitioner | Docker | Architecture |
+| [P-056](../questions/02-practitioner/P-056-monitor-linux-servers-node-exporter-grafana.md) | Monitor forty Linux servers so that you know before the users do | Practitioner | Monitoring and Observability | Hands-on |
+| [P-057](../questions/02-practitioner/P-057-blackbox-exporter-availability-expired-certificate.md) | Every dashboard was green, and nobody could open the shop | Practitioner | Monitoring and Observability | Incident |
+| [P-060](../questions/02-practitioner/P-060-centralized-logging-filebeat-logstash-elasticsearch.md) | Build a log pipeline that survives a restart and doesn’t leak emails | Practitioner | Monitoring and Observability | Architecture |
 | [S-003](../questions/03-senior/S-003-multi-account-landing-zone.md) | How would you structure AWS accounts for forty product teams? | Senior | AWS | Architecture |
 | [S-007](../questions/03-senior/S-007-well-architected-review-analytics-pipeline.md) | Review a nightly S3, Glue and Athena pipeline against the AWS Well-Architected Data Analytics Lens | Senior | AWS | Architecture |
 | [S-010](../questions/03-senior/S-010-secret-pushed-to-public-repository.md) | An AWS access key was pushed to a public repository: what do you do in the first hour? | Senior | Git and GitHub | Incident |
@@ -406,6 +444,7 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [S-044](../questions/03-senior/S-044-azure-application-gateway-502-after-cert-rotation.md) | Application Gateway returns 502 after a certificate rotation | Senior | Azure | Incident |
 | [S-047](../questions/03-senior/S-047-google-cloud-vpc-service-controls-org-policy.md) | Guarding a Google Cloud data platform with organization policies and VPC Service Controls | Senior | Google Cloud | Architecture |
 | [S-052](../questions/03-senior/S-052-docker-container-hardening-socket-and-root.md) | A container runs privileged with the Docker socket mounted: harden it | Senior | Docker | Hands-on |
+| [S-056](../questions/03-senior/S-056-kubernetes-monitoring-prometheus-operator-design.md) | Design monitoring for a Kubernetes cluster shared by twelve teams | Senior | Monitoring and Observability | Architecture |
 | [L-002](../questions/04-lead/L-002-single-account-to-multi-account.md) | How do you move a company from one big AWS account to many, without stopping delivery? | Lead | AWS | Architecture |
 | [L-005](../questions/04-lead/L-005-finance-data-freshness-slo.md) | Design a data freshness SLO for finance that auditors will accept | Lead | AWS | Architecture |
 | [L-006](../questions/04-lead/L-006-well-architected-review-program-for-payments.md) | Run an AWS Well-Architected review program across a payments platform | Lead | AWS | Architecture |
@@ -438,6 +477,8 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [L-052](../questions/04-lead/L-052-docker-base-image-governance.md) | Forty teams, sixty different base images: standardise them | Lead | Docker | Architecture |
 | [L-053](../questions/04-lead/L-053-docker-critical-vulnerability-across-images.md) | A critical vulnerability is in hundreds of images: lead the response | Lead | Docker | Incident |
 | [L-055](../questions/04-lead/L-055-docker-container-delivery-platform.md) | Design a container delivery platform for 500 engineers | Lead | Docker | Architecture |
+| [L-058](../questions/04-lead/L-058-enterprise-logging-platform-terabytes-daily.md) | Five terabytes of logs a day, and one team can take the platform down | Lead | Monitoring and Observability | Architecture |
+| [L-060](../questions/04-lead/L-060-multi-cloud-observability-strategy.md) | An observability strategy for three clouds that survives losing one | Lead | Monitoring and Observability | Architecture |
 
 ## Performance optimization
 
@@ -452,6 +493,7 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [F-038](../questions/01-foundations/F-038-kubernetes-requests-limits-oomkilled.md) | Requests, limits and OOMKilled in Kubernetes | Foundations | Kubernetes | Concept |
 | [F-050](../questions/01-foundations/F-050-google-cloud-well-architected-review-cloud-run.md) | Google Cloud Well-Architected review of a Cloud Run service | Foundations | Google Cloud | Architecture |
 | [F-052](../questions/01-foundations/F-052-docker-image-container-or-virtual-machine.md) | Image, container or virtual machine: which one do you need? | Foundations | Docker | Decision |
+| [F-058](../questions/01-foundations/F-058-prometheus-metric-types-first-promql.md) | This counter says 48,000. Is that a lot? | Foundations | Monitoring and Observability | Hands-on |
 | [P-002](../questions/02-practitioner/P-002-rds-connection-exhaustion.md) | “Too many clients” during a traffic spike | Practitioner | AWS | Incident |
 | [P-005](../questions/02-practitioner/P-005-logs-insights-latency-and-errors.md) | Find the slow endpoint with CloudWatch Logs Insights | Practitioner | AWS | Hands-on |
 | [P-009](../questions/02-practitioner/P-009-find-a-regression-with-git-bisect.md) | Find the commit that broke it with `git bisect` | Practitioner | Git and GitHub | Hands-on |
@@ -469,6 +511,8 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [P-049](../questions/02-practitioner/P-049-google-cloud-bigquery-partition-cluster-cost.md) | BigQuery costs: partition, cluster or rewrite the dashboard? | Practitioner | Google Cloud | Decision |
 | [P-051](../questions/02-practitioner/P-051-docker-production-ready-dockerfile-review.md) | Review this Dockerfile before it goes to production | Practitioner | Docker | Hands-on |
 | [P-052](../questions/02-practitioner/P-052-docker-multi-stage-build-cache.md) | A one-line change takes minutes to build and ships 431 MB | Practitioner | Docker | Hands-on |
+| [P-056](../questions/02-practitioner/P-056-monitor-linux-servers-node-exporter-grafana.md) | Monitor forty Linux servers so that you know before the users do | Practitioner | Monitoring and Observability | Hands-on |
+| [P-058](../questions/02-practitioner/P-058-promql-cpu-memory-error-queries.md) | Three PromQL queries that look right and lie | Practitioner | Monitoring and Observability | Hands-on |
 | [S-001](../questions/03-senior/S-001-hung-process-health-checks.md) | Detect, route around and replace a hung web process | Senior | AWS | Architecture |
 | [S-002](../questions/03-senior/S-002-capacity-for-zone-loss.md) | How much capacity do you need to survive losing a zone? | Senior | AWS | Decision |
 | [S-005](../questions/03-senior/S-005-dynamodb-hot-partition.md) | Why is DynamoDB throttling when the table is far below its capacity? | Senior | AWS | Incident |
@@ -490,6 +534,10 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [S-050](../questions/03-senior/S-050-google-cloud-well-architected-review-global-database.md) | Google Cloud Well-Architected review: Cloud SQL or Spanner for a global SaaS database | Senior | Google Cloud | Architecture |
 | [S-051](../questions/03-senior/S-051-docker-internals-namespaces-cgroups-runc.md) | What is a container made of, once you take Docker away? | Senior | Docker | Concept |
 | [S-054](../questions/03-senior/S-054-docker-host-disk-cpu-memory-saturation.md) | The Docker host is slow and its disk is 96% full | Senior | Docker | Incident |
+| [S-056](../questions/03-senior/S-056-kubernetes-monitoring-prometheus-operator-design.md) | Design monitoring for a Kubernetes cluster shared by twelve teams | Senior | Monitoring and Observability | Architecture |
+| [S-058](../questions/03-senior/S-058-prometheus-cardinality-recording-rules-performance.md) | Prometheus is out of memory again: cardinality and slow queries | Senior | Monitoring and Observability | Hands-on |
+| [S-059](../questions/03-senior/S-059-elasticsearch-shards-ilm-storage.md) | 24,000 shards for 9 terabytes: repair an Elasticsearch cluster | Senior | Monitoring and Observability | Decision |
+| [S-060](../questions/03-senior/S-060-correlate-metrics-dashboards-logs-outage.md) | One in five checkouts fails: use metrics, dashboards and logs together | Senior | Monitoring and Observability | Incident |
 | [L-018](../questions/04-lead/L-018-latency-regression-after-kernel-upgrade.md) | p99 latency regressed after a fleet kernel upgrade | Lead | Linux | Incident |
 | [L-020](../questions/04-lead/L-020-consolidation-and-utilisation-targets.md) | Set utilisation targets before consolidating a Linux fleet | Lead | Linux | Decision |
 | [L-021](../questions/04-lead/L-021-host-observability-standard-use-and-cardinality.md) | Define a host observability standard: USE, pressure and cardinality | Lead | Linux | Concept |
@@ -498,6 +546,10 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [L-039](../questions/04-lead/L-039-kubernetes-platform-slos-error-budget-policy.md) | What SLOs should a Kubernetes platform team commit to? | Lead | Kubernetes | Concept |
 | [L-049](../questions/04-lead/L-049-google-cloud-late-pipeline-at-finance-close.md) | The finance-close pipeline is late and the CFO is on the call | Lead | Google Cloud | Incident |
 | [L-054](../questions/04-lead/L-054-docker-build-registry-storage-cost.md) | Container builds and registries cost more every month: decide what to fix | Lead | Docker | Decision |
+| [L-056](../questions/04-lead/L-056-multi-cluster-monitoring-thanos-mimir.md) | One view over fourteen clusters: Thanos, Mimir, or neither? | Lead | Monitoring and Observability | Architecture |
+| [L-057](../questions/04-lead/L-057-slo-error-budget-burn-rate-alerting.md) | Replace sixty threshold alerts with an SLO that people act on | Lead | Monitoring and Observability | Hands-on |
+| [L-058](../questions/04-lead/L-058-enterprise-logging-platform-terabytes-daily.md) | Five terabytes of logs a day, and one team can take the platform down | Lead | Monitoring and Observability | Architecture |
+| [L-059](../questions/04-lead/L-059-observability-cost-retention-ingestion.md) | Halve the monitoring bill without going blind | Lead | Monitoring and Observability | Decision |
 
 ## Cost and FinOps
 
@@ -528,6 +580,8 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [S-045](../questions/03-senior/S-045-azure-sql-zone-redundancy-versus-failover-groups.md) | Azure SQL: zone redundancy, failover groups, or both? | Senior | Azure | Decision |
 | [S-048](../questions/03-senior/S-048-google-cloud-gke-regional-versus-zonal.md) | Regional or zonal GKE cluster for production? | Senior | Google Cloud | Decision |
 | [S-054](../questions/03-senior/S-054-docker-host-disk-cpu-memory-saturation.md) | The Docker host is slow and its disk is 96% full | Senior | Docker | Incident |
+| [S-058](../questions/03-senior/S-058-prometheus-cardinality-recording-rules-performance.md) | Prometheus is out of memory again: cardinality and slow queries | Senior | Monitoring and Observability | Hands-on |
+| [S-059](../questions/03-senior/S-059-elasticsearch-shards-ilm-storage.md) | 24,000 shards for 9 terabytes: repair an Elasticsearch cluster | Senior | Monitoring and Observability | Decision |
 | [L-001](../questions/04-lead/L-001-second-region-for-contractual-rto.md) | Does a second region justify its cost? | Lead | AWS | Decision |
 | [L-004](../questions/04-lead/L-004-savings-plans-commitment-strategy.md) | How much should we commit to Savings Plans, and which kind? | Lead | AWS | Decision |
 | [L-006](../questions/04-lead/L-006-well-architected-review-program-for-payments.md) | Run an AWS Well-Architected review program across a payments platform | Lead | AWS | Architecture |
@@ -546,6 +600,10 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [L-047](../questions/04-lead/L-047-google-cloud-bigquery-editions-versus-on-demand.md) | BigQuery editions or on-demand: choosing the organisation's pricing model | Lead | Google Cloud | Decision |
 | [L-051](../questions/04-lead/L-051-docker-legacy-application-migration.md) | Containerise 180 legacy applications: which ones, in what order, and which never? | Lead | Docker | Decision |
 | [L-054](../questions/04-lead/L-054-docker-build-registry-storage-cost.md) | Container builds and registries cost more every month: decide what to fix | Lead | Docker | Decision |
+| [L-056](../questions/04-lead/L-056-multi-cluster-monitoring-thanos-mimir.md) | One view over fourteen clusters: Thanos, Mimir, or neither? | Lead | Monitoring and Observability | Architecture |
+| [L-058](../questions/04-lead/L-058-enterprise-logging-platform-terabytes-daily.md) | Five terabytes of logs a day, and one team can take the platform down | Lead | Monitoring and Observability | Architecture |
+| [L-059](../questions/04-lead/L-059-observability-cost-retention-ingestion.md) | Halve the monitoring bill without going blind | Lead | Monitoring and Observability | Decision |
+| [L-060](../questions/04-lead/L-060-multi-cloud-observability-strategy.md) | An observability strategy for three clouds that survives losing one | Lead | Monitoring and Observability | Architecture |
 
 ## Well-Architected reviews
 
@@ -566,3 +624,5 @@ A question can genuinely teach several domains, so the same ID can appear in mor
 | [L-006](../questions/04-lead/L-006-well-architected-review-program-for-payments.md) | Run an AWS Well-Architected review program across a payments platform | Lead | AWS | Architecture |
 | [L-045](../questions/04-lead/L-045-azure-well-architected-review-programme-regulated.md) | Running a Well-Architected review programme for a regulated client | Lead | Azure | Architecture |
 | [L-050](../questions/04-lead/L-050-google-cloud-well-architected-review-gke-spanner-platform.md) | Google Cloud Well-Architected review of a two-region GKE and Spanner platform | Lead | Google Cloud | Architecture |
+| [L-059](../questions/04-lead/L-059-observability-cost-retention-ingestion.md) | Halve the monitoring bill without going blind | Lead | Monitoring and Observability | Decision |
+| [L-060](../questions/04-lead/L-060-multi-cloud-observability-strategy.md) | An observability strategy for three clouds that survives losing one | Lead | Monitoring and Observability | Architecture |

@@ -2,7 +2,7 @@
 
 > “The spoken question, exactly as an interviewer would say it, with just enough context to reason?”
 
-**ID:** X-000 · **Band:** Foundations | Practitioner | Senior | Lead · **Technology:** one of AWS, Git and GitHub, GitHub Actions, Linux, Jenkins, Terraform, Python, Docker, Kubernetes, Ansible, Azure, Google Cloud · **Style:** Concept | Hands-on | Incident | Architecture | Decision · **Roles:** DevOps, SRE, Cloud Platform · **Domains:** Architecture, Reliability, Networking, Databases, Analytics, Security, Performance, Cost, Well-Architected · **Also:** optional secondary technologies taught in substance · **Verified:** YYYY-MM-DD
+**ID:** X-000 · **Band:** Foundations | Practitioner | Senior | Lead · **Technology:** one of AWS, Git and GitHub, GitHub Actions, Linux, Jenkins, Terraform, Python, Docker, Kubernetes, Ansible, Azure, Google Cloud, Monitoring and Observability · **Style:** Concept | Hands-on | Incident | Architecture | Decision · **Roles:** DevOps, SRE, Cloud Platform · **Domains:** Architecture, Reliability, Networking, Databases, Analytics, Security, Performance, Cost, Well-Architected · **Also:** optional secondary technologies taught in substance · **Verified:** YYYY-MM-DD
 
 [← Band index](README.md)
 

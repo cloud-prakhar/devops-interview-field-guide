@@ -138,4 +138,4 @@ The breaching minutes are 4, 3 and 5, which is three of the last five, so with M
 - Official: [Status checks for Amazon EC2 instances](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/monitoring-system-instance-status-check.html) — Reading goal: learn the five status-check types and what each detects.
 - Study: [Google SRE book — Monitoring Distributed Systems](https://sre.google/sre-book/monitoring-distributed-systems/) — Reading goal: read “Symptoms Versus Causes” and the four golden signals.
 
-**Related:** [F-008 why a target is unhealthy](F-008-read-an-unhealthy-target-reason.md)
+**Related:** [F-056 monitoring and observability](F-056-monitoring-versus-observability-metrics-logs-traces.md) · [F-008 why a target is unhealthy](F-008-read-an-unhealthy-target-reason.md)

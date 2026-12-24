@@ -2,7 +2,7 @@
 
 > “Our platform team runs the shared Kubernetes clusters for forty product teams. Product teams have SLOs; the platform team has a dashboard full of node CPU graphs and an on-call rota that gets blamed for everything. Leadership asks you to define the platform's SLOs and an error budget policy. What do you measure, what do you promise, and what happens when the budget runs out?”
 
-**ID:** L-039 · **Band:** Lead · **Technology:** Kubernetes · **Style:** Concept · **Roles:** SRE, Cloud Platform, DevOps · **Domains:** Reliability, Performance · **Verified:** 2026-12-23
+**ID:** L-039 · **Band:** Lead · **Technology:** Kubernetes · **Style:** Concept · **Roles:** SRE, Cloud Platform, DevOps · **Domains:** Reliability, Performance · **Also:** Monitoring and Observability · **Verified:** 2026-12-23
 
 [← Lead index](README.md)
 
@@ -196,4 +196,4 @@ Treat it as a gap in measurement, not a dispute:
 - Official: [Kubernetes metrics reference](https://kubernetes.io/docs/reference/instrumentation/metrics/) — Reading goal: find `apiserver_request_duration_seconds` and its labels.
 - Study: [Google SRE workbook: alerting on SLOs](https://sre.google/workbook/alerting-on-slos/) — Reading goal: choose burn-rate windows and thresholds for paging and tickets.
 
-**Related:** [L-005 finance data freshness SLO](L-005-finance-data-freshness-slo.md) · [L-036 API server overload](L-036-kubernetes-api-server-overload-from-controller.md) · [L-035 upgrade programme](L-035-kubernetes-upgrade-programme-deprecated-apis.md) · [S-034 PDB blocks node drain](../03-senior/S-034-kubernetes-pdb-blocks-node-drain.md)
+**Related:** [L-057 burn-rate alerts, tested](L-057-slo-error-budget-burn-rate-alerting.md) · [L-005 finance data freshness SLO](L-005-finance-data-freshness-slo.md) · [L-036 API server overload](L-036-kubernetes-api-server-overload-from-controller.md) · [L-035 upgrade programme](L-035-kubernetes-upgrade-programme-deprecated-apis.md) · [S-034 PDB blocks node drain](../03-senior/S-034-kubernetes-pdb-blocks-node-drain.md)

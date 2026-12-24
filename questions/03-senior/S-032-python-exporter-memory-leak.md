@@ -2,7 +2,7 @@
 
 > “A small Python service that exposes Prometheus metrics restarts every few hours with OOMKilled. Its memory climbs steadily from start-up, and Prometheus scrapes of it have started timing out. Walk me through finding and fixing the leak.”
 
-**ID:** S-032 · **Band:** Senior · **Technology:** Python · **Style:** Incident · **Roles:** SRE, DevOps · **Domains:** Reliability, Performance · **Also:** Kubernetes · **Verified:** 2026-12-22
+**ID:** S-032 · **Band:** Senior · **Technology:** Python · **Style:** Incident · **Roles:** SRE, DevOps · **Domains:** Reliability, Performance · **Also:** Kubernetes, Monitoring and Observability · **Verified:** 2026-12-22
 
 [← Senior index](README.md)
 
@@ -159,4 +159,4 @@ This runs locally with no cost.
 - Official: [Kubernetes: assign memory resources](https://kubernetes.io/docs/tasks/configure-pod-container/assign-memory-resource/) — Reading goal: see how a container exceeding its limit is shown as OOMKilled.
 - Study: [Prometheus Python client: labels](https://prometheus.github.io/client_python/instrumenting/labels/) — Reading goal: see how labelled children are created, and how `remove()` deletes one.
 
-**Related:** [P-033 GIL, threads, asyncio or processes](../02-practitioner/P-033-python-gil-threads-asyncio-processes.md) · [L-021 host observability standard](../04-lead/L-021-host-observability-standard-use-and-cardinality.md)
+**Related:** [S-057 missing metrics and failed scrapes](S-057-missing-metrics-failed-scrapes-no-data.md) · [P-033 GIL, threads, asyncio or processes](../02-practitioner/P-033-python-gil-threads-asyncio-processes.md) · [L-021 host observability standard](../04-lead/L-021-host-observability-standard-use-and-cardinality.md)

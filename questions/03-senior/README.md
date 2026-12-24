@@ -6,9 +6,9 @@ You design for failure, size capacity, quantify trade-offs and lead incident res
 
 ← [Practitioner (3–5 years)](../02-practitioner/README.md) · [Home](../../README.md) · [Lead (8–12 years)](../04-lead/README.md) →
 
-**Published questions:** 55 (first-release target: 50).
+**Published questions:** 60 (first-release target: 50).
 
-**By style:** Concept 6, Hands-on 9, Incident 17, Architecture 14, Decision 9
+**By style:** Concept 6, Hands-on 10, Incident 19, Architecture 15, Decision 10
 
 Practise under time pressure: Senior mock interviews, [round 1](../../mock-interviews/senior-round-1.md), [round 2](../../mock-interviews/senior-round-2.md), [round 3](../../mock-interviews/senior-round-3.md)
 
@@ -69,3 +69,8 @@ Practise under time pressure: Senior mock interviews, [round 1](../../mock-inter
 | [S-053](../../questions/03-senior/S-053-docker-dns-and-mtu-failures.md) | Health checks pass, but the proxy returns 502 and large uploads hang | Docker | Incident | SRE, Cloud Platform, DevOps | Networking, Reliability |
 | [S-054](../../questions/03-senior/S-054-docker-host-disk-cpu-memory-saturation.md) | The Docker host is slow and its disk is 96% full | Docker | Incident | SRE, Cloud Platform | Performance, Reliability, Cost |
 | [S-055](../../questions/03-senior/S-055-docker-reliable-application-architecture.md) | Design a containerised application that survives a host failure and a deploy | Docker | Architecture | SRE, Cloud Platform, DevOps | Architecture, Reliability, Databases |
+| [S-056](../../questions/03-senior/S-056-kubernetes-monitoring-prometheus-operator-design.md) | Design monitoring for a Kubernetes cluster shared by twelve teams | Monitoring and Observability | Architecture | SRE, Cloud Platform, DevOps | Architecture, Reliability, Security, Performance |
+| [S-057](../../questions/03-senior/S-057-missing-metrics-failed-scrapes-no-data.md) | “No data”: find out where the metric got lost | Monitoring and Observability | Incident | SRE, DevOps, Cloud Platform | Reliability, Networking |
+| [S-058](../../questions/03-senior/S-058-prometheus-cardinality-recording-rules-performance.md) | Prometheus is out of memory again: cardinality and slow queries | Monitoring and Observability | Hands-on | SRE, Cloud Platform | Performance, Reliability, Cost |
+| [S-059](../../questions/03-senior/S-059-elasticsearch-shards-ilm-storage.md) | 24,000 shards for 9 terabytes: repair an Elasticsearch cluster | Monitoring and Observability | Decision | SRE, Cloud Platform, DevOps | Databases, Performance, Reliability, Cost |
+| [S-060](../../questions/03-senior/S-060-correlate-metrics-dashboards-logs-outage.md) | One in five checkouts fails: use metrics, dashboards and logs together | Monitoring and Observability | Incident | SRE, DevOps | Reliability, Performance, Databases |

@@ -8,9 +8,9 @@ Job titles overlap. Use this map to find the questions that match the work you d
 
 | Role | Foundations | Practitioner | Senior | Lead |
 | --- | ---: | ---: | ---: | ---: |
-| [DevOps](#devops) | 51 | 53 | 38 | 46 |
-| [SRE](#sre) | 35 | 34 | 43 | 43 |
-| [Cloud Platform](#cloud-platform) | 42 | 41 | 49 | 54 |
+| [DevOps](#devops) | 56 | 58 | 42 | 48 |
+| [SRE](#sre) | 40 | 39 | 48 | 48 |
+| [Cloud Platform](#cloud-platform) | 45 | 44 | 53 | 59 |
 
 ## DevOps
 
@@ -71,6 +71,11 @@ Delivery pipelines, source control, build systems, infrastructure as code and th
 | [F-053](../questions/01-foundations/F-053-dockerfile-cmd-entrypoint-run-copy-add.md) | Write a Dockerfile: RUN, COPY, ADD, CMD and ENTRYPOINT | Docker | Hands-on |
 | [F-054](../questions/01-foundations/F-054-docker-port-published-but-unreachable.md) | The container is running, but the browser can't reach it | Docker | Incident |
 | [F-055](../questions/01-foundations/F-055-docker-volumes-bind-mounts-lost-database.md) | We recreated the database container and the data is gone | Docker | Incident |
+| [F-056](../questions/01-foundations/F-056-monitoring-versus-observability-metrics-logs-traces.md) | Monitoring or observability, and which signal answers which question? | Monitoring and Observability | Concept |
+| [F-057](../questions/01-foundations/F-057-prometheus-architecture-exporters-scraping.md) | How does Prometheus get a number out of a server? | Monitoring and Observability | Hands-on |
+| [F-058](../questions/01-foundations/F-058-prometheus-metric-types-first-promql.md) | This counter says 48,000. Is that a lot? | Monitoring and Observability | Hands-on |
+| [F-059](../questions/01-foundations/F-059-grafana-data-sources-dashboards-deleted.md) | Someone deleted Grafana. Did we lose our metrics? | Monitoring and Observability | Concept |
+| [F-060](../questions/01-foundations/F-060-elk-stack-log-processing-flow.md) | Follow one log line from the server to Kibana | Monitoring and Observability | Architecture |
 
 ### DevOps · Practitioner
 
@@ -129,6 +134,11 @@ Delivery pipelines, source control, build systems, infrastructure as code and th
 | [P-053](../questions/02-practitioner/P-053-docker-compose-multi-container-startup.md) | The Compose stack works on the second try | Docker | Hands-on |
 | [P-054](../questions/02-practitioner/P-054-docker-container-restart-loop.md) | A container keeps restarting on one host | Docker | Incident |
 | [P-055](../questions/02-practitioner/P-055-docker-image-pipeline-private-registry.md) | Design the image pipeline from commit to private registry | Docker | Architecture |
+| [P-056](../questions/02-practitioner/P-056-monitor-linux-servers-node-exporter-grafana.md) | Monitor forty Linux servers so that you know before the users do | Monitoring and Observability | Hands-on |
+| [P-057](../questions/02-practitioner/P-057-blackbox-exporter-availability-expired-certificate.md) | Every dashboard was green, and nobody could open the shop | Monitoring and Observability | Incident |
+| [P-058](../questions/02-practitioner/P-058-promql-cpu-memory-error-queries.md) | Three PromQL queries that look right and lie | Monitoring and Observability | Hands-on |
+| [P-059](../questions/02-practitioner/P-059-alertmanager-routing-alert-storm.md) | 214 notifications in one night, and the important one was missed | Monitoring and Observability | Incident |
+| [P-060](../questions/02-practitioner/P-060-centralized-logging-filebeat-logstash-elasticsearch.md) | Build a log pipeline that survives a restart and doesn’t leak emails | Monitoring and Observability | Architecture |
 
 ### DevOps · Senior
 
@@ -172,6 +182,10 @@ Delivery pipelines, source control, build systems, infrastructure as code and th
 | [S-052](../questions/03-senior/S-052-docker-container-hardening-socket-and-root.md) | A container runs privileged with the Docker socket mounted: harden it | Docker | Hands-on |
 | [S-053](../questions/03-senior/S-053-docker-dns-and-mtu-failures.md) | Health checks pass, but the proxy returns 502 and large uploads hang | Docker | Incident |
 | [S-055](../questions/03-senior/S-055-docker-reliable-application-architecture.md) | Design a containerised application that survives a host failure and a deploy | Docker | Architecture |
+| [S-056](../questions/03-senior/S-056-kubernetes-monitoring-prometheus-operator-design.md) | Design monitoring for a Kubernetes cluster shared by twelve teams | Monitoring and Observability | Architecture |
+| [S-057](../questions/03-senior/S-057-missing-metrics-failed-scrapes-no-data.md) | “No data”: find out where the metric got lost | Monitoring and Observability | Incident |
+| [S-059](../questions/03-senior/S-059-elasticsearch-shards-ilm-storage.md) | 24,000 shards for 9 terabytes: repair an Elasticsearch cluster | Monitoring and Observability | Decision |
+| [S-060](../questions/03-senior/S-060-correlate-metrics-dashboards-logs-outage.md) | One in five checkouts fails: use metrics, dashboards and logs together | Monitoring and Observability | Incident |
 
 ### DevOps · Lead
 
@@ -223,6 +237,8 @@ Delivery pipelines, source control, build systems, infrastructure as code and th
 | [L-053](../questions/04-lead/L-053-docker-critical-vulnerability-across-images.md) | A critical vulnerability is in hundreds of images: lead the response | Docker | Incident |
 | [L-054](../questions/04-lead/L-054-docker-build-registry-storage-cost.md) | Container builds and registries cost more every month: decide what to fix | Docker | Decision |
 | [L-055](../questions/04-lead/L-055-docker-container-delivery-platform.md) | Design a container delivery platform for 500 engineers | Docker | Architecture |
+| [L-057](../questions/04-lead/L-057-slo-error-budget-burn-rate-alerting.md) | Replace sixty threshold alerts with an SLO that people act on | Monitoring and Observability | Hands-on |
+| [L-059](../questions/04-lead/L-059-observability-cost-retention-ingestion.md) | Halve the monitoring bill without going blind | Monitoring and Observability | Decision |
 
 ## SRE
 
@@ -267,6 +283,11 @@ Service reliability: SLIs and SLOs, alerting, incident response, capacity, perfo
 | [F-052](../questions/01-foundations/F-052-docker-image-container-or-virtual-machine.md) | Image, container or virtual machine: which one do you need? | Docker | Decision |
 | [F-054](../questions/01-foundations/F-054-docker-port-published-but-unreachable.md) | The container is running, but the browser can't reach it | Docker | Incident |
 | [F-055](../questions/01-foundations/F-055-docker-volumes-bind-mounts-lost-database.md) | We recreated the database container and the data is gone | Docker | Incident |
+| [F-056](../questions/01-foundations/F-056-monitoring-versus-observability-metrics-logs-traces.md) | Monitoring or observability, and which signal answers which question? | Monitoring and Observability | Concept |
+| [F-057](../questions/01-foundations/F-057-prometheus-architecture-exporters-scraping.md) | How does Prometheus get a number out of a server? | Monitoring and Observability | Hands-on |
+| [F-058](../questions/01-foundations/F-058-prometheus-metric-types-first-promql.md) | This counter says 48,000. Is that a lot? | Monitoring and Observability | Hands-on |
+| [F-059](../questions/01-foundations/F-059-grafana-data-sources-dashboards-deleted.md) | Someone deleted Grafana. Did we lose our metrics? | Monitoring and Observability | Concept |
+| [F-060](../questions/01-foundations/F-060-elk-stack-log-processing-flow.md) | Follow one log line from the server to Kibana | Monitoring and Observability | Architecture |
 
 ### SRE · Practitioner
 
@@ -306,6 +327,11 @@ Service reliability: SLIs and SLOs, alerting, incident response, capacity, perfo
 | [P-051](../questions/02-practitioner/P-051-docker-production-ready-dockerfile-review.md) | Review this Dockerfile before it goes to production | Docker | Hands-on |
 | [P-053](../questions/02-practitioner/P-053-docker-compose-multi-container-startup.md) | The Compose stack works on the second try | Docker | Hands-on |
 | [P-054](../questions/02-practitioner/P-054-docker-container-restart-loop.md) | A container keeps restarting on one host | Docker | Incident |
+| [P-056](../questions/02-practitioner/P-056-monitor-linux-servers-node-exporter-grafana.md) | Monitor forty Linux servers so that you know before the users do | Monitoring and Observability | Hands-on |
+| [P-057](../questions/02-practitioner/P-057-blackbox-exporter-availability-expired-certificate.md) | Every dashboard was green, and nobody could open the shop | Monitoring and Observability | Incident |
+| [P-058](../questions/02-practitioner/P-058-promql-cpu-memory-error-queries.md) | Three PromQL queries that look right and lie | Monitoring and Observability | Hands-on |
+| [P-059](../questions/02-practitioner/P-059-alertmanager-routing-alert-storm.md) | 214 notifications in one night, and the important one was missed | Monitoring and Observability | Incident |
+| [P-060](../questions/02-practitioner/P-060-centralized-logging-filebeat-logstash-elasticsearch.md) | Build a log pipeline that survives a restart and doesn’t leak emails | Monitoring and Observability | Architecture |
 
 ### SRE · Senior
 
@@ -354,6 +380,11 @@ Service reliability: SLIs and SLOs, alerting, incident response, capacity, perfo
 | [S-053](../questions/03-senior/S-053-docker-dns-and-mtu-failures.md) | Health checks pass, but the proxy returns 502 and large uploads hang | Docker | Incident |
 | [S-054](../questions/03-senior/S-054-docker-host-disk-cpu-memory-saturation.md) | The Docker host is slow and its disk is 96% full | Docker | Incident |
 | [S-055](../questions/03-senior/S-055-docker-reliable-application-architecture.md) | Design a containerised application that survives a host failure and a deploy | Docker | Architecture |
+| [S-056](../questions/03-senior/S-056-kubernetes-monitoring-prometheus-operator-design.md) | Design monitoring for a Kubernetes cluster shared by twelve teams | Monitoring and Observability | Architecture |
+| [S-057](../questions/03-senior/S-057-missing-metrics-failed-scrapes-no-data.md) | “No data”: find out where the metric got lost | Monitoring and Observability | Incident |
+| [S-058](../questions/03-senior/S-058-prometheus-cardinality-recording-rules-performance.md) | Prometheus is out of memory again: cardinality and slow queries | Monitoring and Observability | Hands-on |
+| [S-059](../questions/03-senior/S-059-elasticsearch-shards-ilm-storage.md) | 24,000 shards for 9 terabytes: repair an Elasticsearch cluster | Monitoring and Observability | Decision |
+| [S-060](../questions/03-senior/S-060-correlate-metrics-dashboards-logs-outage.md) | One in five checkouts fails: use metrics, dashboards and logs together | Monitoring and Observability | Incident |
 
 ### SRE · Lead
 
@@ -402,6 +433,11 @@ Service reliability: SLIs and SLOs, alerting, incident response, capacity, perfo
 | [L-050](../questions/04-lead/L-050-google-cloud-well-architected-review-gke-spanner-platform.md) | Google Cloud Well-Architected review of a two-region GKE and Spanner platform | Google Cloud | Architecture |
 | [L-053](../questions/04-lead/L-053-docker-critical-vulnerability-across-images.md) | A critical vulnerability is in hundreds of images: lead the response | Docker | Incident |
 | [L-055](../questions/04-lead/L-055-docker-container-delivery-platform.md) | Design a container delivery platform for 500 engineers | Docker | Architecture |
+| [L-056](../questions/04-lead/L-056-multi-cluster-monitoring-thanos-mimir.md) | One view over fourteen clusters: Thanos, Mimir, or neither? | Monitoring and Observability | Architecture |
+| [L-057](../questions/04-lead/L-057-slo-error-budget-burn-rate-alerting.md) | Replace sixty threshold alerts with an SLO that people act on | Monitoring and Observability | Hands-on |
+| [L-058](../questions/04-lead/L-058-enterprise-logging-platform-terabytes-daily.md) | Five terabytes of logs a day, and one team can take the platform down | Monitoring and Observability | Architecture |
+| [L-059](../questions/04-lead/L-059-observability-cost-retention-ingestion.md) | Halve the monitoring bill without going blind | Monitoring and Observability | Decision |
+| [L-060](../questions/04-lead/L-060-multi-cloud-observability-strategy.md) | An observability strategy for three clouds that survives losing one | Monitoring and Observability | Architecture |
 
 ## Cloud Platform
 
@@ -453,6 +489,9 @@ Cloud foundations and shared platforms: accounts and subscriptions, networking, 
 | [F-052](../questions/01-foundations/F-052-docker-image-container-or-virtual-machine.md) | Image, container or virtual machine: which one do you need? | Docker | Decision |
 | [F-053](../questions/01-foundations/F-053-dockerfile-cmd-entrypoint-run-copy-add.md) | Write a Dockerfile: RUN, COPY, ADD, CMD and ENTRYPOINT | Docker | Hands-on |
 | [F-054](../questions/01-foundations/F-054-docker-port-published-but-unreachable.md) | The container is running, but the browser can't reach it | Docker | Incident |
+| [F-056](../questions/01-foundations/F-056-monitoring-versus-observability-metrics-logs-traces.md) | Monitoring or observability, and which signal answers which question? | Monitoring and Observability | Concept |
+| [F-057](../questions/01-foundations/F-057-prometheus-architecture-exporters-scraping.md) | How does Prometheus get a number out of a server? | Monitoring and Observability | Hands-on |
+| [F-059](../questions/01-foundations/F-059-grafana-data-sources-dashboards-deleted.md) | Someone deleted Grafana. Did we lose our metrics? | Monitoring and Observability | Concept |
 
 ### Cloud Platform · Practitioner
 
@@ -499,6 +538,9 @@ Cloud foundations and shared platforms: accounts and subscriptions, networking, 
 | [P-051](../questions/02-practitioner/P-051-docker-production-ready-dockerfile-review.md) | Review this Dockerfile before it goes to production | Docker | Hands-on |
 | [P-052](../questions/02-practitioner/P-052-docker-multi-stage-build-cache.md) | A one-line change takes minutes to build and ships 431 MB | Docker | Hands-on |
 | [P-055](../questions/02-practitioner/P-055-docker-image-pipeline-private-registry.md) | Design the image pipeline from commit to private registry | Docker | Architecture |
+| [P-056](../questions/02-practitioner/P-056-monitor-linux-servers-node-exporter-grafana.md) | Monitor forty Linux servers so that you know before the users do | Monitoring and Observability | Hands-on |
+| [P-057](../questions/02-practitioner/P-057-blackbox-exporter-availability-expired-certificate.md) | Every dashboard was green, and nobody could open the shop | Monitoring and Observability | Incident |
+| [P-060](../questions/02-practitioner/P-060-centralized-logging-filebeat-logstash-elasticsearch.md) | Build a log pipeline that survives a restart and doesn’t leak emails | Monitoring and Observability | Architecture |
 
 ### Cloud Platform · Senior
 
@@ -553,6 +595,10 @@ Cloud foundations and shared platforms: accounts and subscriptions, networking, 
 | [S-053](../questions/03-senior/S-053-docker-dns-and-mtu-failures.md) | Health checks pass, but the proxy returns 502 and large uploads hang | Docker | Incident |
 | [S-054](../questions/03-senior/S-054-docker-host-disk-cpu-memory-saturation.md) | The Docker host is slow and its disk is 96% full | Docker | Incident |
 | [S-055](../questions/03-senior/S-055-docker-reliable-application-architecture.md) | Design a containerised application that survives a host failure and a deploy | Docker | Architecture |
+| [S-056](../questions/03-senior/S-056-kubernetes-monitoring-prometheus-operator-design.md) | Design monitoring for a Kubernetes cluster shared by twelve teams | Monitoring and Observability | Architecture |
+| [S-057](../questions/03-senior/S-057-missing-metrics-failed-scrapes-no-data.md) | “No data”: find out where the metric got lost | Monitoring and Observability | Incident |
+| [S-058](../questions/03-senior/S-058-prometheus-cardinality-recording-rules-performance.md) | Prometheus is out of memory again: cardinality and slow queries | Monitoring and Observability | Hands-on |
+| [S-059](../questions/03-senior/S-059-elasticsearch-shards-ilm-storage.md) | 24,000 shards for 9 terabytes: repair an Elasticsearch cluster | Monitoring and Observability | Decision |
 
 ### Cloud Platform · Lead
 
@@ -612,3 +658,8 @@ Cloud foundations and shared platforms: accounts and subscriptions, networking, 
 | [L-053](../questions/04-lead/L-053-docker-critical-vulnerability-across-images.md) | A critical vulnerability is in hundreds of images: lead the response | Docker | Incident |
 | [L-054](../questions/04-lead/L-054-docker-build-registry-storage-cost.md) | Container builds and registries cost more every month: decide what to fix | Docker | Decision |
 | [L-055](../questions/04-lead/L-055-docker-container-delivery-platform.md) | Design a container delivery platform for 500 engineers | Docker | Architecture |
+| [L-056](../questions/04-lead/L-056-multi-cluster-monitoring-thanos-mimir.md) | One view over fourteen clusters: Thanos, Mimir, or neither? | Monitoring and Observability | Architecture |
+| [L-057](../questions/04-lead/L-057-slo-error-budget-burn-rate-alerting.md) | Replace sixty threshold alerts with an SLO that people act on | Monitoring and Observability | Hands-on |
+| [L-058](../questions/04-lead/L-058-enterprise-logging-platform-terabytes-daily.md) | Five terabytes of logs a day, and one team can take the platform down | Monitoring and Observability | Architecture |
+| [L-059](../questions/04-lead/L-059-observability-cost-retention-ingestion.md) | Halve the monitoring bill without going blind | Monitoring and Observability | Decision |
+| [L-060](../questions/04-lead/L-060-multi-cloud-observability-strategy.md) | An observability strategy for three clouds that survives losing one | Monitoring and Observability | Architecture |

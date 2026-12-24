@@ -6,9 +6,9 @@ You own cross-team decisions, migration sequencing, risk, governance, budget, re
 
 ← [Senior (5–8 years)](../03-senior/README.md) · [Home](../../README.md)
 
-**Published questions:** 55 (first-release target: 50).
+**Published questions:** 60 (first-release target: 50).
 
-**By style:** Concept 3, Hands-on 5, Incident 13, Architecture 17, Decision 17
+**By style:** Concept 3, Hands-on 6, Incident 13, Architecture 20, Decision 18
 
 Practise under time pressure: Lead mock interviews, [round 1](../../mock-interviews/lead-round-1.md), [round 2](../../mock-interviews/lead-round-2.md), [round 3](../../mock-interviews/lead-round-3.md)
 
@@ -69,3 +69,8 @@ Practise under time pressure: Lead mock interviews, [round 1](../../mock-intervi
 | [L-053](../../questions/04-lead/L-053-docker-critical-vulnerability-across-images.md) | A critical vulnerability is in hundreds of images: lead the response | Docker | Incident | SRE, Cloud Platform, DevOps | Security, Reliability |
 | [L-054](../../questions/04-lead/L-054-docker-build-registry-storage-cost.md) | Container builds and registries cost more every month: decide what to fix | Docker | Decision | Cloud Platform, DevOps | Cost, Performance |
 | [L-055](../../questions/04-lead/L-055-docker-container-delivery-platform.md) | Design a container delivery platform for 500 engineers | Docker | Architecture | Cloud Platform, DevOps, SRE | Architecture, Security, Reliability |
+| [L-056](../../questions/04-lead/L-056-multi-cluster-monitoring-thanos-mimir.md) | One view over fourteen clusters: Thanos, Mimir, or neither? | Monitoring and Observability | Architecture | SRE, Cloud Platform | Architecture, Reliability, Performance, Cost |
+| [L-057](../../questions/04-lead/L-057-slo-error-budget-burn-rate-alerting.md) | Replace sixty threshold alerts with an SLO that people act on | Monitoring and Observability | Hands-on | SRE, DevOps, Cloud Platform | Reliability, Performance |
+| [L-058](../../questions/04-lead/L-058-enterprise-logging-platform-terabytes-daily.md) | Five terabytes of logs a day, and one team can take the platform down | Monitoring and Observability | Architecture | SRE, Cloud Platform | Architecture, Reliability, Security, Performance, Cost |
+| [L-059](../../questions/04-lead/L-059-observability-cost-retention-ingestion.md) | Halve the monitoring bill without going blind | Monitoring and Observability | Decision | SRE, Cloud Platform, DevOps | Cost, Performance, Reliability, Well-Architected |
+| [L-060](../../questions/04-lead/L-060-multi-cloud-observability-strategy.md) | An observability strategy for three clouds that survives losing one | Monitoring and Observability | Architecture | SRE, Cloud Platform | Architecture, Reliability, Security, Cost, Well-Architected |

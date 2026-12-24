@@ -6,9 +6,9 @@ You independently deploy or debug a service, test hypotheses, mitigate and verif
 
 ← [Foundations (Fresher to 2 years)](../01-foundations/README.md) · [Home](../../README.md) · [Senior (5–8 years)](../03-senior/README.md) →
 
-**Published questions:** 55 (first-release target: 50).
+**Published questions:** 60 (first-release target: 50).
 
-**By style:** Concept 9, Hands-on 16, Incident 15, Architecture 10, Decision 5
+**By style:** Concept 9, Hands-on 18, Incident 17, Architecture 11, Decision 5
 
 Practise under time pressure: Practitioner mock interviews, [round 1](../../mock-interviews/practitioner-round-1.md), [round 2](../../mock-interviews/practitioner-round-2.md), [round 3](../../mock-interviews/practitioner-round-3.md)
 
@@ -69,3 +69,8 @@ Practise under time pressure: Practitioner mock interviews, [round 1](../../mock
 | [P-053](../../questions/02-practitioner/P-053-docker-compose-multi-container-startup.md) | The Compose stack works on the second try | Docker | Hands-on | DevOps, SRE | Networking, Reliability, Security |
 | [P-054](../../questions/02-practitioner/P-054-docker-container-restart-loop.md) | A container keeps restarting on one host | Docker | Incident | SRE, DevOps | Reliability |
 | [P-055](../../questions/02-practitioner/P-055-docker-image-pipeline-private-registry.md) | Design the image pipeline from commit to private registry | Docker | Architecture | DevOps, Cloud Platform | Architecture, Security, Reliability |
+| [P-056](../../questions/02-practitioner/P-056-monitor-linux-servers-node-exporter-grafana.md) | Monitor forty Linux servers so that you know before the users do | Monitoring and Observability | Hands-on | DevOps, SRE, Cloud Platform | Reliability, Performance, Security |
+| [P-057](../../questions/02-practitioner/P-057-blackbox-exporter-availability-expired-certificate.md) | Every dashboard was green, and nobody could open the shop | Monitoring and Observability | Incident | SRE, DevOps, Cloud Platform | Reliability, Networking, Security |
+| [P-058](../../questions/02-practitioner/P-058-promql-cpu-memory-error-queries.md) | Three PromQL queries that look right and lie | Monitoring and Observability | Hands-on | SRE, DevOps | Performance, Reliability |
+| [P-059](../../questions/02-practitioner/P-059-alertmanager-routing-alert-storm.md) | 214 notifications in one night, and the important one was missed | Monitoring and Observability | Incident | SRE, DevOps | Reliability |
+| [P-060](../../questions/02-practitioner/P-060-centralized-logging-filebeat-logstash-elasticsearch.md) | Build a log pipeline that survives a restart and doesn’t leak emails | Monitoring and Observability | Architecture | DevOps, SRE, Cloud Platform | Architecture, Reliability, Security, Analytics |

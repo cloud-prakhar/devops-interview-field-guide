@@ -20,6 +20,7 @@ Each question has exactly one primary technology. Secondary technologies appear 
 | [Ansible](#ansible) | 3 | 3 | 3 | 3 | 12 |
 | [Azure](#azure) | 4 | 4 | 4 | 4 | 16 |
 | [Google Cloud](#google-cloud) | 4 | 4 | 4 | 4 | 16 |
+| [Monitoring and Observability](#monitoring-and-observability) | 5 | 5 | 5 | 5 | 20 |
 
 ## AWS
 
@@ -164,6 +165,7 @@ Each question has exactly one primary technology. Secondary technologies appear 
 | [P-019](../questions/02-practitioner/P-019-too-many-open-files.md) | “Too many open files” | Practitioner | Incident | primary |
 | [P-020](../questions/02-practitioner/P-020-debug-tls-with-openssl-s-client.md) | Debug a TLS failure with `openssl s_client` | Practitioner | Hands-on | primary |
 | [P-021](../questions/02-practitioner/P-021-tcp-states-ss-and-time-wait.md) | TCP states, `ss`, and the truth about TIME_WAIT | Practitioner | Concept | primary |
+| [P-056](../questions/02-practitioner/P-056-monitor-linux-servers-node-exporter-grafana.md) | Monitor forty Linux servers so that you know before the users do | Practitioner | Hands-on | secondary |
 | [S-017](../questions/03-senior/S-017-p99-latency-spikes-from-cpu-throttling.md) | p99 latency spikes while CPU looks idle: CFS throttling | Senior | Incident | primary |
 | [S-018](../questions/03-senior/S-018-new-connections-dropped-conntrack-and-listen-queue.md) | New connections time out at peak while existing ones work | Senior | Incident | primary |
 | [S-019](../questions/03-senior/S-019-find-a-slow-syscall-with-strace-and-perf.md) | Find the slow system call with strace and perf | Senior | Hands-on | primary |
@@ -301,6 +303,7 @@ Each question has exactly one primary technology. Secondary technologies appear 
 | [S-038](../questions/03-senior/S-038-kubernetes-evicted-pods-disk-pressure.md) | Hundreds of evicted Pods and a node under DiskPressure | Senior | Incident | primary |
 | [S-039](../questions/03-senior/S-039-kubernetes-multi-tenant-namespace-security.md) | Designing a secure multi-tenant Kubernetes cluster | Senior | Architecture | primary |
 | [S-048](../questions/03-senior/S-048-google-cloud-gke-regional-versus-zonal.md) | Regional or zonal GKE cluster for production? | Senior | Decision | secondary |
+| [S-056](../questions/03-senior/S-056-kubernetes-monitoring-prometheus-operator-design.md) | Design monitoring for a Kubernetes cluster shared by twelve teams | Senior | Architecture | secondary |
 | [L-014](../questions/04-lead/L-014-hosted-versus-self-hosted-runners-cost.md) | GitHub-hosted or self-hosted runners: a cost decision you can defend | Lead | Decision | secondary |
 | [L-033](../questions/04-lead/L-033-python-versus-go-for-platform-tools.md) | Python or Go for the platform team's tools? | Lead | Decision | secondary |
 | [L-034](../questions/04-lead/L-034-kubernetes-one-cluster-versus-many.md) | One shared Kubernetes cluster or many: how do you decide? | Lead | Decision | primary |
@@ -310,6 +313,7 @@ Each question has exactly one primary technology. Secondary technologies appear 
 | [L-038](../questions/04-lead/L-038-kubernetes-shared-cluster-cost-allocation.md) | Who pays for the shared Kubernetes cluster? Choose a cost allocation model | Lead | Decision | primary |
 | [L-039](../questions/04-lead/L-039-kubernetes-platform-slos-error-budget-policy.md) | What SLOs should a Kubernetes platform team commit to? | Lead | Concept | primary |
 | [L-050](../questions/04-lead/L-050-google-cloud-well-architected-review-gke-spanner-platform.md) | Google Cloud Well-Architected review of a two-region GKE and Spanner platform | Lead | Architecture | secondary |
+| [L-056](../questions/04-lead/L-056-multi-cluster-monitoring-thanos-mimir.md) | One view over fourteen clusters: Thanos, Mimir, or neither? | Lead | Architecture | secondary |
 
 ## Ansible
 
@@ -369,3 +373,32 @@ Each question has exactly one primary technology. Secondary technologies appear 
 | [L-048](../questions/04-lead/L-048-google-cloud-organization-shared-vpc.md) | Designing a Google Cloud organisation with Shared VPC | Lead | Architecture | primary |
 | [L-049](../questions/04-lead/L-049-google-cloud-late-pipeline-at-finance-close.md) | The finance-close pipeline is late and the CFO is on the call | Lead | Incident | primary |
 | [L-050](../questions/04-lead/L-050-google-cloud-well-architected-review-gke-spanner-platform.md) | Google Cloud Well-Architected review of a two-region GKE and Spanner platform | Lead | Architecture | primary |
+
+## Monitoring and Observability
+
+| ID | Question | Band | Style | Primary? |
+| --- | --- | --- | --- | --- |
+| [F-056](../questions/01-foundations/F-056-monitoring-versus-observability-metrics-logs-traces.md) | Monitoring or observability, and which signal answers which question? | Foundations | Concept | primary |
+| [F-057](../questions/01-foundations/F-057-prometheus-architecture-exporters-scraping.md) | How does Prometheus get a number out of a server? | Foundations | Hands-on | primary |
+| [F-058](../questions/01-foundations/F-058-prometheus-metric-types-first-promql.md) | This counter says 48,000. Is that a lot? | Foundations | Hands-on | primary |
+| [F-059](../questions/01-foundations/F-059-grafana-data-sources-dashboards-deleted.md) | Someone deleted Grafana. Did we lose our metrics? | Foundations | Concept | primary |
+| [F-060](../questions/01-foundations/F-060-elk-stack-log-processing-flow.md) | Follow one log line from the server to Kibana | Foundations | Architecture | primary |
+| [P-056](../questions/02-practitioner/P-056-monitor-linux-servers-node-exporter-grafana.md) | Monitor forty Linux servers so that you know before the users do | Practitioner | Hands-on | primary |
+| [P-057](../questions/02-practitioner/P-057-blackbox-exporter-availability-expired-certificate.md) | Every dashboard was green, and nobody could open the shop | Practitioner | Incident | primary |
+| [P-058](../questions/02-practitioner/P-058-promql-cpu-memory-error-queries.md) | Three PromQL queries that look right and lie | Practitioner | Hands-on | primary |
+| [P-059](../questions/02-practitioner/P-059-alertmanager-routing-alert-storm.md) | 214 notifications in one night, and the important one was missed | Practitioner | Incident | primary |
+| [P-060](../questions/02-practitioner/P-060-centralized-logging-filebeat-logstash-elasticsearch.md) | Build a log pipeline that survives a restart and doesn’t leak emails | Practitioner | Architecture | primary |
+| [S-032](../questions/03-senior/S-032-python-exporter-memory-leak.md) | A Python metrics exporter keeps getting OOMKilled | Senior | Incident | secondary |
+| [S-033](../questions/03-senior/S-033-python-metric-types-counter-gauge-histogram.md) | Counter, gauge or histogram: choosing metric types that tell the truth | Senior | Concept | secondary |
+| [S-056](../questions/03-senior/S-056-kubernetes-monitoring-prometheus-operator-design.md) | Design monitoring for a Kubernetes cluster shared by twelve teams | Senior | Architecture | primary |
+| [S-057](../questions/03-senior/S-057-missing-metrics-failed-scrapes-no-data.md) | “No data”: find out where the metric got lost | Senior | Incident | primary |
+| [S-058](../questions/03-senior/S-058-prometheus-cardinality-recording-rules-performance.md) | Prometheus is out of memory again: cardinality and slow queries | Senior | Hands-on | primary |
+| [S-059](../questions/03-senior/S-059-elasticsearch-shards-ilm-storage.md) | 24,000 shards for 9 terabytes: repair an Elasticsearch cluster | Senior | Decision | primary |
+| [S-060](../questions/03-senior/S-060-correlate-metrics-dashboards-logs-outage.md) | One in five checkouts fails: use metrics, dashboards and logs together | Senior | Incident | primary |
+| [L-021](../questions/04-lead/L-021-host-observability-standard-use-and-cardinality.md) | Define a host observability standard: USE, pressure and cardinality | Lead | Concept | secondary |
+| [L-039](../questions/04-lead/L-039-kubernetes-platform-slos-error-budget-policy.md) | What SLOs should a Kubernetes platform team commit to? | Lead | Concept | secondary |
+| [L-056](../questions/04-lead/L-056-multi-cluster-monitoring-thanos-mimir.md) | One view over fourteen clusters: Thanos, Mimir, or neither? | Lead | Architecture | primary |
+| [L-057](../questions/04-lead/L-057-slo-error-budget-burn-rate-alerting.md) | Replace sixty threshold alerts with an SLO that people act on | Lead | Hands-on | primary |
+| [L-058](../questions/04-lead/L-058-enterprise-logging-platform-terabytes-daily.md) | Five terabytes of logs a day, and one team can take the platform down | Lead | Architecture | primary |
+| [L-059](../questions/04-lead/L-059-observability-cost-retention-ingestion.md) | Halve the monitoring bill without going blind | Lead | Decision | primary |
+| [L-060](../questions/04-lead/L-060-multi-cloud-observability-strategy.md) | An observability strategy for three clouds that survives losing one | Lead | Architecture | primary |

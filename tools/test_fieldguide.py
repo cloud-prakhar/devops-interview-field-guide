@@ -230,6 +230,25 @@ class ValidatorTests(unittest.TestCase):
         gaps = self.repo.check("release").errors
         self.assertTrue(any("Foundations: Docker 1/5" in e for e in gaps), gaps)
 
+    def test_monitoring_is_an_indexed_technology_with_a_minimum(self):
+        art = make_article().replace("**Technology:** Linux", "**Technology:** Monitoring and Observability").replace(
+            "**Domains:** Reliability", "**Domains:** Reliability · **Also:** Linux").replace(
+            "https://man7.org/linux/man-pages/man1/ls.1.html", "https://www.elastic.co/docs/get-started/the-stack")
+        self.repo.write("questions/01-foundations/F-001-sample.md", art)
+        self.repo.build()
+        self.assertEqual(self.repo.check().errors, [])
+        index = (self.repo.dir / "indexes" / "by-technology.md").read_text(encoding="utf-8")
+        self.assertIn("[Monitoring and Observability](#monitoring-and-observability)", index)
+        gaps = self.repo.check("release").errors
+        self.assertTrue(any("Foundations: Monitoring and Observability 1/5" in e for e in gaps), gaps)
+
+    def test_vendor_marketing_page_is_not_an_official_reference(self):
+        art = make_article().replace("https://man7.org/linux/man-pages/man1/ls.1.html",
+                                     "https://www.elastic.co/subscriptions")
+        self.repo.write("questions/01-foundations/F-001-sample.md", art)
+        self.repo.build()
+        self.assertTrue(any("allow-listed" in e for e in self.repo.check().errors))
+
     def test_documented_example_key_is_allowed(self):
         art = make_article() + "\naws_access_key_id = AKIA" + "IOSFODNN7EXAMPLE\n"
         self.repo.write("questions/01-foundations/F-001-sample.md", art)
