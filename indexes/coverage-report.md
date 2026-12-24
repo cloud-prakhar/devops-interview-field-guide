@@ -2,19 +2,19 @@
 
 # Coverage report
 
-Actual counts from the published articles, compared with the first-release targets. Planned or draft questions are never counted.
+Actual counts from the published articles, compared with the minimum targets. Planned or draft questions are never counted.
 
 [Home](../README.md)
 
 ## Questions per band
 
-| Band | Published | Target | Status |
+| Band | Published | Minimum | Status |
 | --- | ---: | ---: | --- |
-| Foundations (Fresher to 2 years) | 50 | 50 | ✅ |
-| Practitioner (3–5 years) | 50 | 50 | ✅ |
-| Senior (5–8 years) | 50 | 50 | ✅ |
-| Lead (8–12 years) | 50 | 50 | ✅ |
-| **Total** | **200** | **200** | ✅ |
+| Foundations (Fresher to 2 years) | 55 | 50 | ✅ |
+| Practitioner (3–5 years) | 55 | 50 | ✅ |
+| Senior (5–8 years) | 55 | 50 | ✅ |
+| Lead (8–12 years) | 55 | 50 | ✅ |
+| **Total** | **220** | **200** | ✅ |
 
 ## Primary technology per band
 
@@ -27,6 +27,7 @@ Actual counts from the published articles, compared with the first-release targe
 | Jenkins | 3 | 3 ✅ | 3 ✅ | 3 ✅ | 3 ✅ |
 | Terraform | 5 | 5 ✅ | 5 ✅ | 5 ✅ | 5 ✅ |
 | Python | 4 | 4 ✅ | 4 ✅ | 4 ✅ | 4 ✅ |
+| Docker | 5 | 5 ✅ | 5 ✅ | 5 ✅ | 5 ✅ |
 | Kubernetes | 6 | 6 ✅ | 6 ✅ | 6 ✅ | 6 ✅ |
 | Ansible | 3 | 3 ✅ | 3 ✅ | 3 ✅ | 3 ✅ |
 | Azure | 4 | 4 ✅ | 4 ✅ | 4 ✅ | 4 ✅ |
@@ -46,22 +47,22 @@ Actual counts from the published articles, compared with the first-release targe
 
 | Role | Foundations | Practitioner | Senior | Lead |
 | --- | --- | --- | --- | --- |
-| DevOps | 46 ✅ | 48 ✅ | 34 ✅ | 41 ✅ |
-| SRE | 31 ✅ | 31 ✅ | 38 ✅ | 41 ✅ |
-| Cloud Platform | 38 ✅ | 38 ✅ | 44 ✅ | 49 ✅ |
+| DevOps | 51 ✅ | 53 ✅ | 38 ✅ | 46 ✅ |
+| SRE | 35 ✅ | 34 ✅ | 43 ✅ | 43 ✅ |
+| Cloud Platform | 42 ✅ | 41 ✅ | 49 ✅ | 54 ✅ |
 
 ## Domains per band (minimum 2)
 
 | Domain | Foundations | Practitioner | Senior | Lead |
 | --- | --- | --- | --- | --- |
-| Architecture and infrastructure | 17 ✅ | 16 ✅ | 19 ✅ | 27 ✅ |
-| Monitoring and reliability | 31 ✅ | 30 ✅ | 33 ✅ | 32 ✅ |
-| Networking | 9 ✅ | 8 ✅ | 5 ✅ | 4 ✅ |
-| Databases | 5 ✅ | 5 ✅ | 6 ✅ | 5 ✅ |
+| Architecture and infrastructure | 20 ✅ | 17 ✅ | 21 ✅ | 30 ✅ |
+| Monitoring and reliability | 33 ✅ | 34 ✅ | 36 ✅ | 35 ✅ |
+| Networking | 10 ✅ | 9 ✅ | 6 ✅ | 4 ✅ |
+| Databases | 6 ✅ | 5 ✅ | 7 ✅ | 5 ✅ |
 | Analytics | 2 ✅ | 4 ✅ | 4 ✅ | 6 ✅ |
-| Security | 21 ✅ | 22 ✅ | 18 ✅ | 29 ✅ |
-| Performance optimization | 8 ✅ | 15 ✅ | 19 ✅ | 7 ✅ |
-| Cost and FinOps | 5 ✅ | 8 ✅ | 10 ✅ | 16 ✅ |
+| Security | 21 ✅ | 25 ✅ | 19 ✅ | 32 ✅ |
+| Performance optimization | 9 ✅ | 17 ✅ | 21 ✅ | 8 ✅ |
+| Cost and FinOps | 5 ✅ | 9 ✅ | 11 ✅ | 18 ✅ |
 | Well-Architected reviews | 3 ✅ | 3 ✅ | 5 ✅ | 4 ✅ |
 
 ## Required per-band items
@@ -71,8 +72,8 @@ Actual counts from the published articles, compared with the first-release targe
 | AWS Well-Architected review | [F-011](../questions/01-foundations/F-011-well-architected-review-single-ec2-site.md) | [P-008](../questions/02-practitioner/P-008-sqs-lambda-order-pipeline-review.md) | [S-003](../questions/03-senior/S-003-multi-account-landing-zone.md), [S-007](../questions/03-senior/S-007-well-architected-review-analytics-pipeline.md) | [L-002](../questions/04-lead/L-002-single-account-to-multi-account.md), [L-006](../questions/04-lead/L-006-well-architected-review-program-for-payments.md) |
 | Azure Well-Architected review | [F-046](../questions/01-foundations/F-046-azure-well-architected-review-app-service-sql.md) | [P-046](../questions/02-practitioner/P-046-azure-well-architected-review-aks-api.md) | [S-043](../questions/03-senior/S-043-azure-landing-zone-policy-guardrails.md), [S-046](../questions/03-senior/S-046-azure-well-architected-review-event-analytics.md) | [L-045](../questions/04-lead/L-045-azure-well-architected-review-programme-regulated.md) |
 | Google Cloud Well-Architected review | [F-050](../questions/01-foundations/F-050-google-cloud-well-architected-review-cloud-run.md) | [P-050](../questions/02-practitioner/P-050-google-cloud-well-architected-review-gke-cloud-sql.md) | [S-050](../questions/03-senior/S-050-google-cloud-well-architected-review-global-database.md) | [L-050](../questions/04-lead/L-050-google-cloud-well-architected-review-gke-spanner-platform.md) |
-| Worked cost exercise | [F-007](../questions/01-foundations/F-007-s3-lifecycle-for-log-archives.md), [F-038](../questions/01-foundations/F-038-kubernetes-requests-limits-oomkilled.md) | [P-015](../questions/02-practitioner/P-015-speed-up-a-slow-ci-pipeline.md), [P-049](../questions/02-practitioner/P-049-google-cloud-bigquery-partition-cluster-cost.md) | [S-006](../questions/03-senior/S-006-cross-zone-data-transfer-cost.md) | [L-001](../questions/04-lead/L-001-second-region-for-contractual-rto.md), [L-004](../questions/04-lead/L-004-savings-plans-commitment-strategy.md), [L-014](../questions/04-lead/L-014-hosted-versus-self-hosted-runners-cost.md) |
+| Worked cost exercise | [F-007](../questions/01-foundations/F-007-s3-lifecycle-for-log-archives.md), [F-038](../questions/01-foundations/F-038-kubernetes-requests-limits-oomkilled.md) | [P-015](../questions/02-practitioner/P-015-speed-up-a-slow-ci-pipeline.md), [P-049](../questions/02-practitioner/P-049-google-cloud-bigquery-partition-cluster-cost.md) | [S-006](../questions/03-senior/S-006-cross-zone-data-transfer-cost.md), [S-054](../questions/03-senior/S-054-docker-host-disk-cpu-memory-saturation.md) | [L-001](../questions/04-lead/L-001-second-region-for-contractual-rto.md), [L-004](../questions/04-lead/L-004-savings-plans-commitment-strategy.md), [L-014](../questions/04-lead/L-014-hosted-versus-self-hosted-runners-cost.md), [L-054](../questions/04-lead/L-054-docker-build-registry-storage-cost.md) |
 
 ## Gaps
 
-No coverage gaps against the first-release targets.
+No coverage gaps against the minimum targets.

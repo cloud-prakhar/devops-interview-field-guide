@@ -6,11 +6,11 @@ You design for failure, size capacity, quantify trade-offs and lead incident res
 
 ← [Practitioner (3–5 years)](../02-practitioner/README.md) · [Home](../../README.md) · [Lead (8–12 years)](../04-lead/README.md) →
 
-**Published questions:** 50 of the 50 planned for the first release.
+**Published questions:** 55 (first-release target: 50).
 
-**By style:** Concept 5, Hands-on 8, Incident 15, Architecture 13, Decision 9
+**By style:** Concept 6, Hands-on 9, Incident 17, Architecture 14, Decision 9
 
-Practise under time pressure: Senior mock interviews, [round 1](../../mock-interviews/senior-round-1.md), [round 2](../../mock-interviews/senior-round-2.md)
+Practise under time pressure: Senior mock interviews, [round 1](../../mock-interviews/senior-round-1.md), [round 2](../../mock-interviews/senior-round-2.md), [round 3](../../mock-interviews/senior-round-3.md)
 
 | ID | Question | Technology | Style | Roles | Domains |
 | --- | --- | --- | --- | --- | --- |
@@ -64,3 +64,8 @@ Practise under time pressure: Senior mock interviews, [round 1](../../mock-inter
 | [S-048](../../questions/03-senior/S-048-google-cloud-gke-regional-versus-zonal.md) | Regional or zonal GKE cluster for production? | Google Cloud | Decision | Cloud Platform, SRE | Reliability, Cost, Architecture |
 | [S-049](../../questions/03-senior/S-049-google-cloud-bigquery-duplicates-and-freshness.md) | Duplicate orders and stale dashboards in a streaming BigQuery pipeline | Google Cloud | Incident | SRE, Cloud Platform | Analytics, Reliability, Databases |
 | [S-050](../../questions/03-senior/S-050-google-cloud-well-architected-review-global-database.md) | Google Cloud Well-Architected review: Cloud SQL or Spanner for a global SaaS database | Google Cloud | Architecture | Cloud Platform, SRE | Well-Architected, Databases, Reliability, Performance |
+| [S-051](../../questions/03-senior/S-051-docker-internals-namespaces-cgroups-runc.md) | What is a container made of, once you take Docker away? | Docker | Concept | SRE, Cloud Platform, DevOps | Architecture, Performance |
+| [S-052](../../questions/03-senior/S-052-docker-container-hardening-socket-and-root.md) | A container runs privileged with the Docker socket mounted: harden it | Docker | Hands-on | Cloud Platform, SRE, DevOps | Security |
+| [S-053](../../questions/03-senior/S-053-docker-dns-and-mtu-failures.md) | Health checks pass, but the proxy returns 502 and large uploads hang | Docker | Incident | SRE, Cloud Platform, DevOps | Networking, Reliability |
+| [S-054](../../questions/03-senior/S-054-docker-host-disk-cpu-memory-saturation.md) | The Docker host is slow and its disk is 96% full | Docker | Incident | SRE, Cloud Platform | Performance, Reliability, Cost |
+| [S-055](../../questions/03-senior/S-055-docker-reliable-application-architecture.md) | Design a containerised application that survives a host failure and a deploy | Docker | Architecture | SRE, Cloud Platform, DevOps | Architecture, Reliability, Databases |

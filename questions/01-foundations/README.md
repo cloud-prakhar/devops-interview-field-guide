@@ -6,11 +6,11 @@ You can explain a mechanism, perform a safe task, read the result and name one c
 
 [Home](../../README.md) · [Practitioner (3–5 years)](../02-practitioner/README.md) →
 
-**Published questions:** 50 of the 50 planned for the first release.
+**Published questions:** 55 (first-release target: 50).
 
-**By style:** Concept 18, Hands-on 14, Incident 10, Architecture 5, Decision 3
+**By style:** Concept 19, Hands-on 15, Incident 12, Architecture 5, Decision 4
 
-Practise under time pressure: Foundations mock interviews, [round 1](../../mock-interviews/foundations-round-1.md), [round 2](../../mock-interviews/foundations-round-2.md)
+Practise under time pressure: Foundations mock interviews, [round 1](../../mock-interviews/foundations-round-1.md), [round 2](../../mock-interviews/foundations-round-2.md), [round 3](../../mock-interviews/foundations-round-3.md)
 
 | ID | Question | Technology | Style | Roles | Domains |
 | --- | --- | --- | --- | --- | --- |
@@ -64,3 +64,8 @@ Practise under time pressure: Foundations mock interviews, [round 1](../../mock-
 | [F-048](../../questions/01-foundations/F-048-google-cloud-vpc-vm-cloud-sql-private-ip.md) | A Google Cloud VPC for a VM and a private Cloud SQL database | Google Cloud | Architecture | Cloud Platform, DevOps | Networking, Security, Databases |
 | [F-049](../../questions/01-foundations/F-049-google-cloud-gcs-to-bigquery-partitioned-load.md) | Loading files from Cloud Storage into a partitioned BigQuery table | Google Cloud | Hands-on | DevOps, Cloud Platform | Analytics, Cost |
 | [F-050](../../questions/01-foundations/F-050-google-cloud-well-architected-review-cloud-run.md) | Google Cloud Well-Architected review of a Cloud Run service | Google Cloud | Architecture | Cloud Platform, DevOps, SRE | Well-Architected, Security, Reliability, Performance |
+| [F-051](../../questions/01-foundations/F-051-docker-architecture-and-container-lifecycle.md) | What happens when you type `docker run`? | Docker | Concept | DevOps, SRE, Cloud Platform | Architecture |
+| [F-052](../../questions/01-foundations/F-052-docker-image-container-or-virtual-machine.md) | Image, container or virtual machine: which one do you need? | Docker | Decision | DevOps, Cloud Platform, SRE | Architecture, Performance |
+| [F-053](../../questions/01-foundations/F-053-dockerfile-cmd-entrypoint-run-copy-add.md) | Write a Dockerfile: RUN, COPY, ADD, CMD and ENTRYPOINT | Docker | Hands-on | DevOps, Cloud Platform | Architecture, Reliability |
+| [F-054](../../questions/01-foundations/F-054-docker-port-published-but-unreachable.md) | The container is running, but the browser can't reach it | Docker | Incident | DevOps, SRE, Cloud Platform | Networking |
+| [F-055](../../questions/01-foundations/F-055-docker-volumes-bind-mounts-lost-database.md) | We recreated the database container and the data is gone | Docker | Incident | DevOps, SRE | Reliability, Databases |

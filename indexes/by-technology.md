@@ -15,6 +15,7 @@ Each question has exactly one primary technology. Secondary technologies appear 
 | [Jenkins](#jenkins) | 3 | 3 | 3 | 3 | 12 |
 | [Terraform](#terraform) | 5 | 5 | 5 | 5 | 20 |
 | [Python](#python) | 4 | 4 | 4 | 4 | 16 |
+| [Docker](#docker) | 5 | 5 | 5 | 5 | 20 |
 | [Kubernetes](#kubernetes) | 6 | 6 | 6 | 6 | 24 |
 | [Ansible](#ansible) | 3 | 3 | 3 | 3 | 12 |
 | [Azure](#azure) | 4 | 4 | 4 | 4 | 16 |
@@ -126,6 +127,7 @@ Each question has exactly one primary technology. Secondary technologies appear 
 | [P-014](../questions/02-practitioner/P-014-reusable-workflows-versus-composite-actions.md) | Reusable workflows or composite actions? | Practitioner | Concept | primary |
 | [P-015](../questions/02-practitioner/P-015-speed-up-a-slow-ci-pipeline.md) | A 38-minute CI pipeline: cache, split, or buy a bigger runner? | Practitioner | Decision | primary |
 | [P-016](../questions/02-practitioner/P-016-environments-protection-rules-and-concurrency.md) | Deployment environments, protection rules and concurrency | Practitioner | Concept | primary |
+| [P-055](../questions/02-practitioner/P-055-docker-image-pipeline-private-registry.md) | Design the image pipeline from commit to private registry | Practitioner | Architecture | secondary |
 | [S-009](../questions/03-senior/S-009-monorepo-versus-polyrepo.md) | Monorepo or many repositories: how would you decide for twelve services? | Senior | Decision | secondary |
 | [S-011](../questions/03-senior/S-011-signed-commits-and-tags.md) | Require and verify signed commits and release tags | Senior | Hands-on | secondary |
 | [S-012](../questions/03-senior/S-012-large-repo-ci-partial-clone-and-sparse-checkout.md) | Make CI fast on a huge repository: partial clone and sparse checkout | Senior | Hands-on | secondary |
@@ -167,6 +169,7 @@ Each question has exactly one primary technology. Secondary technologies appear 
 | [S-019](../questions/03-senior/S-019-find-a-slow-syscall-with-strace-and-perf.md) | Find the slow system call with strace and perf | Senior | Hands-on | primary |
 | [S-020](../questions/03-senior/S-020-memory-pressure-page-cache-and-psi.md) | Memory pressure without OOM: page cache, refaults and PSI | Senior | Concept | primary |
 | [S-021](../questions/03-senior/S-021-time-sync-and-clock-skew.md) | Why clock skew breaks systems, and how Linux keeps time | Senior | Concept | primary |
+| [S-051](../questions/03-senior/S-051-docker-internals-namespaces-cgroups-runc.md) | What is a container made of, once you take Docker away? | Senior | Concept | secondary |
 | [L-017](../questions/04-lead/L-017-fleet-os-end-of-life-decision.md) | The fleet's OS is past end of support: choose the way out | Lead | Decision | primary |
 | [L-018](../questions/04-lead/L-018-latency-regression-after-kernel-upgrade.md) | p99 latency regressed after a fleet kernel upgrade | Lead | Incident | primary |
 | [L-019](../questions/04-lead/L-019-golden-image-pipeline-and-cis-hardening.md) | Build a golden image pipeline with CIS hardening and tests | Lead | Hands-on | primary |
@@ -235,6 +238,31 @@ Each question has exactly one primary technology. Secondary technologies appear 
 | [L-031](../questions/04-lead/L-031-python-tooling-standards-in-ci.md) | Set a quality bar for internal Python tools, enforced in CI | Lead | Hands-on | primary |
 | [L-032](../questions/04-lead/L-032-python-cost-anomaly-detector.md) | Build or buy a cloud cost anomaly detector | Lead | Hands-on | primary |
 | [L-033](../questions/04-lead/L-033-python-versus-go-for-platform-tools.md) | Python or Go for the platform team's tools? | Lead | Decision | primary |
+
+## Docker
+
+| ID | Question | Band | Style | Primary? |
+| --- | --- | --- | --- | --- |
+| [F-051](../questions/01-foundations/F-051-docker-architecture-and-container-lifecycle.md) | What happens when you type `docker run`? | Foundations | Concept | primary |
+| [F-052](../questions/01-foundations/F-052-docker-image-container-or-virtual-machine.md) | Image, container or virtual machine: which one do you need? | Foundations | Decision | primary |
+| [F-053](../questions/01-foundations/F-053-dockerfile-cmd-entrypoint-run-copy-add.md) | Write a Dockerfile: RUN, COPY, ADD, CMD and ENTRYPOINT | Foundations | Hands-on | primary |
+| [F-054](../questions/01-foundations/F-054-docker-port-published-but-unreachable.md) | The container is running, but the browser can't reach it | Foundations | Incident | primary |
+| [F-055](../questions/01-foundations/F-055-docker-volumes-bind-mounts-lost-database.md) | We recreated the database container and the data is gone | Foundations | Incident | primary |
+| [P-051](../questions/02-practitioner/P-051-docker-production-ready-dockerfile-review.md) | Review this Dockerfile before it goes to production | Practitioner | Hands-on | primary |
+| [P-052](../questions/02-practitioner/P-052-docker-multi-stage-build-cache.md) | A one-line change takes minutes to build and ships 431 MB | Practitioner | Hands-on | primary |
+| [P-053](../questions/02-practitioner/P-053-docker-compose-multi-container-startup.md) | The Compose stack works on the second try | Practitioner | Hands-on | primary |
+| [P-054](../questions/02-practitioner/P-054-docker-container-restart-loop.md) | A container keeps restarting on one host | Practitioner | Incident | primary |
+| [P-055](../questions/02-practitioner/P-055-docker-image-pipeline-private-registry.md) | Design the image pipeline from commit to private registry | Practitioner | Architecture | primary |
+| [S-051](../questions/03-senior/S-051-docker-internals-namespaces-cgroups-runc.md) | What is a container made of, once you take Docker away? | Senior | Concept | primary |
+| [S-052](../questions/03-senior/S-052-docker-container-hardening-socket-and-root.md) | A container runs privileged with the Docker socket mounted: harden it | Senior | Hands-on | primary |
+| [S-053](../questions/03-senior/S-053-docker-dns-and-mtu-failures.md) | Health checks pass, but the proxy returns 502 and large uploads hang | Senior | Incident | primary |
+| [S-054](../questions/03-senior/S-054-docker-host-disk-cpu-memory-saturation.md) | The Docker host is slow and its disk is 96% full | Senior | Incident | primary |
+| [S-055](../questions/03-senior/S-055-docker-reliable-application-architecture.md) | Design a containerised application that survives a host failure and a deploy | Senior | Architecture | primary |
+| [L-051](../questions/04-lead/L-051-docker-legacy-application-migration.md) | Containerise 180 legacy applications: which ones, in what order, and which never? | Lead | Decision | primary |
+| [L-052](../questions/04-lead/L-052-docker-base-image-governance.md) | Forty teams, sixty different base images: standardise them | Lead | Architecture | primary |
+| [L-053](../questions/04-lead/L-053-docker-critical-vulnerability-across-images.md) | A critical vulnerability is in hundreds of images: lead the response | Lead | Incident | primary |
+| [L-054](../questions/04-lead/L-054-docker-build-registry-storage-cost.md) | Container builds and registries cost more every month: decide what to fix | Lead | Decision | primary |
+| [L-055](../questions/04-lead/L-055-docker-container-delivery-platform.md) | Design a container delivery platform for 500 engineers | Lead | Architecture | primary |
 
 ## Kubernetes
 

@@ -220,6 +220,16 @@ class ValidatorTests(unittest.TestCase):
         self.assertIn("foundations-round-1.md", readme)
         self.assertIn("foundations-round-2.md", readme)
 
+    def test_docker_is_an_indexed_technology_with_a_minimum(self):
+        art = make_article().replace("**Technology:** Linux", "**Technology:** Docker")
+        self.repo.write("questions/01-foundations/F-001-sample.md", art)
+        self.repo.build()
+        self.assertEqual(self.repo.check().errors, [])
+        index = (self.repo.dir / "indexes" / "by-technology.md").read_text(encoding="utf-8")
+        self.assertIn("## Docker", index)
+        gaps = self.repo.check("release").errors
+        self.assertTrue(any("Foundations: Docker 1/5" in e for e in gaps), gaps)
+
     def test_documented_example_key_is_allowed(self):
         art = make_article() + "\naws_access_key_id = AKIA" + "IOSFODNN7EXAMPLE\n"
         self.repo.write("questions/01-foundations/F-001-sample.md", art)

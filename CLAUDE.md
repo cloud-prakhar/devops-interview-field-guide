@@ -26,7 +26,7 @@ An original study guide of interview questions for DevOps, SRE and Cloud Platfor
 - File: `questions/<band-folder>/<ID>-<slug>.md`. H1: `# <ID> · <Title>`. Then a blockquote with the spoken question.
 - Metadata line, keys in this order: `**ID:** · **Band:** · **Technology:** · **Style:** · **Roles:** · **Domains:** · [**Also:**] · **Verified:**`
   - Band: Foundations | Practitioner | Senior | Lead
-  - Technology (one primary): AWS, Git and GitHub, GitHub Actions, Linux, Jenkins, Terraform, Python, Kubernetes, Ansible, Azure, Google Cloud
+  - Technology (one primary): AWS, Git and GitHub, GitHub Actions, Linux, Jenkins, Terraform, Python, Docker, Kubernetes, Ansible, Azure, Google Cloud
   - Style: Concept | Hands-on | Incident | Architecture | Decision
   - Roles: DevOps, SRE, Cloud Platform
   - Domains: Architecture, Reliability, Networking, Databases, Analytics, Security, Performance, Cost, Well-Architected
@@ -68,6 +68,7 @@ git ls-files -- MASTER_PROMPT.md UPDATE_PROMPT.md memory.md          # must prin
 
 ## Current handoff
 
-- Published: 200 articles (F-001–F-050, P-001–P-050, S-001–S-050, L-001–L-050). Every band meets every technology minimum and matches its style targets exactly. Google Cloud (batch 15) is complete, including Google Cloud Well-Architected reviews F-050, P-050, S-050 and L-050, and the BigQuery cost exercise in P-049. `check --mode release` passes with 0 errors and 0 warnings. Two mock rounds per band exist (round 2 covers Kubernetes, Terraform, Ansible, Azure and Google Cloud); band READMEs link every round.
-- Initial acceptance criteria are met. Next: owner review and commit. Future additions must keep IDs stable, must not create cloud resources, and must keep the release gate green.
+- Published: 220 articles (F-001–F-055, P-001–P-055, S-001–S-055, L-001–L-055). The first 50 per band are the initial release and match its style targets exactly; `051`–`055` in every band are Docker (minimum 5 per band, enforced by `TECH_MIN`). `check --mode release` passes with 0 errors and 0 warnings. Three mock rounds per band exist; round 3 is all Docker.
+- Next unused IDs: F-056, P-056, S-056, L-056. To add a technology: extend `TECH_MIN` (and `OFFICIAL_DOMAINS` if needed) in `tools/fieldguide.py`, add a self-test, and update the lists in `README.md`, `templates/question-template.md` and this file.
+- Initial acceptance criteria are met. Future additions must keep IDs stable, must not create cloud resources, and must keep the release gate green.
 - Licence chosen by the owner: CC BY 4.0 for content, MIT for `tools/` and code blocks (`LICENSE`, `LICENSES/`). `main` is protected by the ruleset in `.github/rulesets/main.json`; only repository admins can bypass it.

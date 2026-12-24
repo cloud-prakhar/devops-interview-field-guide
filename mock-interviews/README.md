@@ -22,5 +22,9 @@ Timed rounds built from existing questions. A round never adds new questions to 
 | [Practitioner, round 2](practitioner-round-2.md) | 45 min | P-035, P-041, P-048, P-049 |
 | [Senior, round 2](senior-round-2.md) | 50 min | S-034, S-026, S-047, S-045 |
 | [Lead, round 2](lead-round-2.md) | 55 min | L-036, L-040, L-047, L-050 |
+| [Foundations, round 3](foundations-round-3.md) | 45 min | F-051, F-053, F-054, F-055 |
+| [Practitioner, round 3](practitioner-round-3.md) | 45 min | P-051, P-053, P-054, P-055 |
+| [Senior, round 3](senior-round-3.md) | 50 min | S-052, S-053, S-054, S-055 |
+| [Lead, round 3](lead-round-3.md) | 55 min | L-051, L-053, L-054, L-055 |
 
-Round 1 focuses on AWS and Git; round 2 covers Kubernetes, Terraform, Ansible, Azure and Google Cloud.
+Round 1 focuses on AWS and Git; round 2 covers Kubernetes, Terraform, Ansible, Azure and Google Cloud; round 3 is all Docker.

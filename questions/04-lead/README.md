@@ -6,11 +6,11 @@ You own cross-team decisions, migration sequencing, risk, governance, budget, re
 
 ← [Senior (5–8 years)](../03-senior/README.md) · [Home](../../README.md)
 
-**Published questions:** 50 of the 50 planned for the first release.
+**Published questions:** 55 (first-release target: 50).
 
-**By style:** Concept 3, Hands-on 5, Incident 12, Architecture 15, Decision 15
+**By style:** Concept 3, Hands-on 5, Incident 13, Architecture 17, Decision 17
 
-Practise under time pressure: Lead mock interviews, [round 1](../../mock-interviews/lead-round-1.md), [round 2](../../mock-interviews/lead-round-2.md)
+Practise under time pressure: Lead mock interviews, [round 1](../../mock-interviews/lead-round-1.md), [round 2](../../mock-interviews/lead-round-2.md), [round 3](../../mock-interviews/lead-round-3.md)
 
 | ID | Question | Technology | Style | Roles | Domains |
 | --- | --- | --- | --- | --- | --- |
@@ -64,3 +64,8 @@ Practise under time pressure: Lead mock interviews, [round 1](../../mock-intervi
 | [L-048](../../questions/04-lead/L-048-google-cloud-organization-shared-vpc.md) | Designing a Google Cloud organisation with Shared VPC | Google Cloud | Architecture | Cloud Platform, DevOps | Networking, Security, Architecture |
 | [L-049](../../questions/04-lead/L-049-google-cloud-late-pipeline-at-finance-close.md) | The finance-close pipeline is late and the CFO is on the call | Google Cloud | Incident | SRE, Cloud Platform, DevOps | Analytics, Reliability, Performance |
 | [L-050](../../questions/04-lead/L-050-google-cloud-well-architected-review-gke-spanner-platform.md) | Google Cloud Well-Architected review of a two-region GKE and Spanner platform | Google Cloud | Architecture | Cloud Platform, SRE, DevOps | Well-Architected, Reliability, Security, Databases |
+| [L-051](../../questions/04-lead/L-051-docker-legacy-application-migration.md) | Containerise 180 legacy applications: which ones, in what order, and which never? | Docker | Decision | Cloud Platform, DevOps | Architecture, Cost, Reliability |
+| [L-052](../../questions/04-lead/L-052-docker-base-image-governance.md) | Forty teams, sixty different base images: standardise them | Docker | Architecture | Cloud Platform, DevOps | Architecture, Security |
+| [L-053](../../questions/04-lead/L-053-docker-critical-vulnerability-across-images.md) | A critical vulnerability is in hundreds of images: lead the response | Docker | Incident | SRE, Cloud Platform, DevOps | Security, Reliability |
+| [L-054](../../questions/04-lead/L-054-docker-build-registry-storage-cost.md) | Container builds and registries cost more every month: decide what to fix | Docker | Decision | Cloud Platform, DevOps | Cost, Performance |
+| [L-055](../../questions/04-lead/L-055-docker-container-delivery-platform.md) | Design a container delivery platform for 500 engineers | Docker | Architecture | Cloud Platform, DevOps, SRE | Architecture, Security, Reliability |

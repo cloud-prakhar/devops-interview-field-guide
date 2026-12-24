@@ -40,7 +40,7 @@ BAND_BY_NAME = {v[1]: k for k, v in BANDS.items()}
 
 TECH_MIN = collections.OrderedDict([
     ("AWS", 8), ("Git and GitHub", 4), ("GitHub Actions", 4), ("Linux", 5), ("Jenkins", 3),
-    ("Terraform", 5), ("Python", 4), ("Kubernetes", 6), ("Ansible", 3), ("Azure", 4),
+    ("Terraform", 5), ("Python", 4), ("Docker", 5), ("Kubernetes", 6), ("Ansible", 3), ("Azure", 4),
     ("Google Cloud", 4),
 ])
 STYLES = ["Concept", "Hands-on", "Incident", "Architecture", "Decision"]
@@ -89,7 +89,7 @@ OFFICIAL_DOMAINS = (
     "www.freedesktop.org", "systemd.io", "docs.pytest.org", "slsa.dev", "openssf.org",
     "www.postgresql.org", "dev.mysql.com", "www.rfc-editor.org", "datatracker.ietf.org",
     "docs.databricks.com", "opentelemetry.io", "www.cisecurity.org", "csrc.nist.gov",
-    "docs.docker.com", "helm.sh", "karpenter.sh", "etcd.io", "coredns.io", "www.finops.org",
+    "docs.docker.com", "distribution.github.io", "github.com/opencontainers", "helm.sh", "karpenter.sh", "etcd.io", "coredns.io", "www.finops.org",
     "dora.dev", "backstage.io", "www.openpolicyagent.org", "docs.sigstore.dev",
     "access.redhat.com", "docs.redhat.com", "ubuntu.com", "documentation.ubuntu.com",
     "nginx.org", "www.brendangregg.com", "github.com/kubernetes", "aws.github.io",
@@ -556,7 +556,7 @@ def band_readme(code: str, arts: list[Article], mock_rounds: list[int] | None = 
     if nxt:
         nav.append(f"[{BANDS[nxt][1]} ({BANDS[nxt][2]})](../{BANDS[nxt][0]}/README.md) →")
     out += [" · ".join(nav), ""]
-    out += [f"**Published questions:** {len(band)} of the {BAND_MIN} planned for the first release.", ""]
+    out += [f"**Published questions:** {len(band)} (first-release target: {BAND_MIN}).", ""]
     sc = collections.Counter(a.style for a in band)
     out += ["**By style:** " + ", ".join(f"{s} {sc[s]}" for s in STYLES), ""]
     if mock_rounds:
@@ -657,10 +657,10 @@ def status(n, target):
 
 def coverage(arts):
     out = [GENERATED_NOTE, "", "# Coverage report", "",
-           "Actual counts from the published articles, compared with the first-release targets. Planned or "
+           "Actual counts from the published articles, compared with the minimum targets. Planned or "
            "draft questions are never counted.", "", "[Home](../README.md)", ""]
     total = len(arts)
-    out += ["## Questions per band", "", "| Band | Published | Target | Status |", "| --- | ---: | ---: | --- |"]
+    out += ["## Questions per band", "", "| Band | Published | Minimum | Status |", "| --- | ---: | ---: | --- |"]
     for c, (_, name, years) in BANDS.items():
         n = sum(1 for a in arts if a.band == c)
         out.append(f"| {name} ({years}) | {n} | {BAND_MIN} | {status(n, BAND_MIN)} |")
@@ -720,7 +720,7 @@ def coverage(arts):
     rep = Report()
     check_catalog(arts, rep, "release")
     gaps = [e.split(": ", 1)[1] for e in rep.errors if e.startswith("coverage")]
-    out += [f"- {g}" for g in gaps] if gaps else ["No coverage gaps against the first-release targets."]
+    out += [f"- {g}" for g in gaps] if gaps else ["No coverage gaps against the minimum targets."]
     out.append("")
     return "\n".join(out)
 

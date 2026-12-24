@@ -6,11 +6,11 @@ You independently deploy or debug a service, test hypotheses, mitigate and verif
 
 ← [Foundations (Fresher to 2 years)](../01-foundations/README.md) · [Home](../../README.md) · [Senior (5–8 years)](../03-senior/README.md) →
 
-**Published questions:** 50 of the 50 planned for the first release.
+**Published questions:** 55 (first-release target: 50).
 
-**By style:** Concept 9, Hands-on 13, Incident 14, Architecture 9, Decision 5
+**By style:** Concept 9, Hands-on 16, Incident 15, Architecture 10, Decision 5
 
-Practise under time pressure: Practitioner mock interviews, [round 1](../../mock-interviews/practitioner-round-1.md), [round 2](../../mock-interviews/practitioner-round-2.md)
+Practise under time pressure: Practitioner mock interviews, [round 1](../../mock-interviews/practitioner-round-1.md), [round 2](../../mock-interviews/practitioner-round-2.md), [round 3](../../mock-interviews/practitioner-round-3.md)
 
 | ID | Question | Technology | Style | Roles | Domains |
 | --- | --- | --- | --- | --- | --- |
@@ -64,3 +64,8 @@ Practise under time pressure: Practitioner mock interviews, [round 1](../../mock
 | [P-048](../../questions/02-practitioner/P-048-google-cloud-gke-workload-identity-to-gcs.md) | GKE Workload Identity Federation: reading Cloud Storage without keys | Google Cloud | Hands-on | Cloud Platform, DevOps | Security |
 | [P-049](../../questions/02-practitioner/P-049-google-cloud-bigquery-partition-cluster-cost.md) | BigQuery costs: partition, cluster or rewrite the dashboard? | Google Cloud | Decision | Cloud Platform, DevOps | Cost, Analytics, Performance |
 | [P-050](../../questions/02-practitioner/P-050-google-cloud-well-architected-review-gke-cloud-sql.md) | Google Cloud Well-Architected review of a GKE service with Cloud SQL | Google Cloud | Architecture | Cloud Platform, SRE, DevOps | Well-Architected, Reliability, Security, Cost |
+| [P-051](../../questions/02-practitioner/P-051-docker-production-ready-dockerfile-review.md) | Review this Dockerfile before it goes to production | Docker | Hands-on | DevOps, SRE, Cloud Platform | Security, Reliability, Performance |
+| [P-052](../../questions/02-practitioner/P-052-docker-multi-stage-build-cache.md) | A one-line change takes minutes to build and ships 431 MB | Docker | Hands-on | DevOps, Cloud Platform | Performance, Cost |
+| [P-053](../../questions/02-practitioner/P-053-docker-compose-multi-container-startup.md) | The Compose stack works on the second try | Docker | Hands-on | DevOps, SRE | Networking, Reliability, Security |
+| [P-054](../../questions/02-practitioner/P-054-docker-container-restart-loop.md) | A container keeps restarting on one host | Docker | Incident | SRE, DevOps | Reliability |
+| [P-055](../../questions/02-practitioner/P-055-docker-image-pipeline-private-registry.md) | Design the image pipeline from commit to private registry | Docker | Architecture | DevOps, Cloud Platform | Architecture, Security, Reliability |

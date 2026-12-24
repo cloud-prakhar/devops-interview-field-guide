@@ -8,9 +8,9 @@ Job titles overlap. Use this map to find the questions that match the work you d
 
 | Role | Foundations | Practitioner | Senior | Lead |
 | --- | ---: | ---: | ---: | ---: |
-| [DevOps](#devops) | 46 | 48 | 34 | 41 |
-| [SRE](#sre) | 31 | 31 | 38 | 41 |
-| [Cloud Platform](#cloud-platform) | 38 | 38 | 44 | 49 |
+| [DevOps](#devops) | 51 | 53 | 38 | 46 |
+| [SRE](#sre) | 35 | 34 | 43 | 43 |
+| [Cloud Platform](#cloud-platform) | 42 | 41 | 49 | 54 |
 
 ## DevOps
 
@@ -66,6 +66,11 @@ Delivery pipelines, source control, build systems, infrastructure as code and th
 | [F-048](../questions/01-foundations/F-048-google-cloud-vpc-vm-cloud-sql-private-ip.md) | A Google Cloud VPC for a VM and a private Cloud SQL database | Google Cloud | Architecture |
 | [F-049](../questions/01-foundations/F-049-google-cloud-gcs-to-bigquery-partitioned-load.md) | Loading files from Cloud Storage into a partitioned BigQuery table | Google Cloud | Hands-on |
 | [F-050](../questions/01-foundations/F-050-google-cloud-well-architected-review-cloud-run.md) | Google Cloud Well-Architected review of a Cloud Run service | Google Cloud | Architecture |
+| [F-051](../questions/01-foundations/F-051-docker-architecture-and-container-lifecycle.md) | What happens when you type `docker run`? | Docker | Concept |
+| [F-052](../questions/01-foundations/F-052-docker-image-container-or-virtual-machine.md) | Image, container or virtual machine: which one do you need? | Docker | Decision |
+| [F-053](../questions/01-foundations/F-053-dockerfile-cmd-entrypoint-run-copy-add.md) | Write a Dockerfile: RUN, COPY, ADD, CMD and ENTRYPOINT | Docker | Hands-on |
+| [F-054](../questions/01-foundations/F-054-docker-port-published-but-unreachable.md) | The container is running, but the browser can't reach it | Docker | Incident |
+| [F-055](../questions/01-foundations/F-055-docker-volumes-bind-mounts-lost-database.md) | We recreated the database container and the data is gone | Docker | Incident |
 
 ### DevOps · Practitioner
 
@@ -119,6 +124,11 @@ Delivery pipelines, source control, build systems, infrastructure as code and th
 | [P-048](../questions/02-practitioner/P-048-google-cloud-gke-workload-identity-to-gcs.md) | GKE Workload Identity Federation: reading Cloud Storage without keys | Google Cloud | Hands-on |
 | [P-049](../questions/02-practitioner/P-049-google-cloud-bigquery-partition-cluster-cost.md) | BigQuery costs: partition, cluster or rewrite the dashboard? | Google Cloud | Decision |
 | [P-050](../questions/02-practitioner/P-050-google-cloud-well-architected-review-gke-cloud-sql.md) | Google Cloud Well-Architected review of a GKE service with Cloud SQL | Google Cloud | Architecture |
+| [P-051](../questions/02-practitioner/P-051-docker-production-ready-dockerfile-review.md) | Review this Dockerfile before it goes to production | Docker | Hands-on |
+| [P-052](../questions/02-practitioner/P-052-docker-multi-stage-build-cache.md) | A one-line change takes minutes to build and ships 431 MB | Docker | Hands-on |
+| [P-053](../questions/02-practitioner/P-053-docker-compose-multi-container-startup.md) | The Compose stack works on the second try | Docker | Hands-on |
+| [P-054](../questions/02-practitioner/P-054-docker-container-restart-loop.md) | A container keeps restarting on one host | Docker | Incident |
+| [P-055](../questions/02-practitioner/P-055-docker-image-pipeline-private-registry.md) | Design the image pipeline from commit to private registry | Docker | Architecture |
 
 ### DevOps · Senior
 
@@ -158,6 +168,10 @@ Delivery pipelines, source control, build systems, infrastructure as code and th
 | [S-043](../questions/03-senior/S-043-azure-landing-zone-policy-guardrails.md) | An Azure landing zone with policy guardrails teams don't fight | Azure | Architecture |
 | [S-044](../questions/03-senior/S-044-azure-application-gateway-502-after-cert-rotation.md) | Application Gateway returns 502 after a certificate rotation | Azure | Incident |
 | [S-047](../questions/03-senior/S-047-google-cloud-vpc-service-controls-org-policy.md) | Guarding a Google Cloud data platform with organization policies and VPC Service Controls | Google Cloud | Architecture |
+| [S-051](../questions/03-senior/S-051-docker-internals-namespaces-cgroups-runc.md) | What is a container made of, once you take Docker away? | Docker | Concept |
+| [S-052](../questions/03-senior/S-052-docker-container-hardening-socket-and-root.md) | A container runs privileged with the Docker socket mounted: harden it | Docker | Hands-on |
+| [S-053](../questions/03-senior/S-053-docker-dns-and-mtu-failures.md) | Health checks pass, but the proxy returns 502 and large uploads hang | Docker | Incident |
+| [S-055](../questions/03-senior/S-055-docker-reliable-application-architecture.md) | Design a containerised application that survives a host failure and a deploy | Docker | Architecture |
 
 ### DevOps · Lead
 
@@ -204,6 +218,11 @@ Delivery pipelines, source control, build systems, infrastructure as code and th
 | [L-048](../questions/04-lead/L-048-google-cloud-organization-shared-vpc.md) | Designing a Google Cloud organisation with Shared VPC | Google Cloud | Architecture |
 | [L-049](../questions/04-lead/L-049-google-cloud-late-pipeline-at-finance-close.md) | The finance-close pipeline is late and the CFO is on the call | Google Cloud | Incident |
 | [L-050](../questions/04-lead/L-050-google-cloud-well-architected-review-gke-spanner-platform.md) | Google Cloud Well-Architected review of a two-region GKE and Spanner platform | Google Cloud | Architecture |
+| [L-051](../questions/04-lead/L-051-docker-legacy-application-migration.md) | Containerise 180 legacy applications: which ones, in what order, and which never? | Docker | Decision |
+| [L-052](../questions/04-lead/L-052-docker-base-image-governance.md) | Forty teams, sixty different base images: standardise them | Docker | Architecture |
+| [L-053](../questions/04-lead/L-053-docker-critical-vulnerability-across-images.md) | A critical vulnerability is in hundreds of images: lead the response | Docker | Incident |
+| [L-054](../questions/04-lead/L-054-docker-build-registry-storage-cost.md) | Container builds and registries cost more every month: decide what to fix | Docker | Decision |
+| [L-055](../questions/04-lead/L-055-docker-container-delivery-platform.md) | Design a container delivery platform for 500 engineers | Docker | Architecture |
 
 ## SRE
 
@@ -244,6 +263,10 @@ Service reliability: SLIs and SLOs, alerting, incident response, capacity, perfo
 | [F-046](../questions/01-foundations/F-046-azure-well-architected-review-app-service-sql.md) | Azure Well-Architected review of an App Service and Azure SQL app | Azure | Architecture |
 | [F-047](../questions/01-foundations/F-047-google-cloud-resource-hierarchy-iam-roles.md) | Google Cloud resource hierarchy and IAM role types | Google Cloud | Concept |
 | [F-050](../questions/01-foundations/F-050-google-cloud-well-architected-review-cloud-run.md) | Google Cloud Well-Architected review of a Cloud Run service | Google Cloud | Architecture |
+| [F-051](../questions/01-foundations/F-051-docker-architecture-and-container-lifecycle.md) | What happens when you type `docker run`? | Docker | Concept |
+| [F-052](../questions/01-foundations/F-052-docker-image-container-or-virtual-machine.md) | Image, container or virtual machine: which one do you need? | Docker | Decision |
+| [F-054](../questions/01-foundations/F-054-docker-port-published-but-unreachable.md) | The container is running, but the browser can't reach it | Docker | Incident |
+| [F-055](../questions/01-foundations/F-055-docker-volumes-bind-mounts-lost-database.md) | We recreated the database container and the data is gone | Docker | Incident |
 
 ### SRE · Practitioner
 
@@ -280,6 +303,9 @@ Service reliability: SLIs and SLOs, alerting, incident response, capacity, perfo
 | [P-045](../questions/02-practitioner/P-045-azure-kql-alert-failed-requests.md) | A KQL alert on failed requests that doesn't cry wolf | Azure | Hands-on |
 | [P-046](../questions/02-practitioner/P-046-azure-well-architected-review-aks-api.md) | Azure Well-Architected review of an API running on AKS | Azure | Architecture |
 | [P-050](../questions/02-practitioner/P-050-google-cloud-well-architected-review-gke-cloud-sql.md) | Google Cloud Well-Architected review of a GKE service with Cloud SQL | Google Cloud | Architecture |
+| [P-051](../questions/02-practitioner/P-051-docker-production-ready-dockerfile-review.md) | Review this Dockerfile before it goes to production | Docker | Hands-on |
+| [P-053](../questions/02-practitioner/P-053-docker-compose-multi-container-startup.md) | The Compose stack works on the second try | Docker | Hands-on |
+| [P-054](../questions/02-practitioner/P-054-docker-container-restart-loop.md) | A container keeps restarting on one host | Docker | Incident |
 
 ### SRE · Senior
 
@@ -323,6 +349,11 @@ Service reliability: SLIs and SLOs, alerting, incident response, capacity, perfo
 | [S-048](../questions/03-senior/S-048-google-cloud-gke-regional-versus-zonal.md) | Regional or zonal GKE cluster for production? | Google Cloud | Decision |
 | [S-049](../questions/03-senior/S-049-google-cloud-bigquery-duplicates-and-freshness.md) | Duplicate orders and stale dashboards in a streaming BigQuery pipeline | Google Cloud | Incident |
 | [S-050](../questions/03-senior/S-050-google-cloud-well-architected-review-global-database.md) | Google Cloud Well-Architected review: Cloud SQL or Spanner for a global SaaS database | Google Cloud | Architecture |
+| [S-051](../questions/03-senior/S-051-docker-internals-namespaces-cgroups-runc.md) | What is a container made of, once you take Docker away? | Docker | Concept |
+| [S-052](../questions/03-senior/S-052-docker-container-hardening-socket-and-root.md) | A container runs privileged with the Docker socket mounted: harden it | Docker | Hands-on |
+| [S-053](../questions/03-senior/S-053-docker-dns-and-mtu-failures.md) | Health checks pass, but the proxy returns 502 and large uploads hang | Docker | Incident |
+| [S-054](../questions/03-senior/S-054-docker-host-disk-cpu-memory-saturation.md) | The Docker host is slow and its disk is 96% full | Docker | Incident |
+| [S-055](../questions/03-senior/S-055-docker-reliable-application-architecture.md) | Design a containerised application that survives a host failure and a deploy | Docker | Architecture |
 
 ### SRE · Lead
 
@@ -369,6 +400,8 @@ Service reliability: SLIs and SLOs, alerting, incident response, capacity, perfo
 | [L-045](../questions/04-lead/L-045-azure-well-architected-review-programme-regulated.md) | Running a Well-Architected review programme for a regulated client | Azure | Architecture |
 | [L-049](../questions/04-lead/L-049-google-cloud-late-pipeline-at-finance-close.md) | The finance-close pipeline is late and the CFO is on the call | Google Cloud | Incident |
 | [L-050](../questions/04-lead/L-050-google-cloud-well-architected-review-gke-spanner-platform.md) | Google Cloud Well-Architected review of a two-region GKE and Spanner platform | Google Cloud | Architecture |
+| [L-053](../questions/04-lead/L-053-docker-critical-vulnerability-across-images.md) | A critical vulnerability is in hundreds of images: lead the response | Docker | Incident |
+| [L-055](../questions/04-lead/L-055-docker-container-delivery-platform.md) | Design a container delivery platform for 500 engineers | Docker | Architecture |
 
 ## Cloud Platform
 
@@ -416,6 +449,10 @@ Cloud foundations and shared platforms: accounts and subscriptions, networking, 
 | [F-048](../questions/01-foundations/F-048-google-cloud-vpc-vm-cloud-sql-private-ip.md) | A Google Cloud VPC for a VM and a private Cloud SQL database | Google Cloud | Architecture |
 | [F-049](../questions/01-foundations/F-049-google-cloud-gcs-to-bigquery-partitioned-load.md) | Loading files from Cloud Storage into a partitioned BigQuery table | Google Cloud | Hands-on |
 | [F-050](../questions/01-foundations/F-050-google-cloud-well-architected-review-cloud-run.md) | Google Cloud Well-Architected review of a Cloud Run service | Google Cloud | Architecture |
+| [F-051](../questions/01-foundations/F-051-docker-architecture-and-container-lifecycle.md) | What happens when you type `docker run`? | Docker | Concept |
+| [F-052](../questions/01-foundations/F-052-docker-image-container-or-virtual-machine.md) | Image, container or virtual machine: which one do you need? | Docker | Decision |
+| [F-053](../questions/01-foundations/F-053-dockerfile-cmd-entrypoint-run-copy-add.md) | Write a Dockerfile: RUN, COPY, ADD, CMD and ENTRYPOINT | Docker | Hands-on |
+| [F-054](../questions/01-foundations/F-054-docker-port-published-but-unreachable.md) | The container is running, but the browser can't reach it | Docker | Incident |
 
 ### Cloud Platform · Practitioner
 
@@ -459,6 +496,9 @@ Cloud foundations and shared platforms: accounts and subscriptions, networking, 
 | [P-048](../questions/02-practitioner/P-048-google-cloud-gke-workload-identity-to-gcs.md) | GKE Workload Identity Federation: reading Cloud Storage without keys | Google Cloud | Hands-on |
 | [P-049](../questions/02-practitioner/P-049-google-cloud-bigquery-partition-cluster-cost.md) | BigQuery costs: partition, cluster or rewrite the dashboard? | Google Cloud | Decision |
 | [P-050](../questions/02-practitioner/P-050-google-cloud-well-architected-review-gke-cloud-sql.md) | Google Cloud Well-Architected review of a GKE service with Cloud SQL | Google Cloud | Architecture |
+| [P-051](../questions/02-practitioner/P-051-docker-production-ready-dockerfile-review.md) | Review this Dockerfile before it goes to production | Docker | Hands-on |
+| [P-052](../questions/02-practitioner/P-052-docker-multi-stage-build-cache.md) | A one-line change takes minutes to build and ships 431 MB | Docker | Hands-on |
+| [P-055](../questions/02-practitioner/P-055-docker-image-pipeline-private-registry.md) | Design the image pipeline from commit to private registry | Docker | Architecture |
 
 ### Cloud Platform · Senior
 
@@ -508,6 +548,11 @@ Cloud foundations and shared platforms: accounts and subscriptions, networking, 
 | [S-048](../questions/03-senior/S-048-google-cloud-gke-regional-versus-zonal.md) | Regional or zonal GKE cluster for production? | Google Cloud | Decision |
 | [S-049](../questions/03-senior/S-049-google-cloud-bigquery-duplicates-and-freshness.md) | Duplicate orders and stale dashboards in a streaming BigQuery pipeline | Google Cloud | Incident |
 | [S-050](../questions/03-senior/S-050-google-cloud-well-architected-review-global-database.md) | Google Cloud Well-Architected review: Cloud SQL or Spanner for a global SaaS database | Google Cloud | Architecture |
+| [S-051](../questions/03-senior/S-051-docker-internals-namespaces-cgroups-runc.md) | What is a container made of, once you take Docker away? | Docker | Concept |
+| [S-052](../questions/03-senior/S-052-docker-container-hardening-socket-and-root.md) | A container runs privileged with the Docker socket mounted: harden it | Docker | Hands-on |
+| [S-053](../questions/03-senior/S-053-docker-dns-and-mtu-failures.md) | Health checks pass, but the proxy returns 502 and large uploads hang | Docker | Incident |
+| [S-054](../questions/03-senior/S-054-docker-host-disk-cpu-memory-saturation.md) | The Docker host is slow and its disk is 96% full | Docker | Incident |
+| [S-055](../questions/03-senior/S-055-docker-reliable-application-architecture.md) | Design a containerised application that survives a host failure and a deploy | Docker | Architecture |
 
 ### Cloud Platform · Lead
 
@@ -562,3 +607,8 @@ Cloud foundations and shared platforms: accounts and subscriptions, networking, 
 | [L-048](../questions/04-lead/L-048-google-cloud-organization-shared-vpc.md) | Designing a Google Cloud organisation with Shared VPC | Google Cloud | Architecture |
 | [L-049](../questions/04-lead/L-049-google-cloud-late-pipeline-at-finance-close.md) | The finance-close pipeline is late and the CFO is on the call | Google Cloud | Incident |
 | [L-050](../questions/04-lead/L-050-google-cloud-well-architected-review-gke-spanner-platform.md) | Google Cloud Well-Architected review of a two-region GKE and Spanner platform | Google Cloud | Architecture |
+| [L-051](../questions/04-lead/L-051-docker-legacy-application-migration.md) | Containerise 180 legacy applications: which ones, in what order, and which never? | Docker | Decision |
+| [L-052](../questions/04-lead/L-052-docker-base-image-governance.md) | Forty teams, sixty different base images: standardise them | Docker | Architecture |
+| [L-053](../questions/04-lead/L-053-docker-critical-vulnerability-across-images.md) | A critical vulnerability is in hundreds of images: lead the response | Docker | Incident |
+| [L-054](../questions/04-lead/L-054-docker-build-registry-storage-cost.md) | Container builds and registries cost more every month: decide what to fix | Docker | Decision |
+| [L-055](../questions/04-lead/L-055-docker-container-delivery-platform.md) | Design a container delivery platform for 500 engineers | Docker | Architecture |
